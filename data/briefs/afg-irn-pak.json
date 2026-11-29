@@ -2,19 +2,19 @@
   "id": "afg-irn-pak",
   "what": [
     {
-      "text": "Refugees who were displaced from Afghanistan live in host countries including Pakistan, Iran, Germany, France, and United Kingdom.",
+      "text": "This page follows Afghan refugees in Iran and Pakistan combined, as counted by UNHCR at the end of each year; refugees in other countries are not included.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
     },
     {
-      "text": "At the end of 2025, Pakistan hosted 1158538 refugees from Afghanistan.",
+      "text": "At the end of 2025, Iran and Pakistan hosted 71.8% of Afghan refugees worldwide, according to UNHCR.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
     },
     {
-      "text": "In the same year, Iran hosted 758339 refugees from Afghanistan.",
+      "text": "Germany and France are the next largest hosts of Afghan refugees.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -22,93 +22,72 @@
   ],
   "why": [
     {
-      "text": "Causes include the Armed conflict over the government of Afghanistan active from 1978 to 2025, involving groups such as PDPA, Taleban, NRF, and AFF.",
+      "text": "UCDP records armed conflict over the government of Afghanistan in each year from 1978 to 2025, and armed conflict with the Islamic State group from 2015 to 2025.",
       "source_ids": [
         "ucdp-acd-26.1"
       ]
     },
     {
-      "text": "Fighting also involved the Armed conflict with the Islamic State group, Afghanistan active from 2015 to 2025 against IS, and the Interstate armed conflict between Afghanistan and Pakistan active from 2024 to 2025 against Government of Pakistan.",
-      "source_ids": [
-        "ucdp-acd-26.1"
-      ]
-    },
-    {
-      "text": "Key events during these periods include the Soviet intervention in 1979 when Soviet forces entered Afghanistan, and the Taliban taking control of Kabul in 2021.",
+      "text": "Soviet forces entered Afghanistan on 27 December 1979, and UNHCR's figures for Afghans in Iran and Pakistan rise steeply from 1980.",
       "source_ids": [
         "ucdp-acd-26.1",
-        "un-news-2021-kabul"
+        "unhcr-pop-2026"
       ]
     }
   ],
   "when": [
     {
-      "text": "Refugees from Afghanistan in Iran and Pakistan combined numbered 500000 in 1979 and reached 6314110 in 1990.",
+      "text": "The combined figure rose from 500000 in 1979 to 6314110 in 1990.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
     },
     {
-      "text": "After Soviet forces entered Afghanistan in 1979, refugee figures in Iran and Pakistan rose steeply from 1980, while in 2002 returns from Pakistan and Iran were the largest in UNHCR data following the fall of the Taliban government.",
+      "text": "Returns to Afghanistan were largest in 2002, after the fall of the Taliban government, and returns in 2025 were on a similar scale, mostly from Iran.",
       "source_ids": [
-        "ucdp-acd-26.1",
         "unhcr-solutions-2026"
       ]
     },
     {
-      "text": "New arrivals in Iran and Pakistan followed when the Taliban took control of Kabul in 2021, and large returns of Afghans followed after Pakistan announced a repatriation plan in 2023.",
+      "text": "The Taliban took control of Kabul on 15 August 2021, and new arrivals in Iran and Pakistan followed.",
       "source_ids": [
         "un-news-2021-kabul",
-        "unhcr-pak-afg-returns-9",
-        "unhcr-solutions-2026"
+        "unhcr-pop-2026"
       ]
     }
   ],
   "how": [
     {
-      "text": "The sources don't say what travel routes people used or details of their living conditions.",
+      "text": "This page adds up refugees in Iran and Pakistan only, so its figures are not a total for every host country.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
     },
     {
-      "text": "Refugee figures for Iran and Pakistan represent year-end totals for those two host countries combined, rather than a complete total for all host countries.",
+      "text": "Iran's figure for 2022 follows a recount, and many Afghans are not counted as refugees.",
       "source_ids": [
         "unhcr-pop-2026"
-      ]
-    },
-    {
-      "text": "Internal displacement inside Afghanistan is measured separately through year-end totals of conflict-displaced people whom UNHCR protects or assists, alongside internal displacement estimates recorded by IDMC.",
-      "source_ids": [
-        "unhcr-pop-2026",
-        "idmc-conflict-2026"
       ]
     }
   ],
   "sources": [
     "unhcr-pop-2026",
     "ucdp-acd-26.1",
-    "un-news-2021-kabul",
     "unhcr-solutions-2026",
-    "unhcr-pak-afg-returns-9",
-    "idmc-conflict-2026"
+    "un-news-2021-kabul"
   ],
   "numbers": [
     500000,
-    758339,
-    1158538,
     6314110
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-28",
+  "generated_on": "2026-11-29",
   "factpack_hash": "3c2943e8513116ee",
-  "status": "failed_check",
+  "status": "live",
   "check": {
-    "attempts": 2,
-    "bad_numbers": [
-      "how: number word 'two' is not in the fact pack"
-    ],
+    "attempts": 1,
+    "bad_numbers": [],
     "bad_sources": []
   }
 }

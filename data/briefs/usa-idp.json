@@ -2,19 +2,13 @@
   "id": "usa-idp",
   "what": [
     {
-      "text": "This page follows people displaced inside the United States, as counted by IDMC, mostly by disasters.",
+      "text": "This page follows internal displacement in the United States, as recorded by IDMC.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
     },
     {
-      "text": "At the end of 2025, IDMC counted 43987 people still displaced by disasters inside the country; IDMC reports this figure only for some years.",
-      "source_ids": [
-        "idmc-disaster-2026"
-      ]
-    },
-    {
-      "text": "IDMC also recorded 732462 new displacements from disasters during 2025, a yearly count of movements, not people.",
+      "text": "IDMC's year-end count of people still displaced by disasters rose from 12896 in 2019 to 104611 in 2020.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
@@ -22,27 +16,27 @@
   ],
   "why": [
     {
-      "text": "Floods, mass movements, storms and wildfires are among the disasters recorded for the United States in IDMC's data.",
+      "text": "IDMC's disaster records for the United States list floods, storms, wildfires, mass movements and mixed disasters.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
     },
     {
-      "text": "The fact pack records no conflict-related displacement inside the country.",
+      "text": "UCDP records armed conflict over the government of the United States of America with al-Qaida from 2003 to 2017 and in 2019, and the sources used here do not link it to the internal displacement figures.",
       "source_ids": [
-        "idmc-disaster-2026"
+        "ucdp-acd-26.1"
       ]
     }
   ],
   "when": [
     {
-      "text": "IDMC's year-end figure for disaster displacement rose from 12896 in 2019 to 104611 in 2020, the main year of displacement in the data.",
+      "text": "The year-end count fell to 43987 by 2025.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
     },
     {
-      "text": "It was lower in the following years.",
+      "text": "The main year of displacement in the data is 2020.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
@@ -50,20 +44,21 @@
   ],
   "how": [
     {
-      "text": "The sources don't say where displaced people are living.",
+      "text": "In 2025, IDMC recorded 732462 new displacements by disasters: these count movements, not people.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
     },
     {
-      "text": "IDMC's new displacements count each forced move during a year, so someone forced to move twice is counted twice; they are a separate count from the year-end figure.",
+      "text": "No regional breakdown inside the United States is given in the sources used here.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
     }
   ],
   "sources": [
-    "idmc-disaster-2026"
+    "idmc-disaster-2026",
+    "ucdp-acd-26.1"
   ],
   "numbers": [
     12896,
@@ -71,16 +66,14 @@
     104611,
     732462
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-28",
-  "factpack_hash": "b696008366a8a561",
-  "status": "failed_check",
+  "generated_on": "2026-11-29",
+  "factpack_hash": "12067089da9bdb5a",
+  "status": "live",
   "check": {
-    "attempts": 2,
+    "attempts": 1,
     "bad_numbers": [],
-    "bad_sources": [
-      "how: new displacements (a yearly count of movements) written as people or a year-end total: 'IDMC's new displacements count each forced move during a year, so some'"
-    ]
+    "bad_sources": []
   }
 }

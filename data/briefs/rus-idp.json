@@ -13,17 +13,30 @@
       "source_ids": [
         "idmc-conflict-2026"
       ]
+    },
+    {
+      "text": "For 2013, IDMC estimated 34900 IDPs, while UNHCR's file shows no figure above zero for that year; IDMC and UNHCR count differently.",
+      "source_ids": [
+        "idmc-conflict-2026",
+        "unhcr-pop-2026"
+      ]
     }
   ],
   "why": [
     {
-      "text": "UCDP records an interstate armed conflict between Russia and Ukraine from 2022 to 2025, and armed conflict over the government of Russia in 2023 and 2024.",
+      "text": "UCDP records an interstate armed conflict between Russia and Ukraine from 2022 to 2025, and armed conflict over the government of Russia with LSR, RDK and Wagner in 2023 and 2024.",
       "source_ids": [
         "ucdp-acd-26.1"
       ]
     },
     {
-      "text": "IDMC's disaster records for Russia list floods, storms, wildfires, earthquakes and mass movements.",
+      "text": "It also records armed conflict with the Islamic State group in Russia from 2015 to 2020 and in 2024.",
+      "source_ids": [
+        "ucdp-acd-26.1"
+      ]
+    },
+    {
+      "text": "IDMC's disaster records for Russia list floods, storms, earthquakes, wildfires and mass movements.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
@@ -31,16 +44,15 @@
   ],
   "when": [
     {
-      "text": "IDMC's figures rose from 80000 in 2009 to 170517 in 2024, the main year of displacement in the data.",
+      "text": "IDMC's year-end figure rose from 80000 in 2009 to 170517 in 2024.",
       "source_ids": [
         "idmc-conflict-2026"
       ]
     },
     {
-      "text": "For 2013, IDMC estimated 34900 IDPs while UNHCR's file shows none.",
+      "text": "The main year of displacement in the data is 2024, and the figure was far lower by 2025.",
       "source_ids": [
-        "idmc-conflict-2026",
-        "unhcr-pop-2026"
+        "idmc-conflict-2026"
       ]
     }
   ],
@@ -53,7 +65,7 @@
       ]
     },
     {
-      "text": "The sources don't say where people went inside Russia.",
+      "text": "No regional breakdown inside Russia is given in the sources used here.",
       "source_ids": [
         "idmc-conflict-2026"
       ]
@@ -73,16 +85,14 @@
     80000,
     170517
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-28",
+  "generated_on": "2026-11-29",
   "factpack_hash": "b81e1a970891aad9",
-  "status": "failed_check",
+  "status": "live",
   "check": {
-    "attempts": 2,
-    "bad_numbers": [
-      "when: 3 numbers in this part (at most 2; years don't count)"
-    ],
+    "attempts": 1,
+    "bad_numbers": [],
     "bad_sources": []
   }
 }
