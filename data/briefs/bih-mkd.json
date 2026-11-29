@@ -1,0 +1,84 @@
+{
+  "id": "bih-mkd",
+  "what": [
+    {
+      "text": "This page follows refugees from Bosnia and Herzegovina living in North Macedonia, as counted by UNHCR at the end of each year.",
+      "source_ids": [
+        "unhcr-pop-2026"
+      ]
+    },
+    {
+      "text": "At the end of 2015, the last year with a figure, UNHCR counted 6 refugees from Bosnia and Herzegovina in North Macedonia, 0.0% of all refugees from Bosnia and Herzegovina that year.",
+      "source_ids": [
+        "unhcr-pop-2026"
+      ]
+    },
+    {
+      "text": "Serbia and Kosovo is the largest host of refugees from Bosnia and Herzegovina, followed by France and Denmark.",
+      "source_ids": [
+        "unhcr-pop-2026"
+      ]
+    }
+  ],
+  "why": [
+    {
+      "text": "UCDP records armed conflicts in Bosnia-Herzegovina from 1992 to 1995, over Serb, Croat and Bihaca Krajina territory.",
+      "source_ids": [
+        "ucdp-acd-26.1"
+      ]
+    },
+    {
+      "text": "The main year of displacement in the data, 1993, falls within those conflicts.",
+      "source_ids": [
+        "unhcr-pop-2026",
+        "ucdp-acd-26.1"
+      ]
+    }
+  ],
+  "when": [
+    {
+      "text": "UNHCR's series for this group runs from 1993, at its highest figure, 28704 refugees, to 2015.",
+      "source_ids": [
+        "unhcr-pop-2026"
+      ]
+    },
+    {
+      "text": "It fell over the following years.",
+      "source_ids": [
+        "unhcr-pop-2026"
+      ]
+    }
+  ],
+  "how": [
+    {
+      "text": "The sources don't say which routes people took or where they live in North Macedonia.",
+      "source_ids": [
+        "unhcr-pop-2026"
+      ]
+    },
+    {
+      "text": "These are year-end totals for North Macedonia only, reported to UNHCR from 1993 to 2015.",
+      "source_ids": [
+        "unhcr-pop-2026"
+      ]
+    }
+  ],
+  "sources": [
+    "unhcr-pop-2026",
+    "ucdp-acd-26.1"
+  ],
+  "numbers": [
+    6,
+    28704
+  ],
+  "prompt_version": 3,
+  "writer": "AI",
+  "generated_on": "2026-11-29",
+  "factpack_hash": "d59e8a94078d12b8",
+  "status": "live",
+  "check": {
+    "attempts": 1,
+    "bad_numbers": [],
+    "bad_sources": []
+  }
+}
