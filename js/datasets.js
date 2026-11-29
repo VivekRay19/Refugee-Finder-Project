@@ -30,6 +30,16 @@ const mapsCard = (d) => `<article class="card dset" id="maps">
     <div class="dset__actions">${d.url ? `<a class="btn btn--sm btn--ghost" href="${esc(d.url)}" rel="noopener">${icon("external", { size: 14 })} Original source</a>` : ""}</div>
   </article>`;
 
+const licenceRow = (d) => {
+  const base = d.licence_url ? `<a href="${esc(d.licence_url)}" rel="noopener">${esc(d.licence)}</a>` : esc(d.licence || "");
+  if (!d.credit) return `<dt>Licence</dt><dd>${base}</dd>`;
+  // IDMC-derived data: the stricter terms, with credit, changes and the share-alike note
+  return `<dt>Licence</dt><dd>${base}${d.terms_url ? ` · <a href="${esc(d.terms_url)}" rel="noopener">IDMC terms</a>` : ""}</dd>
+        <dt>Credit</dt><dd>${esc(d.credit)}</dd>
+        <dt>Changes</dt><dd>${esc(d.changes)}</dd>
+        <dt>Sharing</dt><dd>${esc(d.share_note)}</dd>`;
+};
+
 const main = document.getElementById("main");
 main.innerHTML = `<div class="page page--narrow">
   <h1>Datasets</h1>
@@ -48,16 +58,19 @@ main.innerHTML = `<div class="page page--narrow">
         ${d.release ? `<dt>Release</dt><dd>${esc(d.release)}</dd>` : ""}
         ${d.accessed ? `<dt>Accessed</dt><dd>${esc(d.accessed)}</dd>` : ""}
         ${(d.notes || []).length ? `<dt>Notes</dt><dd>${d.notes.map(esc).join("<br>")}</dd>` : ""}
-        <dt>Licence</dt><dd>${d.licence_url ? `<a href="${esc(d.licence_url)}" rel="noopener">${esc(d.licence)}</a>` : esc(d.licence || "")}</dd>
+        ${licenceRow(d)}
       </dl>
       ${c ? `<p class="small dset__cite" data-cite-for="${esc(d.id)}">${c.html}</p>` : ""}
       <div class="dset__actions">
         ${d.clean_file ? `<a class="btn btn--sm" href="${esc(d.clean_file)}" download>${icon("download", { size: 14 })} Clean file ${size(d.clean_file_bytes)}</a>` : ""}
         ${d.url ? `<a class="btn btn--sm btn--ghost" href="${esc(d.url)}" rel="noopener">${icon("external", { size: 14 })} Original source</a>` : ""}
-      </div></article>`;
+      </div>
+      ${d.credit ? `<p class="small muted dset__terms">Credit: ${esc(d.credit)} · Licence: ${esc(d.licence)} · Changes: ${esc(d.changes)}. Shared on the same terms (non-commercial, share-alike). <a href="data/clean/IDMC_README.txt" download>Read me</a></p>` : ""}
+    </article>`;
   }).join("")}
   </div>
   <p class="small muted" style="margin-top:24px">Original downloads are kept out of this site. EM-DAT disaster data is not included because its terms do not allow redistribution; disaster displacement comes from IDMC.</p>
+  <p class="small muted">IDMC data is used for non-commercial research under IDMC's terms.</p>
 </div>`;
 applyNumbers(main);
 for (const d of ds) {

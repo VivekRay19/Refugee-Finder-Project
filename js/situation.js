@@ -986,6 +986,7 @@ function sourcesHTML(el) {
   el.innerHTML = `${cited}
     <h3 class="sub-h"${cited ? "" : ' style="margin-top:0"'}>Datasets used</h3>
     <div class="table-wrap"><table class="table"><thead><tr><th scope="col">Dataset</th><th scope="col">Years</th><th scope="col">Release</th></tr></thead><tbody>${rows}</tbody></table></div>
+    ${ds.some((d) => d.credit) ? `<p class="small muted" style="margin-top:8px">${ds.filter((d) => d.credit).map((d) => `${esc(d.credit)} data (${esc(d.release)}): <a href="${esc(d.licence_url)}" rel="noopener">${esc(d.licence)}</a> · <a href="${esc(d.terms_url)}" rel="noopener">IDMC terms</a> · Credit: ${esc(d.credit)} · Changes: ${esc(d.changes)}. Shared on the same terms (non-commercial, share-alike).`).filter((x, i, a) => a.indexOf(x) === i).join("<br>")}</p>` : ""}
     ${reading ? `<h3 class="sub-h">Reading list</h3><div class="readings">${reading}</div>` : `<p class="muted" style="margin-top:16px">No readings added for this situation yet.</p>`}
     <div class="sources-actions"><button class="btn" type="button" data-cite-all>Cite all (APA)</button>
       <a href="request.html?about=${encodeURIComponent(S.title)}">Missing something? Request data or a source &rsaquo;</a></div>`;

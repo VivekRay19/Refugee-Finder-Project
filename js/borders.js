@@ -10,7 +10,7 @@ let seq = 0;
 export function bordersNoteHTML() {
   const id = `borders-note-${++seq}`;
   return `<button type="button" class="linklike map-src__about" popovertarget="${id}">About borders</button><div id="${id}" popover class="borders-pop" role="note">
-      <p class="borders-pop__h">About borders</p><p>${esc(MAP_SOURCE.bordersNote)}</p><p><a href="datasets.html#maps">Map data on the Datasets page &rsaquo;</a></p></div>`;
+      <p class="borders-pop__h">About borders</p><p>${esc(MAP_SOURCE.bordersNote)}</p><p><a href="datasets.html#maps">Map data on the Datasets page &rsaquo;</a></p><p class="small muted">IDMC data is used for non-commercial research under IDMC's terms.</p></div>`;
 }
 
 /** Put each borders popover under root next to its link when it opens (above it if there is no room below). */
