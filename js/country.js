@@ -114,9 +114,10 @@ try {
   const FLOW = { idmc_conflict_new: ["New displacements from conflict and violence (IDMC)", C.idp, "conflict"],
     idmc_disaster_new: ["New displacements from disasters (IDMC)", C.context, "disaster"] };
   for (const k of idmcFlows) {
-    const pts = c.internal[k].filter(([, v]) => v != null).map(([year, value]) => ({ year, value }));
+    const allPts = c.internal[k].map(([year, value]) => ({ year, value }));         // a year IDMC gives no figure for keeps its row: "no data"
+    const pts = allPts.filter((p) => p.value != null);
     const [title, color, word] = FLOW[k];
-    const y0 = pts[0].year, y1 = pts[pts.length - 1].year;
+    const y0 = allPts[0].year, y1 = allPts[allPts.length - 1].year;      // the range includes a "no data" year at either end
     const domain = Array.from({ length: y1 - y0 + 1 }, (_, i) => y0 + i);
     chartBlock(document.getElementById(`flow-${k}`), {
       id: `${iso}-${k}`, filename: `${iso}_${k}`, title: `${title}, ${y0 === y1 ? y0 : `${y0} to ${y1}`}`,
@@ -136,7 +137,8 @@ try {
           Plot.ruleY([0], { stroke: "var(--line-strong)" }),
           Plot.tip(pts, Plot.pointerX({ x: "year", y: "value", title: (d) => `${d.year}: ${fmt(d.value)} new displacements (${word})` }))] });
       },
-      table: { columns: [{ key: "year", label: "Year", type: "year" }, { key: "value", label: `New displacements (${word})`, type: "num" }], rows: pts },
+      table: { columns: [{ key: "year", label: "Year", type: "year" }, { key: "value", label: `New displacements (${word})`, type: "num" }],
+        rows: allPts },
     });
   }
   // an area India's official map doesn't show separately: the note in place of the mini map (whose figures: the page's)

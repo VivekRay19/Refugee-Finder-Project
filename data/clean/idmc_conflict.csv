@@ -1,17 +1,17 @@
 source_id,measure_id,origin_iso3,host_iso3,year,value,is_estimate,footnote,raw_ref
 idmc-conflict-2026,idps_idmc_conflict,AFG,,2009,297000,,,conflict.csv#L2
-idmc-conflict-2026,idmc_conflict_new,AFG,,2009,0,,,conflict.csv#L2
-idmc-conflict-2026,idmc_conflict_new,AGO,,2009,0,,,conflict.csv#L3
+idmc-conflict-2026,idmc_conflict_new,AFG,,2009,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L2
+idmc-conflict-2026,idmc_conflict_new,AGO,,2009,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L3
 idmc-conflict-2026,idps_idmc_conflict,ARM,,2009,8400,,,conflict.csv#L4
-idmc-conflict-2026,idmc_conflict_new,ARM,,2009,0,,,conflict.csv#L4
+idmc-conflict-2026,idmc_conflict_new,ARM,,2009,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L4
 idmc-conflict-2026,idps_idmc_conflict,AZE,,2009,586013,,,conflict.csv#L5
-idmc-conflict-2026,idmc_conflict_new,AZE,,2009,0,,,conflict.csv#L5
+idmc-conflict-2026,idmc_conflict_new,AZE,,2009,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L5
 idmc-conflict-2026,idps_idmc_conflict,BDI,,2009,100000,,,conflict.csv#L6
-idmc-conflict-2026,idmc_conflict_new,BDI,,2009,0,,,conflict.csv#L6
+idmc-conflict-2026,idmc_conflict_new,BDI,,2009,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L6
 idmc-conflict-2026,idps_idmc_conflict,BGD,,2009,426490,,,conflict.csv#L7
 idmc-conflict-2026,idmc_conflict_new,BGD,,2009,5000,,,conflict.csv#L7
 idmc-conflict-2026,idps_idmc_conflict,BIH,,2009,113600,,,conflict.csv#L8
-idmc-conflict-2026,idmc_conflict_new,BIH,,2009,0,,,conflict.csv#L8
+idmc-conflict-2026,idmc_conflict_new,BIH,,2009,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L8
 idmc-conflict-2026,idps_idmc_conflict,CAF,,2009,162000,,,conflict.csv#L9
 idmc-conflict-2026,idmc_conflict_new,CAF,,2009,15000,,,conflict.csv#L9
 idmc-conflict-2026,idps_idmc_conflict,CIV,,2009,342000,,,conflict.csv#L10
@@ -19,58 +19,58 @@ idmc-conflict-2026,idmc_conflict_new,CIV,,2009,500,,,conflict.csv#L10
 idmc-conflict-2026,idps_idmc_conflict,COD,,2009,1900000,,,conflict.csv#L11
 idmc-conflict-2026,idmc_conflict_new,COD,,2009,1000000,,,conflict.csv#L11
 idmc-conflict-2026,idps_idmc_conflict,COG,,2009,7800,,,conflict.csv#L12
-idmc-conflict-2026,idmc_conflict_new,COG,,2009,0,,,conflict.csv#L12
+idmc-conflict-2026,idmc_conflict_new,COG,,2009,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L12
 idmc-conflict-2026,idps_idmc_conflict,COL,,2009,4915579,,,conflict.csv#L13
 idmc-conflict-2026,idmc_conflict_new,COL,,2009,286389,,,conflict.csv#L13
 idmc-conflict-2026,idps_idmc_conflict,CYP,,2009,201000,,,conflict.csv#L14
-idmc-conflict-2026,idmc_conflict_new,CYP,,2009,0,,,conflict.csv#L14
-idmc-conflict-2026,idmc_conflict_new,DZA,,2009,0,,,conflict.csv#L15
+idmc-conflict-2026,idmc_conflict_new,CYP,,2009,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L14
+idmc-conflict-2026,idmc_conflict_new,DZA,,2009,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L15
 idmc-conflict-2026,idps_idmc_conflict,ERI,,2009,10000,,,conflict.csv#L16
-idmc-conflict-2026,idmc_conflict_new,ERI,,2009,0,,,conflict.csv#L16
+idmc-conflict-2026,idmc_conflict_new,ERI,,2009,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L16
 idmc-conflict-2026,idps_idmc_conflict,ETH,,2009,350000,,,conflict.csv#L17
 idmc-conflict-2026,idmc_conflict_new,ETH,,2009,200000,,,conflict.csv#L17
 idmc-conflict-2026,idps_idmc_conflict,GEO,,2009,240000,,,conflict.csv#L18
-idmc-conflict-2026,idmc_conflict_new,GEO,,2009,0,,,conflict.csv#L18
-idmc-conflict-2026,idmc_conflict_new,GTM,,2009,0,,,conflict.csv#L19
+idmc-conflict-2026,idmc_conflict_new,GEO,,2009,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L18
+idmc-conflict-2026,idmc_conflict_new,GTM,,2009,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L19
 idmc-conflict-2026,idps_idmc_conflict,HRV,,2009,2400,,,conflict.csv#L20
-idmc-conflict-2026,idmc_conflict_new,HRV,,2009,0,,,conflict.csv#L20
+idmc-conflict-2026,idmc_conflict_new,HRV,,2009,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L20
 idmc-conflict-2026,idps_idmc_conflict,IDN,,2009,70000,,,conflict.csv#L21
 idmc-conflict-2026,idmc_conflict_new,IDN,,2009,500,,,conflict.csv#L21
 idmc-conflict-2026,idps_idmc_conflict,IND,,2009,500000,,,conflict.csv#L22
 idmc-conflict-2026,idmc_conflict_new,IND,,2009,33000,,,conflict.csv#L22
 idmc-conflict-2026,idps_idmc_conflict,IRQ,,2009,2764000,,,conflict.csv#L23
-idmc-conflict-2026,idmc_conflict_new,IRQ,,2009,0,,,conflict.csv#L23
-idmc-conflict-2026,idmc_conflict_new,ISR,,2009,0,,,conflict.csv#L24
+idmc-conflict-2026,idmc_conflict_new,IRQ,,2009,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L23
+idmc-conflict-2026,idmc_conflict_new,ISR,,2009,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L24
 idmc-conflict-2026,idps_idmc_conflict,KEN,,2009,250000,,,conflict.csv#L25
-idmc-conflict-2026,idmc_conflict_new,KEN,,2009,0,,,conflict.csv#L25
+idmc-conflict-2026,idmc_conflict_new,KEN,,2009,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L25
 idmc-conflict-2026,idps_idmc_conflict,LBN,,2009,90000,,,conflict.csv#L26
-idmc-conflict-2026,idmc_conflict_new,LBN,,2009,0,,,conflict.csv#L26
+idmc-conflict-2026,idmc_conflict_new,LBN,,2009,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L26
 idmc-conflict-2026,idps_idmc_conflict,LBR,,2009,23000,,,conflict.csv#L27
-idmc-conflict-2026,idmc_conflict_new,LBR,,2009,0,,,conflict.csv#L27
+idmc-conflict-2026,idmc_conflict_new,LBR,,2009,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L27
 idmc-conflict-2026,idps_idmc_conflict,LKA,,2009,400000,,,conflict.csv#L28
 idmc-conflict-2026,idmc_conflict_new,LKA,,2009,280000,,,conflict.csv#L28
 idmc-conflict-2026,idps_idmc_conflict,MEX,,2009,8000,,,conflict.csv#L29
-idmc-conflict-2026,idmc_conflict_new,MEX,,2009,0,,,conflict.csv#L29
+idmc-conflict-2026,idmc_conflict_new,MEX,,2009,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L29
 idmc-conflict-2026,idps_idmc_conflict,MKD,,2009,644,,,conflict.csv#L30
-idmc-conflict-2026,idmc_conflict_new,MKD,,2009,0,,,conflict.csv#L30
+idmc-conflict-2026,idmc_conflict_new,MKD,,2009,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L30
 idmc-conflict-2026,idps_idmc_conflict,MMR,,2009,470000,,,conflict.csv#L31
 idmc-conflict-2026,idmc_conflict_new,MMR,,2009,75000,,,conflict.csv#L31
 idmc-conflict-2026,idps_idmc_conflict,NER,,2009,11000,,,conflict.csv#L32
-idmc-conflict-2026,idmc_conflict_new,NER,,2009,0,,,conflict.csv#L32
+idmc-conflict-2026,idmc_conflict_new,NER,,2009,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L32
 idmc-conflict-2026,idmc_conflict_new,NGA,,2009,5000,,,conflict.csv#L33
 idmc-conflict-2026,idps_idmc_conflict,NPL,,2009,60000,,,conflict.csv#L34
 idmc-conflict-2026,idmc_conflict_new,NPL,,2009,5000,,,conflict.csv#L34
 idmc-conflict-2026,idps_idmc_conflict,PAK,,2009,1230000,,,conflict.csv#L35
 idmc-conflict-2026,idmc_conflict_new,PAK,,2009,3000000,,,conflict.csv#L35
 idmc-conflict-2026,idps_idmc_conflict,PER,,2009,150000,,,conflict.csv#L36
-idmc-conflict-2026,idmc_conflict_new,PER,,2009,0,,,conflict.csv#L36
+idmc-conflict-2026,idmc_conflict_new,PER,,2009,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L36
 idmc-conflict-2026,idps_idmc_conflict,PHL,,2009,125000,,,conflict.csv#L37
 idmc-conflict-2026,idmc_conflict_new,PHL,,2009,400000,,,conflict.csv#L37
 idmc-conflict-2026,idps_idmc_conflict,PSE,,2009,160000,,,conflict.csv#L38
 idmc-conflict-2026,idmc_conflict_new,PSE,,2009,100000,,,conflict.csv#L38
 idmc-conflict-2026,idps_idmc_conflict,RUS,,2009,80000,,,conflict.csv#L39
-idmc-conflict-2026,idmc_conflict_new,RUS,,2009,0,,,conflict.csv#L39
-idmc-conflict-2026,idmc_conflict_new,RWA,,2009,0,,,conflict.csv#L40
+idmc-conflict-2026,idmc_conflict_new,RUS,,2009,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L39
+idmc-conflict-2026,idmc_conflict_new,RWA,,2009,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L40
 idmc-conflict-2026,idps_idmc_conflict,SDN,,2009,4900000,,,conflict.csv#L41
 idmc-conflict-2026,idmc_conflict_new,SDN,,2009,530000,,,conflict.csv#L41
 idmc-conflict-2026,idps_idmc_conflict,SEN,,2009,24000,,,conflict.csv#L42
@@ -78,41 +78,41 @@ idmc-conflict-2026,idmc_conflict_new,SEN,,2009,1000,,,conflict.csv#L42
 idmc-conflict-2026,idps_idmc_conflict,SOM,,2009,1500000,,,conflict.csv#L43
 idmc-conflict-2026,idmc_conflict_new,SOM,,2009,400000,,,conflict.csv#L43
 idmc-conflict-2026,idps_idmc_conflict,SRB,,2009,225200,,,conflict.csv#L44
-idmc-conflict-2026,idmc_conflict_new,SRB,,2009,0,,,conflict.csv#L44
+idmc-conflict-2026,idmc_conflict_new,SRB,,2009,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L44
 idmc-conflict-2026,idps_idmc_conflict,SYR,,2009,433000,,,conflict.csv#L45
-idmc-conflict-2026,idmc_conflict_new,SYR,,2009,0,,,conflict.csv#L45
+idmc-conflict-2026,idmc_conflict_new,SYR,,2009,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L45
 idmc-conflict-2026,idps_idmc_conflict,TCD,,2009,168000,,,conflict.csv#L46
-idmc-conflict-2026,idmc_conflict_new,TCD,,2009,0,,,conflict.csv#L46
+idmc-conflict-2026,idmc_conflict_new,TCD,,2009,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L46
 idmc-conflict-2026,idps_idmc_conflict,TGO,,2009,10000,,,conflict.csv#L47
-idmc-conflict-2026,idmc_conflict_new,TGO,,2009,0,,,conflict.csv#L47
+idmc-conflict-2026,idmc_conflict_new,TGO,,2009,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L47
 idmc-conflict-2026,idps_idmc_conflict,TKM,,2009,4000,,,conflict.csv#L48
-idmc-conflict-2026,idmc_conflict_new,TKM,,2009,0,,,conflict.csv#L48
+idmc-conflict-2026,idmc_conflict_new,TKM,,2009,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L48
 idmc-conflict-2026,idps_idmc_conflict,TLS,,2009,400,,,conflict.csv#L49
 idmc-conflict-2026,idmc_conflict_new,TLS,,2009,100,,,conflict.csv#L49
 idmc-conflict-2026,idps_idmc_conflict,TUR,,2009,1000000,,,conflict.csv#L50
-idmc-conflict-2026,idmc_conflict_new,TUR,,2009,0,,,conflict.csv#L50
+idmc-conflict-2026,idmc_conflict_new,TUR,,2009,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L50
 idmc-conflict-2026,idps_idmc_conflict,UGA,,2009,435000,,,conflict.csv#L51
-idmc-conflict-2026,idmc_conflict_new,UGA,,2009,0,,,conflict.csv#L51
+idmc-conflict-2026,idmc_conflict_new,UGA,,2009,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L51
 idmc-conflict-2026,idps_idmc_conflict,UZB,,2009,3400,,,conflict.csv#L52
-idmc-conflict-2026,idmc_conflict_new,UZB,,2009,0,,,conflict.csv#L52
+idmc-conflict-2026,idmc_conflict_new,UZB,,2009,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L52
 idmc-conflict-2026,idps_idmc_conflict,XKX,,2009,19700,,,conflict.csv#L53
-idmc-conflict-2026,idmc_conflict_new,XKX,,2009,0,,,conflict.csv#L53
+idmc-conflict-2026,idmc_conflict_new,XKX,,2009,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L53
 idmc-conflict-2026,idps_idmc_conflict,YEM,,2009,175000,,,conflict.csv#L54
 idmc-conflict-2026,idmc_conflict_new,YEM,,2009,150000,,,conflict.csv#L54
 idmc-conflict-2026,idmc_conflict_new,ZWE,,2009,15000,,,conflict.csv#L55
 idmc-conflict-2026,idps_idmc_conflict,AFG,,2010,352000,,,conflict.csv#L56
 idmc-conflict-2026,idmc_conflict_new,AFG,,2010,102000,,,conflict.csv#L56
-idmc-conflict-2026,idmc_conflict_new,AGO,,2010,0,,,conflict.csv#L57
+idmc-conflict-2026,idmc_conflict_new,AGO,,2010,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L57
 idmc-conflict-2026,idps_idmc_conflict,ARM,,2010,8400,,,conflict.csv#L58
-idmc-conflict-2026,idmc_conflict_new,ARM,,2010,0,,,conflict.csv#L58
+idmc-conflict-2026,idmc_conflict_new,ARM,,2010,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L58
 idmc-conflict-2026,idps_idmc_conflict,AZE,,2010,592860,,,conflict.csv#L59
-idmc-conflict-2026,idmc_conflict_new,AZE,,2010,0,,,conflict.csv#L59
+idmc-conflict-2026,idmc_conflict_new,AZE,,2010,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L59
 idmc-conflict-2026,idps_idmc_conflict,BDI,,2010,100000,,,conflict.csv#L60
-idmc-conflict-2026,idmc_conflict_new,BDI,,2010,0,,,conflict.csv#L60
+idmc-conflict-2026,idmc_conflict_new,BDI,,2010,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L60
 idmc-conflict-2026,idps_idmc_conflict,BGD,,2010,426490,,,conflict.csv#L61
 idmc-conflict-2026,idmc_conflict_new,BGD,,2010,3500,,,conflict.csv#L61
 idmc-conflict-2026,idps_idmc_conflict,BIH,,2010,113365,,,conflict.csv#L62
-idmc-conflict-2026,idmc_conflict_new,BIH,,2010,0,,,conflict.csv#L62
+idmc-conflict-2026,idmc_conflict_new,BIH,,2010,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L62
 idmc-conflict-2026,idps_idmc_conflict,CAF,,2010,192000,,,conflict.csv#L63
 idmc-conflict-2026,idmc_conflict_new,CAF,,2010,24000,,,conflict.csv#L63
 idmc-conflict-2026,idps_idmc_conflict,CIV,,2010,521836,,,conflict.csv#L64
@@ -120,60 +120,60 @@ idmc-conflict-2026,idmc_conflict_new,CIV,,2010,2736,,,conflict.csv#L64
 idmc-conflict-2026,idps_idmc_conflict,COD,,2010,1700000,,,conflict.csv#L65
 idmc-conflict-2026,idmc_conflict_new,COD,,2010,400000,,,conflict.csv#L65
 idmc-conflict-2026,idps_idmc_conflict,COG,,2010,7800,,,conflict.csv#L66
-idmc-conflict-2026,idmc_conflict_new,COG,,2010,0,,,conflict.csv#L66
+idmc-conflict-2026,idmc_conflict_new,COG,,2010,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L66
 idmc-conflict-2026,idps_idmc_conflict,COL,,2010,5195620,,,conflict.csv#L67
 idmc-conflict-2026,idmc_conflict_new,COL,,2010,280041,,,conflict.csv#L67
 idmc-conflict-2026,idps_idmc_conflict,CYP,,2010,208000,,,conflict.csv#L68
-idmc-conflict-2026,idmc_conflict_new,CYP,,2010,0,,,conflict.csv#L68
-idmc-conflict-2026,idmc_conflict_new,DZA,,2010,0,,,conflict.csv#L69
+idmc-conflict-2026,idmc_conflict_new,CYP,,2010,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L68
+idmc-conflict-2026,idmc_conflict_new,DZA,,2010,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L69
 idmc-conflict-2026,idps_idmc_conflict,ERI,,2010,10000,,,conflict.csv#L70
-idmc-conflict-2026,idmc_conflict_new,ERI,,2010,0,,,conflict.csv#L70
+idmc-conflict-2026,idmc_conflict_new,ERI,,2010,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L70
 idmc-conflict-2026,idps_idmc_conflict,ETH,,2010,300000,,,conflict.csv#L71
-idmc-conflict-2026,idmc_conflict_new,ETH,,2010,0,,,conflict.csv#L71
+idmc-conflict-2026,idmc_conflict_new,ETH,,2010,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L71
 idmc-conflict-2026,idps_idmc_conflict,GEO,,2010,257000,,,conflict.csv#L72
-idmc-conflict-2026,idmc_conflict_new,GEO,,2010,0,,,conflict.csv#L72
-idmc-conflict-2026,idmc_conflict_new,GTM,,2010,0,,,conflict.csv#L73
+idmc-conflict-2026,idmc_conflict_new,GEO,,2010,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L72
+idmc-conflict-2026,idmc_conflict_new,GTM,,2010,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L73
 idmc-conflict-2026,idps_idmc_conflict,HRV,,2010,2285,,,conflict.csv#L74
-idmc-conflict-2026,idmc_conflict_new,HRV,,2010,0,,,conflict.csv#L74
+idmc-conflict-2026,idmc_conflict_new,HRV,,2010,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L74
 idmc-conflict-2026,idps_idmc_conflict,IDN,,2010,200000,,,conflict.csv#L75
 idmc-conflict-2026,idmc_conflict_new,IDN,,2010,35000,,,conflict.csv#L75
 idmc-conflict-2026,idps_idmc_conflict,IND,,2010,650000,,,conflict.csv#L76
 idmc-conflict-2026,idmc_conflict_new,IND,,2010,106500,,,conflict.csv#L76
 idmc-conflict-2026,idps_idmc_conflict,IRQ,,2010,2800000,,,conflict.csv#L77
-idmc-conflict-2026,idmc_conflict_new,IRQ,,2010,0,,,conflict.csv#L77
+idmc-conflict-2026,idmc_conflict_new,IRQ,,2010,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L77
 idmc-conflict-2026,idps_idmc_conflict,KEN,,2010,250000,,,conflict.csv#L79
-idmc-conflict-2026,idmc_conflict_new,KEN,,2010,0,,,conflict.csv#L79
+idmc-conflict-2026,idmc_conflict_new,KEN,,2010,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L79
 idmc-conflict-2026,idps_idmc_conflict,KGZ,,2010,75000,,,conflict.csv#L80
 idmc-conflict-2026,idmc_conflict_new,KGZ,,2010,300000,,,conflict.csv#L80
 idmc-conflict-2026,idmc_conflict_new,LAO,,2010,4400,,,conflict.csv#L81
 idmc-conflict-2026,idps_idmc_conflict,LBN,,2010,75000,,,conflict.csv#L82
-idmc-conflict-2026,idmc_conflict_new,LBN,,2010,0,,,conflict.csv#L82
+idmc-conflict-2026,idmc_conflict_new,LBN,,2010,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L82
 idmc-conflict-2026,idps_idmc_conflict,LBR,,2010,23000,,,conflict.csv#L83
-idmc-conflict-2026,idmc_conflict_new,LBR,,2010,0,,,conflict.csv#L83
+idmc-conflict-2026,idmc_conflict_new,LBR,,2010,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L83
 idmc-conflict-2026,idps_idmc_conflict,LKA,,2010,327000,,,conflict.csv#L84
-idmc-conflict-2026,idmc_conflict_new,LKA,,2010,0,,,conflict.csv#L84
+idmc-conflict-2026,idmc_conflict_new,LKA,,2010,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L84
 idmc-conflict-2026,idps_idmc_conflict,MEX,,2010,123000,,,conflict.csv#L85
 idmc-conflict-2026,idmc_conflict_new,MEX,,2010,115000,,,conflict.csv#L85
 idmc-conflict-2026,idps_idmc_conflict,MKD,,2010,644,,,conflict.csv#L86
-idmc-conflict-2026,idmc_conflict_new,MKD,,2010,0,,,conflict.csv#L86
+idmc-conflict-2026,idmc_conflict_new,MKD,,2010,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L86
 idmc-conflict-2026,idps_idmc_conflict,MMR,,2010,446000,,,conflict.csv#L87
 idmc-conflict-2026,idmc_conflict_new,MMR,,2010,73000,,,conflict.csv#L87
 idmc-conflict-2026,idps_idmc_conflict,NER,,2010,11000,,,conflict.csv#L88
-idmc-conflict-2026,idmc_conflict_new,NER,,2010,0,,,conflict.csv#L88
+idmc-conflict-2026,idmc_conflict_new,NER,,2010,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L88
 idmc-conflict-2026,idmc_conflict_new,NGA,,2010,5000,,,conflict.csv#L89
 idmc-conflict-2026,idps_idmc_conflict,NPL,,2010,50000,,,conflict.csv#L90
-idmc-conflict-2026,idmc_conflict_new,NPL,,2010,0,,,conflict.csv#L90
+idmc-conflict-2026,idmc_conflict_new,NPL,,2010,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L90
 idmc-conflict-2026,idps_idmc_conflict,PAK,,2010,980000,,,conflict.csv#L91
 idmc-conflict-2026,idmc_conflict_new,PAK,,2010,400000,,,conflict.csv#L91
 idmc-conflict-2026,idps_idmc_conflict,PER,,2010,150000,,,conflict.csv#L92
-idmc-conflict-2026,idmc_conflict_new,PER,,2010,0,,,conflict.csv#L92
+idmc-conflict-2026,idmc_conflict_new,PER,,2010,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L92
 idmc-conflict-2026,idps_idmc_conflict,PHL,,2010,15000,,,conflict.csv#L93
 idmc-conflict-2026,idmc_conflict_new,PHL,,2010,70000,,,conflict.csv#L93
 idmc-conflict-2026,idps_idmc_conflict,PSE,,2010,160000,,,conflict.csv#L94
 idmc-conflict-2026,idmc_conflict_new,PSE,,2010,600,,,conflict.csv#L94
 idmc-conflict-2026,idps_idmc_conflict,RUS,,2010,78000,,,conflict.csv#L95
-idmc-conflict-2026,idmc_conflict_new,RUS,,2010,0,,,conflict.csv#L95
-idmc-conflict-2026,idmc_conflict_new,RWA,,2010,0,,,conflict.csv#L96
+idmc-conflict-2026,idmc_conflict_new,RUS,,2010,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L95
+idmc-conflict-2026,idmc_conflict_new,RWA,,2010,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L96
 idmc-conflict-2026,idps_idmc_conflict,SDN,,2010,4800000,,,conflict.csv#L97
 idmc-conflict-2026,idmc_conflict_new,SDN,,2010,490000,,,conflict.csv#L97
 idmc-conflict-2026,idps_idmc_conflict,SEN,,2010,24000,,,conflict.csv#L98
@@ -181,41 +181,41 @@ idmc-conflict-2026,idmc_conflict_new,SEN,,2010,4000,,,conflict.csv#L98
 idmc-conflict-2026,idps_idmc_conflict,SOM,,2010,1500000,,,conflict.csv#L99
 idmc-conflict-2026,idmc_conflict_new,SOM,,2010,300000,,,conflict.csv#L99
 idmc-conflict-2026,idps_idmc_conflict,SRB,,2010,225100,,,conflict.csv#L100
-idmc-conflict-2026,idmc_conflict_new,SRB,,2010,0,,,conflict.csv#L100
+idmc-conflict-2026,idmc_conflict_new,SRB,,2010,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L100
 idmc-conflict-2026,idps_idmc_conflict,SYR,,2010,433000,,,conflict.csv#L101
-idmc-conflict-2026,idmc_conflict_new,SYR,,2010,0,,,conflict.csv#L101
+idmc-conflict-2026,idmc_conflict_new,SYR,,2010,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L101
 idmc-conflict-2026,idps_idmc_conflict,TCD,,2010,171000,,,conflict.csv#L102
-idmc-conflict-2026,idmc_conflict_new,TCD,,2010,0,,,conflict.csv#L102
+idmc-conflict-2026,idmc_conflict_new,TCD,,2010,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L102
 idmc-conflict-2026,idps_idmc_conflict,TGO,,2010,10000,,,conflict.csv#L103
-idmc-conflict-2026,idmc_conflict_new,TGO,,2010,0,,,conflict.csv#L103
+idmc-conflict-2026,idmc_conflict_new,TGO,,2010,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L103
 idmc-conflict-2026,idps_idmc_conflict,TKM,,2010,4000,,,conflict.csv#L104
-idmc-conflict-2026,idmc_conflict_new,TKM,,2010,0,,,conflict.csv#L104
+idmc-conflict-2026,idmc_conflict_new,TKM,,2010,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L104
 idmc-conflict-2026,idps_idmc_conflict,TLS,,2010,400,,,conflict.csv#L105
-idmc-conflict-2026,idmc_conflict_new,TLS,,2010,0,,,conflict.csv#L105
+idmc-conflict-2026,idmc_conflict_new,TLS,,2010,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L105
 idmc-conflict-2026,idps_idmc_conflict,TUR,,2010,1000000,,,conflict.csv#L106
-idmc-conflict-2026,idmc_conflict_new,TUR,,2010,0,,,conflict.csv#L106
+idmc-conflict-2026,idmc_conflict_new,TUR,,2010,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L106
 idmc-conflict-2026,idps_idmc_conflict,UGA,,2010,166000,,,conflict.csv#L107
-idmc-conflict-2026,idmc_conflict_new,UGA,,2010,0,,,conflict.csv#L107
+idmc-conflict-2026,idmc_conflict_new,UGA,,2010,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L107
 idmc-conflict-2026,idps_idmc_conflict,UZB,,2010,3400,,,conflict.csv#L108
-idmc-conflict-2026,idmc_conflict_new,UZB,,2010,0,,,conflict.csv#L108
+idmc-conflict-2026,idmc_conflict_new,UZB,,2010,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L108
 idmc-conflict-2026,idps_idmc_conflict,XKX,,2010,18300,,,conflict.csv#L109
-idmc-conflict-2026,idmc_conflict_new,XKX,,2010,0,,,conflict.csv#L109
+idmc-conflict-2026,idmc_conflict_new,XKX,,2010,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L109
 idmc-conflict-2026,idps_idmc_conflict,YEM,,2010,226000,,,conflict.csv#L110
 idmc-conflict-2026,idmc_conflict_new,YEM,,2010,176000,,,conflict.csv#L110
-idmc-conflict-2026,idmc_conflict_new,ZWE,,2010,0,,,conflict.csv#L111
+idmc-conflict-2026,idmc_conflict_new,ZWE,,2010,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L111
 idmc-conflict-2026,idps_idmc_conflict,AFG,,2011,450000,,,conflict.csv#L112
 idmc-conflict-2026,idmc_conflict_new,AFG,,2011,186000,,,conflict.csv#L112
-idmc-conflict-2026,idmc_conflict_new,AGO,,2011,0,,,conflict.csv#L113
+idmc-conflict-2026,idmc_conflict_new,AGO,,2011,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L113
 idmc-conflict-2026,idps_idmc_conflict,ARM,,2011,8400,,,conflict.csv#L114
-idmc-conflict-2026,idmc_conflict_new,ARM,,2011,0,,,conflict.csv#L114
+idmc-conflict-2026,idmc_conflict_new,ARM,,2011,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L114
 idmc-conflict-2026,idps_idmc_conflict,AZE,,2011,599192,,,conflict.csv#L115
-idmc-conflict-2026,idmc_conflict_new,AZE,,2011,0,,,conflict.csv#L115
+idmc-conflict-2026,idmc_conflict_new,AZE,,2011,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L115
 idmc-conflict-2026,idps_idmc_conflict,BDI,,2011,78800,,,conflict.csv#L116
-idmc-conflict-2026,idmc_conflict_new,BDI,,2011,0,,,conflict.csv#L116
+idmc-conflict-2026,idmc_conflict_new,BDI,,2011,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L116
 idmc-conflict-2026,idps_idmc_conflict,BGD,,2011,426490,,,conflict.csv#L117
 idmc-conflict-2026,idmc_conflict_new,BGD,,2011,600,,,conflict.csv#L117
 idmc-conflict-2026,idps_idmc_conflict,BIH,,2011,113000,,,conflict.csv#L118
-idmc-conflict-2026,idmc_conflict_new,BIH,,2011,0,,,conflict.csv#L118
+idmc-conflict-2026,idmc_conflict_new,BIH,,2011,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L118
 idmc-conflict-2026,idps_idmc_conflict,CAF,,2011,105206,,,conflict.csv#L119
 idmc-conflict-2026,idmc_conflict_new,CAF,,2011,22180,,,conflict.csv#L119
 idmc-conflict-2026,idps_idmc_conflict,CIV,,2011,247000,,,conflict.csv#L120
@@ -223,21 +223,21 @@ idmc-conflict-2026,idmc_conflict_new,CIV,,2011,1000000,,,conflict.csv#L120
 idmc-conflict-2026,idps_idmc_conflict,COD,,2011,1710000,,,conflict.csv#L121
 idmc-conflict-2026,idmc_conflict_new,COD,,2011,168000,,,conflict.csv#L121
 idmc-conflict-2026,idps_idmc_conflict,COG,,2011,7800,,,conflict.csv#L122
-idmc-conflict-2026,idmc_conflict_new,COG,,2011,0,,,conflict.csv#L122
+idmc-conflict-2026,idmc_conflict_new,COG,,2011,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L122
 idmc-conflict-2026,idps_idmc_conflict,COL,,2011,5281360,,,conflict.csv#L123
 idmc-conflict-2026,idmc_conflict_new,COL,,2011,102956,,,conflict.csv#L123
 idmc-conflict-2026,idps_idmc_conflict,CYP,,2011,208000,,,conflict.csv#L124
-idmc-conflict-2026,idmc_conflict_new,CYP,,2011,0,,,conflict.csv#L124
-idmc-conflict-2026,idmc_conflict_new,DZA,,2011,0,,,conflict.csv#L125
+idmc-conflict-2026,idmc_conflict_new,CYP,,2011,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L124
+idmc-conflict-2026,idmc_conflict_new,DZA,,2011,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L125
 idmc-conflict-2026,idps_idmc_conflict,ERI,,2011,10000,,,conflict.csv#L126
-idmc-conflict-2026,idmc_conflict_new,ERI,,2011,0,,,conflict.csv#L126
+idmc-conflict-2026,idmc_conflict_new,ERI,,2011,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L126
 idmc-conflict-2026,idps_idmc_conflict,ETH,,2011,350000,,,conflict.csv#L127
 idmc-conflict-2026,idmc_conflict_new,ETH,,2011,50000,,,conflict.csv#L127
 idmc-conflict-2026,idps_idmc_conflict,GEO,,2011,270000,,,conflict.csv#L128
-idmc-conflict-2026,idmc_conflict_new,GEO,,2011,0,,,conflict.csv#L128
-idmc-conflict-2026,idmc_conflict_new,GTM,,2011,0,,,conflict.csv#L129
+idmc-conflict-2026,idmc_conflict_new,GEO,,2011,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L128
+idmc-conflict-2026,idmc_conflict_new,GTM,,2011,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L129
 idmc-conflict-2026,idps_idmc_conflict,HRV,,2011,2059,,,conflict.csv#L130
-idmc-conflict-2026,idmc_conflict_new,HRV,,2011,0,,,conflict.csv#L130
+idmc-conflict-2026,idmc_conflict_new,HRV,,2011,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L130
 idmc-conflict-2026,idps_idmc_conflict,IDN,,2011,180000,,,conflict.csv#L131
 idmc-conflict-2026,idmc_conflict_new,IDN,,2011,15000,,,conflict.csv#L131
 idmc-conflict-2026,idps_idmc_conflict,IND,,2011,650000,,,conflict.csv#L132
@@ -248,83 +248,83 @@ idmc-conflict-2026,idmc_conflict_new,ISR,,2011,484,,,conflict.csv#L134
 idmc-conflict-2026,idps_idmc_conflict,KEN,,2011,250000,,,conflict.csv#L135
 idmc-conflict-2026,idmc_conflict_new,KEN,,2011,50000,,,conflict.csv#L135
 idmc-conflict-2026,idps_idmc_conflict,KGZ,,2011,67000,,,conflict.csv#L136
-idmc-conflict-2026,idmc_conflict_new,KGZ,,2011,0,,,conflict.csv#L136
-idmc-conflict-2026,idmc_conflict_new,LAO,,2011,0,,,conflict.csv#L137
+idmc-conflict-2026,idmc_conflict_new,KGZ,,2011,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L136
+idmc-conflict-2026,idmc_conflict_new,LAO,,2011,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L137
 idmc-conflict-2026,idps_idmc_conflict,LBN,,2011,47000,,,conflict.csv#L138
-idmc-conflict-2026,idmc_conflict_new,LBN,,2011,0,,,conflict.csv#L138
+idmc-conflict-2026,idmc_conflict_new,LBN,,2011,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L138
 idmc-conflict-2026,idps_idmc_conflict,LBR,,2011,23000,,,conflict.csv#L139
-idmc-conflict-2026,idmc_conflict_new,LBR,,2011,0,,,conflict.csv#L139
+idmc-conflict-2026,idmc_conflict_new,LBR,,2011,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L139
 idmc-conflict-2026,idps_idmc_conflict,LBY,,2011,154000,,,conflict.csv#L140
 idmc-conflict-2026,idmc_conflict_new,LBY,,2011,498000,,,conflict.csv#L140
 idmc-conflict-2026,idps_idmc_conflict,LKA,,2011,125000,,,conflict.csv#L141
-idmc-conflict-2026,idmc_conflict_new,LKA,,2011,0,,,conflict.csv#L141
+idmc-conflict-2026,idmc_conflict_new,LKA,,2011,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L141
 idmc-conflict-2026,idps_idmc_conflict,MEX,,2011,161900,,,conflict.csv#L142
 idmc-conflict-2026,idmc_conflict_new,MEX,,2011,26500,,,conflict.csv#L142
 idmc-conflict-2026,idps_idmc_conflict,MKD,,2011,644,,,conflict.csv#L143
-idmc-conflict-2026,idmc_conflict_new,MKD,,2011,0,,,conflict.csv#L143
+idmc-conflict-2026,idmc_conflict_new,MKD,,2011,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L143
 idmc-conflict-2026,idps_idmc_conflict,MMR,,2011,450000,,,conflict.csv#L144
 idmc-conflict-2026,idmc_conflict_new,MMR,,2011,50000,,,conflict.csv#L144
 idmc-conflict-2026,idps_idmc_conflict,NER,,2011,11000,,,conflict.csv#L145
-idmc-conflict-2026,idmc_conflict_new,NER,,2011,0,,,conflict.csv#L145
+idmc-conflict-2026,idmc_conflict_new,NER,,2011,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L145
 idmc-conflict-2026,idmc_conflict_new,NGA,,2011,65000,,,conflict.csv#L146
 idmc-conflict-2026,idps_idmc_conflict,NPL,,2011,50000,,,conflict.csv#L147
-idmc-conflict-2026,idmc_conflict_new,NPL,,2011,0,,,conflict.csv#L147
+idmc-conflict-2026,idmc_conflict_new,NPL,,2011,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L147
 idmc-conflict-2026,idps_idmc_conflict,PAK,,2011,900000,,,conflict.csv#L148
 idmc-conflict-2026,idmc_conflict_new,PAK,,2011,190000,,,conflict.csv#L148
 idmc-conflict-2026,idps_idmc_conflict,PER,,2011,150000,,,conflict.csv#L149
-idmc-conflict-2026,idmc_conflict_new,PER,,2011,0,,,conflict.csv#L149
+idmc-conflict-2026,idmc_conflict_new,PER,,2011,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L149
 idmc-conflict-2026,idps_idmc_conflict,PHL,,2011,46000,,,conflict.csv#L150
 idmc-conflict-2026,idmc_conflict_new,PHL,,2011,97000,,,conflict.csv#L150
 idmc-conflict-2026,idps_idmc_conflict,PSE,,2011,160000,,,conflict.csv#L151
 idmc-conflict-2026,idmc_conflict_new,PSE,,2011,1100,,,conflict.csv#L151
-idmc-conflict-2026,idmc_conflict_new,RUS,,2011,0,,,conflict.csv#L152
-idmc-conflict-2026,idmc_conflict_new,RWA,,2011,0,,,conflict.csv#L153
+idmc-conflict-2026,idmc_conflict_new,RUS,,2011,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L152
+idmc-conflict-2026,idmc_conflict_new,RWA,,2011,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L153
 idmc-conflict-2026,idps_idmc_conflict,SDN,,2011,2200000,,,conflict.csv#L154
 idmc-conflict-2026,idmc_conflict_new,SDN,,2011,115000,,,conflict.csv#L154
 idmc-conflict-2026,idps_idmc_conflict,SEN,,2011,24000,,,conflict.csv#L155
-idmc-conflict-2026,idmc_conflict_new,SEN,,2011,0,,,conflict.csv#L155
+idmc-conflict-2026,idmc_conflict_new,SEN,,2011,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L155
 idmc-conflict-2026,idps_idmc_conflict,SOM,,2011,1459000,,,conflict.csv#L156
 idmc-conflict-2026,idmc_conflict_new,SOM,,2011,100000,,,conflict.csv#L156
 idmc-conflict-2026,idps_idmc_conflict,SRB,,2011,225000,,,conflict.csv#L157
-idmc-conflict-2026,idmc_conflict_new,SRB,,2011,0,,,conflict.csv#L157
+idmc-conflict-2026,idmc_conflict_new,SRB,,2011,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L157
 idmc-conflict-2026,idps_idmc_conflict,SSD,,2011,350000,,,conflict.csv#L158
 idmc-conflict-2026,idmc_conflict_new,SSD,,2011,350000,,,conflict.csv#L158
 idmc-conflict-2026,idps_idmc_conflict,SYR,,2011,600000,,,conflict.csv#L159
 idmc-conflict-2026,idmc_conflict_new,SYR,,2011,156000,,,conflict.csv#L159
 idmc-conflict-2026,idps_idmc_conflict,TCD,,2011,126000,,,conflict.csv#L160
-idmc-conflict-2026,idmc_conflict_new,TCD,,2011,0,,,conflict.csv#L160
+idmc-conflict-2026,idmc_conflict_new,TCD,,2011,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L160
 idmc-conflict-2026,idps_idmc_conflict,TGO,,2011,10000,,,conflict.csv#L161
-idmc-conflict-2026,idmc_conflict_new,TGO,,2011,0,,,conflict.csv#L161
+idmc-conflict-2026,idmc_conflict_new,TGO,,2011,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L161
 idmc-conflict-2026,idps_idmc_conflict,THA,,2011,35000,,,conflict.csv#L162
 idmc-conflict-2026,idmc_conflict_new,THA,,2011,50000,,,conflict.csv#L162
 idmc-conflict-2026,idps_idmc_conflict,TKM,,2011,4000,,,conflict.csv#L163
-idmc-conflict-2026,idmc_conflict_new,TKM,,2011,0,,,conflict.csv#L163
+idmc-conflict-2026,idmc_conflict_new,TKM,,2011,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L163
 idmc-conflict-2026,idps_idmc_conflict,TLS,,2011,900,,,conflict.csv#L164
 idmc-conflict-2026,idmc_conflict_new,TLS,,2011,1000,,,conflict.csv#L164
 idmc-conflict-2026,idps_idmc_conflict,TUR,,2011,1000000,,,conflict.csv#L165
-idmc-conflict-2026,idmc_conflict_new,TUR,,2011,0,,,conflict.csv#L165
+idmc-conflict-2026,idmc_conflict_new,TUR,,2011,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L165
 idmc-conflict-2026,idps_idmc_conflict,UGA,,2011,30000,,,conflict.csv#L166
-idmc-conflict-2026,idmc_conflict_new,UGA,,2011,0,,,conflict.csv#L166
+idmc-conflict-2026,idmc_conflict_new,UGA,,2011,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L166
 idmc-conflict-2026,idps_idmc_conflict,UZB,,2011,3400,,,conflict.csv#L167
-idmc-conflict-2026,idmc_conflict_new,UZB,,2011,0,,,conflict.csv#L167
+idmc-conflict-2026,idmc_conflict_new,UZB,,2011,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L167
 idmc-conflict-2026,idps_idmc_conflict,XKX,,2011,18000,,,conflict.csv#L168
-idmc-conflict-2026,idmc_conflict_new,XKX,,2011,0,,,conflict.csv#L168
+idmc-conflict-2026,idmc_conflict_new,XKX,,2011,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L168
 idmc-conflict-2026,idps_idmc_conflict,YEM,,2011,463500,,,conflict.csv#L169
 idmc-conflict-2026,idmc_conflict_new,YEM,,2011,175000,,,conflict.csv#L169
-idmc-conflict-2026,idmc_conflict_new,ZWE,,2011,0,,,conflict.csv#L170
+idmc-conflict-2026,idmc_conflict_new,ZWE,,2011,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L170
 idmc-conflict-2026,idps_idmc_conflict,AFG,,2012,492000,,,conflict.csv#L171
 idmc-conflict-2026,idmc_conflict_new,AFG,,2012,100400,,,conflict.csv#L171
-idmc-conflict-2026,idmc_conflict_new,AGO,,2012,0,,,conflict.csv#L172
+idmc-conflict-2026,idmc_conflict_new,AGO,,2012,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L172
 idmc-conflict-2026,idps_idmc_conflict,ARM,,2012,8400,,,conflict.csv#L173
-idmc-conflict-2026,idmc_conflict_new,ARM,,2012,0,,,conflict.csv#L173
+idmc-conflict-2026,idmc_conflict_new,ARM,,2012,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L173
 idmc-conflict-2026,idps_idmc_conflict,AZE,,2012,600336,,,conflict.csv#L174
-idmc-conflict-2026,idmc_conflict_new,AZE,,2012,0,,,conflict.csv#L174
+idmc-conflict-2026,idmc_conflict_new,AZE,,2012,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L174
 idmc-conflict-2026,idps_idmc_conflict,BDI,,2012,78800,,,conflict.csv#L175
-idmc-conflict-2026,idmc_conflict_new,BDI,,2012,0,,,conflict.csv#L175
+idmc-conflict-2026,idmc_conflict_new,BDI,,2012,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L175
 idmc-conflict-2026,idps_idmc_conflict,BGD,,2012,426490,,,conflict.csv#L176
 idmc-conflict-2026,idmc_conflict_new,BGD,,2012,5000,,,conflict.csv#L176
 idmc-conflict-2026,idps_idmc_conflict,BIH,,2012,103449,,,conflict.csv#L177
-idmc-conflict-2026,idmc_conflict_new,BIH,,2012,0,,,conflict.csv#L177
+idmc-conflict-2026,idmc_conflict_new,BIH,,2012,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L177
 idmc-conflict-2026,idps_idmc_conflict,CAF,,2012,132000,,,conflict.csv#L178
 idmc-conflict-2026,idmc_conflict_new,CAF,,2012,106000,,,conflict.csv#L178
 idmc-conflict-2026,idps_idmc_conflict,CIV,,2012,80000,,,conflict.csv#L179
@@ -332,62 +332,62 @@ idmc-conflict-2026,idmc_conflict_new,CIV,,2012,24000,,,conflict.csv#L179
 idmc-conflict-2026,idps_idmc_conflict,COD,,2012,2700000,,,conflict.csv#L180
 idmc-conflict-2026,idmc_conflict_new,COD,,2012,1000000,,,conflict.csv#L180
 idmc-conflict-2026,idps_idmc_conflict,COG,,2012,7800,,,conflict.csv#L181
-idmc-conflict-2026,idmc_conflict_new,COG,,2012,0,,,conflict.csv#L181
+idmc-conflict-2026,idmc_conflict_new,COG,,2012,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L181
 idmc-conflict-2026,idps_idmc_conflict,COL,,2012,5454766,,,conflict.csv#L182
 idmc-conflict-2026,idmc_conflict_new,COL,,2012,230000,,,conflict.csv#L182
 idmc-conflict-2026,idps_idmc_conflict,CYP,,2012,210000,,,conflict.csv#L183
-idmc-conflict-2026,idmc_conflict_new,CYP,,2012,0,,,conflict.csv#L183
-idmc-conflict-2026,idmc_conflict_new,DZA,,2012,0,,,conflict.csv#L184
+idmc-conflict-2026,idmc_conflict_new,CYP,,2012,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L183
+idmc-conflict-2026,idmc_conflict_new,DZA,,2012,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L184
 idmc-conflict-2026,idps_idmc_conflict,ERI,,2012,10000,,,conflict.csv#L185
-idmc-conflict-2026,idmc_conflict_new,ERI,,2012,0,,,conflict.csv#L185
+idmc-conflict-2026,idmc_conflict_new,ERI,,2012,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L185
 idmc-conflict-2026,idps_idmc_conflict,ETH,,2012,350000,,,conflict.csv#L186
-idmc-conflict-2026,idmc_conflict_new,ETH,,2012,0,,,conflict.csv#L186
+idmc-conflict-2026,idmc_conflict_new,ETH,,2012,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L186
 idmc-conflict-2026,idps_idmc_conflict,GEO,,2012,279778,,,conflict.csv#L187
-idmc-conflict-2026,idmc_conflict_new,GEO,,2012,0,,,conflict.csv#L187
-idmc-conflict-2026,idmc_conflict_new,GTM,,2012,0,,,conflict.csv#L188
-idmc-conflict-2026,idmc_conflict_new,HRV,,2012,0,,,conflict.csv#L189
+idmc-conflict-2026,idmc_conflict_new,GEO,,2012,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L187
+idmc-conflict-2026,idmc_conflict_new,GTM,,2012,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L188
+idmc-conflict-2026,idmc_conflict_new,HRV,,2012,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L189
 idmc-conflict-2026,idps_idmc_conflict,IDN,,2012,170000,,,conflict.csv#L190
 idmc-conflict-2026,idmc_conflict_new,IDN,,2012,5000,,,conflict.csv#L190
 idmc-conflict-2026,idps_idmc_conflict,IND,,2012,1000000,,,conflict.csv#L191
 idmc-conflict-2026,idmc_conflict_new,IND,,2012,500000,,,conflict.csv#L191
 idmc-conflict-2026,idps_idmc_conflict,IRQ,,2012,2100000,,,conflict.csv#L192
-idmc-conflict-2026,idmc_conflict_new,IRQ,,2012,0,,,conflict.csv#L192
-idmc-conflict-2026,idmc_conflict_new,ISR,,2012,0,,,conflict.csv#L193
+idmc-conflict-2026,idmc_conflict_new,IRQ,,2012,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L192
+idmc-conflict-2026,idmc_conflict_new,ISR,,2012,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L193
 idmc-conflict-2026,idps_idmc_conflict,KEN,,2012,300000,,,conflict.csv#L194
 idmc-conflict-2026,idmc_conflict_new,KEN,,2012,118000,,,conflict.csv#L194
 idmc-conflict-2026,idps_idmc_conflict,KGZ,,2012,164000,,,conflict.csv#L195
-idmc-conflict-2026,idmc_conflict_new,KGZ,,2012,0,,,conflict.csv#L195
-idmc-conflict-2026,idmc_conflict_new,LAO,,2012,0,,,conflict.csv#L196
+idmc-conflict-2026,idmc_conflict_new,KGZ,,2012,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L195
+idmc-conflict-2026,idmc_conflict_new,LAO,,2012,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L196
 idmc-conflict-2026,idps_idmc_conflict,LBN,,2012,44600,,,conflict.csv#L197
-idmc-conflict-2026,idmc_conflict_new,LBN,,2012,0,,,conflict.csv#L197
+idmc-conflict-2026,idmc_conflict_new,LBN,,2012,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L197
 idmc-conflict-2026,idps_idmc_conflict,LBR,,2012,23000,,,conflict.csv#L198
-idmc-conflict-2026,idmc_conflict_new,LBR,,2012,0,,,conflict.csv#L198
+idmc-conflict-2026,idmc_conflict_new,LBR,,2012,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L198
 idmc-conflict-2026,idps_idmc_conflict,LBY,,2012,50000,,,conflict.csv#L199
-idmc-conflict-2026,idmc_conflict_new,LBY,,2012,0,,,conflict.csv#L199
+idmc-conflict-2026,idmc_conflict_new,LBY,,2012,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L199
 idmc-conflict-2026,idps_idmc_conflict,LKA,,2012,93000,,,conflict.csv#L200
-idmc-conflict-2026,idmc_conflict_new,LKA,,2012,0,,,conflict.csv#L200
+idmc-conflict-2026,idmc_conflict_new,LKA,,2012,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L200
 idmc-conflict-2026,idps_idmc_conflict,MEX,,2012,161900,,,conflict.csv#L201
-idmc-conflict-2026,idmc_conflict_new,MEX,,2012,0,,,conflict.csv#L201
+idmc-conflict-2026,idmc_conflict_new,MEX,,2012,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L201
 idmc-conflict-2026,idps_idmc_conflict,MKD,,2012,621,,,conflict.csv#L202
-idmc-conflict-2026,idmc_conflict_new,MKD,,2012,0,,,conflict.csv#L202
+idmc-conflict-2026,idmc_conflict_new,MKD,,2012,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L202
 idmc-conflict-2026,idps_idmc_conflict,MLI,,2012,230000,,,conflict.csv#L203
 idmc-conflict-2026,idmc_conflict_new,MLI,,2012,227000,,,conflict.csv#L203
 idmc-conflict-2026,idps_idmc_conflict,MMR,,2012,450000,,,conflict.csv#L204
 idmc-conflict-2026,idmc_conflict_new,MMR,,2012,166000,,,conflict.csv#L204
 idmc-conflict-2026,idps_idmc_conflict,NER,,2012,11000,,,conflict.csv#L205
-idmc-conflict-2026,idmc_conflict_new,NER,,2012,0,,,conflict.csv#L205
+idmc-conflict-2026,idmc_conflict_new,NER,,2012,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L205
 idmc-conflict-2026,idmc_conflict_new,NGA,,2012,63000,,,conflict.csv#L206
 idmc-conflict-2026,idps_idmc_conflict,NPL,,2012,50000,,,conflict.csv#L207
-idmc-conflict-2026,idmc_conflict_new,NPL,,2012,0,,,conflict.csv#L207
+idmc-conflict-2026,idmc_conflict_new,NPL,,2012,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L207
 idmc-conflict-2026,idps_idmc_conflict,PAK,,2012,758000,,,conflict.csv#L208
 idmc-conflict-2026,idmc_conflict_new,PAK,,2012,412000,,,conflict.csv#L208
 idmc-conflict-2026,idps_idmc_conflict,PER,,2012,150000,,,conflict.csv#L209
-idmc-conflict-2026,idmc_conflict_new,PER,,2012,0,,,conflict.csv#L209
+idmc-conflict-2026,idmc_conflict_new,PER,,2012,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L209
 idmc-conflict-2026,idmc_conflict_new,PHL,,2012,178000,,,conflict.csv#L210
 idmc-conflict-2026,idps_idmc_conflict,PSE,,2012,144500,,,conflict.csv#L211
 idmc-conflict-2026,idmc_conflict_new,PSE,,2012,12000,,,conflict.csv#L211
 idmc-conflict-2026,idps_idmc_conflict,RUS,,2012,29000,,,conflict.csv#L212
-idmc-conflict-2026,idmc_conflict_new,RUS,,2012,0,,,conflict.csv#L212
+idmc-conflict-2026,idmc_conflict_new,RUS,,2012,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L212
 idmc-conflict-2026,idps_idmc_conflict,SDN,,2012,3000000,,,conflict.csv#L213
 idmc-conflict-2026,idmc_conflict_new,SDN,,2012,500000,,,conflict.csv#L213
 idmc-conflict-2026,idps_idmc_conflict,SEN,,2012,22000,,,conflict.csv#L214
@@ -395,44 +395,44 @@ idmc-conflict-2026,idmc_conflict_new,SEN,,2012,168,,,conflict.csv#L214
 idmc-conflict-2026,idps_idmc_conflict,SOM,,2012,1350000,,,conflict.csv#L215
 idmc-conflict-2026,idmc_conflict_new,SOM,,2012,185000,,,conflict.csv#L215
 idmc-conflict-2026,idps_idmc_conflict,SRB,,2012,225000,,,conflict.csv#L216
-idmc-conflict-2026,idmc_conflict_new,SRB,,2012,0,,,conflict.csv#L216
+idmc-conflict-2026,idmc_conflict_new,SRB,,2012,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L216
 idmc-conflict-2026,idps_idmc_conflict,SSD,,2012,350000,,,conflict.csv#L217
 idmc-conflict-2026,idmc_conflict_new,SSD,,2012,190473,,,conflict.csv#L217
 idmc-conflict-2026,idps_idmc_conflict,SYR,,2012,3000000,,,conflict.csv#L218
 idmc-conflict-2026,idmc_conflict_new,SYR,,2012,2400000,,,conflict.csv#L218
 idmc-conflict-2026,idps_idmc_conflict,TCD,,2012,90000,,,conflict.csv#L219
-idmc-conflict-2026,idmc_conflict_new,TCD,,2012,0,,,conflict.csv#L219
+idmc-conflict-2026,idmc_conflict_new,TCD,,2012,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L219
 idmc-conflict-2026,idps_idmc_conflict,TGO,,2012,10000,,,conflict.csv#L220
 idmc-conflict-2026,idps_idmc_conflict,THA,,2012,35000,,,conflict.csv#L221
-idmc-conflict-2026,idmc_conflict_new,THA,,2012,0,,,conflict.csv#L221
+idmc-conflict-2026,idmc_conflict_new,THA,,2012,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L221
 idmc-conflict-2026,idps_idmc_conflict,TKM,,2012,4000,,,conflict.csv#L222
-idmc-conflict-2026,idmc_conflict_new,TKM,,2012,0,,,conflict.csv#L222
+idmc-conflict-2026,idmc_conflict_new,TKM,,2012,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L222
 idmc-conflict-2026,idps_idmc_conflict,TLS,,2012,900,,,conflict.csv#L223
-idmc-conflict-2026,idmc_conflict_new,TLS,,2012,0,,,conflict.csv#L223
+idmc-conflict-2026,idmc_conflict_new,TLS,,2012,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L223
 idmc-conflict-2026,idps_idmc_conflict,TUR,,2012,1000000,,,conflict.csv#L224
 idmc-conflict-2026,idmc_conflict_new,TUR,,2012,200,,,conflict.csv#L224
 idmc-conflict-2026,idps_idmc_conflict,UGA,,2012,30000,,,conflict.csv#L225
-idmc-conflict-2026,idmc_conflict_new,UGA,,2012,0,,,conflict.csv#L225
+idmc-conflict-2026,idmc_conflict_new,UGA,,2012,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L225
 idmc-conflict-2026,idps_idmc_conflict,UZB,,2012,3400,,,conflict.csv#L226
-idmc-conflict-2026,idmc_conflict_new,UZB,,2012,0,,,conflict.csv#L226
+idmc-conflict-2026,idmc_conflict_new,UZB,,2012,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L226
 idmc-conflict-2026,idps_idmc_conflict,XKX,,2012,17738,,,conflict.csv#L227
-idmc-conflict-2026,idmc_conflict_new,XKX,,2012,0,,,conflict.csv#L227
+idmc-conflict-2026,idmc_conflict_new,XKX,,2012,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L227
 idmc-conflict-2026,idps_idmc_conflict,YEM,,2012,385000,,,conflict.csv#L228
 idmc-conflict-2026,idmc_conflict_new,YEM,,2012,132000,,,conflict.csv#L228
 idmc-conflict-2026,idmc_conflict_new,ZWE,,2012,280,,,conflict.csv#L229
 idmc-conflict-2026,idps_idmc_conflict,AFG,,2013,631000,,,conflict.csv#L230
 idmc-conflict-2026,idmc_conflict_new,AFG,,2013,124000,,,conflict.csv#L230
-idmc-conflict-2026,idmc_conflict_new,AGO,,2013,0,,,conflict.csv#L231
+idmc-conflict-2026,idmc_conflict_new,AGO,,2013,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L231
 idmc-conflict-2026,idps_idmc_conflict,ARM,,2013,8400,,,conflict.csv#L232
-idmc-conflict-2026,idmc_conflict_new,ARM,,2013,0,,,conflict.csv#L232
+idmc-conflict-2026,idmc_conflict_new,ARM,,2013,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L232
 idmc-conflict-2026,idps_idmc_conflict,AZE,,2013,543400,,,conflict.csv#L233
-idmc-conflict-2026,idmc_conflict_new,AZE,,2013,0,,,conflict.csv#L233
+idmc-conflict-2026,idmc_conflict_new,AZE,,2013,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L233
 idmc-conflict-2026,idps_idmc_conflict,BDI,,2013,78900,,,conflict.csv#L234
-idmc-conflict-2026,idmc_conflict_new,BDI,,2013,0,,,conflict.csv#L234
+idmc-conflict-2026,idmc_conflict_new,BDI,,2013,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L234
 idmc-conflict-2026,idps_idmc_conflict,BGD,,2013,426490,,,conflict.csv#L235
-idmc-conflict-2026,idmc_conflict_new,BGD,,2013,0,,,conflict.csv#L235
+idmc-conflict-2026,idmc_conflict_new,BGD,,2013,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L235
 idmc-conflict-2026,idps_idmc_conflict,BIH,,2013,103400,,,conflict.csv#L236
-idmc-conflict-2026,idmc_conflict_new,BIH,,2013,0,,,conflict.csv#L236
+idmc-conflict-2026,idmc_conflict_new,BIH,,2013,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L236
 idmc-conflict-2026,idps_idmc_conflict,CAF,,2013,935000,,,conflict.csv#L237
 idmc-conflict-2026,idmc_conflict_new,CAF,,2013,935000,,,conflict.csv#L237
 idmc-conflict-2026,idps_idmc_conflict,CIV,,2013,80000,,,conflict.csv#L238
@@ -440,111 +440,111 @@ idmc-conflict-2026,idmc_conflict_new,CIV,,2013,29500,,,conflict.csv#L238
 idmc-conflict-2026,idps_idmc_conflict,COD,,2013,2963700,,,conflict.csv#L239
 idmc-conflict-2026,idmc_conflict_new,COD,,2013,1000000,,,conflict.csv#L239
 idmc-conflict-2026,idps_idmc_conflict,COG,,2013,7800,,,conflict.csv#L240
-idmc-conflict-2026,idmc_conflict_new,COG,,2013,0,,,conflict.csv#L240
+idmc-conflict-2026,idmc_conflict_new,COG,,2013,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L240
 idmc-conflict-2026,idps_idmc_conflict,COL,,2013,5700000,,,conflict.csv#L241
 idmc-conflict-2026,idmc_conflict_new,COL,,2013,156918,,,conflict.csv#L241
 idmc-conflict-2026,idps_idmc_conflict,CYP,,2013,212400,,,conflict.csv#L242
-idmc-conflict-2026,idmc_conflict_new,CYP,,2013,0,,,conflict.csv#L242
-idmc-conflict-2026,idmc_conflict_new,DZA,,2013,0,,,conflict.csv#L243
+idmc-conflict-2026,idmc_conflict_new,CYP,,2013,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L242
+idmc-conflict-2026,idmc_conflict_new,DZA,,2013,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L243
 idmc-conflict-2026,idps_idmc_conflict,ERI,,2013,10000,,,conflict.csv#L244
-idmc-conflict-2026,idmc_conflict_new,ERI,,2013,0,,,conflict.csv#L244
+idmc-conflict-2026,idmc_conflict_new,ERI,,2013,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L244
 idmc-conflict-2026,idps_idmc_conflict,ETH,,2013,316000,,,conflict.csv#L245
 idmc-conflict-2026,idmc_conflict_new,ETH,,2013,178800,,,conflict.csv#L245
 idmc-conflict-2026,idps_idmc_conflict,GEO,,2013,206600,,,conflict.csv#L246
-idmc-conflict-2026,idmc_conflict_new,GEO,,2013,0,,,conflict.csv#L246
+idmc-conflict-2026,idmc_conflict_new,GEO,,2013,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L246
 idmc-conflict-2026,idps_idmc_conflict,GTM,,2013,242000,,,conflict.csv#L247
-idmc-conflict-2026,idmc_conflict_new,GTM,,2013,0,,,conflict.csv#L247
-idmc-conflict-2026,idmc_conflict_new,HRV,,2013,0,,,conflict.csv#L248
+idmc-conflict-2026,idmc_conflict_new,GTM,,2013,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L247
+idmc-conflict-2026,idmc_conflict_new,HRV,,2013,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L248
 idmc-conflict-2026,idps_idmc_conflict,IDN,,2013,90000,,,conflict.csv#L249
 idmc-conflict-2026,idmc_conflict_new,IDN,,2013,3000,,,conflict.csv#L249
 idmc-conflict-2026,idps_idmc_conflict,IND,,2013,526000,,,conflict.csv#L250
 idmc-conflict-2026,idmc_conflict_new,IND,,2013,64000,,,conflict.csv#L250
 idmc-conflict-2026,idps_idmc_conflict,IRQ,,2013,2100000,,,conflict.csv#L251
 idmc-conflict-2026,idmc_conflict_new,IRQ,,2013,11800,,,conflict.csv#L251
-idmc-conflict-2026,idmc_conflict_new,ISR,,2013,0,,,conflict.csv#L252
+idmc-conflict-2026,idmc_conflict_new,ISR,,2013,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L252
 idmc-conflict-2026,idps_idmc_conflict,KEN,,2013,412000,,,conflict.csv#L253
 idmc-conflict-2026,idmc_conflict_new,KEN,,2013,55000,,,conflict.csv#L253
-idmc-conflict-2026,idmc_conflict_new,KGZ,,2013,0,,,conflict.csv#L254
-idmc-conflict-2026,idmc_conflict_new,LAO,,2013,0,,,conflict.csv#L255
+idmc-conflict-2026,idmc_conflict_new,KGZ,,2013,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L254
+idmc-conflict-2026,idmc_conflict_new,LAO,,2013,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L255
 idmc-conflict-2026,idps_idmc_conflict,LBN,,2013,20000,,,conflict.csv#L256
-idmc-conflict-2026,idmc_conflict_new,LBN,,2013,0,,,conflict.csv#L256
+idmc-conflict-2026,idmc_conflict_new,LBN,,2013,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L256
 idmc-conflict-2026,idps_idmc_conflict,LBR,,2013,23000,,,conflict.csv#L257
 idmc-conflict-2026,idmc_conflict_new,LBR,,2013,10000,,,conflict.csv#L257
 idmc-conflict-2026,idps_idmc_conflict,LBY,,2013,59400,,,conflict.csv#L258
-idmc-conflict-2026,idmc_conflict_new,LBY,,2013,0,,,conflict.csv#L258
+idmc-conflict-2026,idmc_conflict_new,LBY,,2013,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L258
 idmc-conflict-2026,idps_idmc_conflict,LKA,,2013,90000,,,conflict.csv#L259
-idmc-conflict-2026,idmc_conflict_new,LKA,,2013,0,,,conflict.csv#L259
+idmc-conflict-2026,idmc_conflict_new,LKA,,2013,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L259
 idmc-conflict-2026,idps_idmc_conflict,MEX,,2013,160000,,,conflict.csv#L260
 idmc-conflict-2026,idmc_conflict_new,MEX,,2013,20000,,,conflict.csv#L260
 idmc-conflict-2026,idps_idmc_conflict,MKD,,2013,330,,,conflict.csv#L261
-idmc-conflict-2026,idmc_conflict_new,MKD,,2013,0,,,conflict.csv#L261
+idmc-conflict-2026,idmc_conflict_new,MKD,,2013,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L261
 idmc-conflict-2026,idps_idmc_conflict,MLI,,2013,218000,,,conflict.csv#L262
 idmc-conflict-2026,idmc_conflict_new,MLI,,2013,123000,,,conflict.csv#L262
 idmc-conflict-2026,idps_idmc_conflict,MMR,,2013,640900,,,conflict.csv#L263
 idmc-conflict-2026,idmc_conflict_new,MMR,,2013,53946,,,conflict.csv#L263
 idmc-conflict-2026,idps_idmc_conflict,NER,,2013,11000,,,conflict.csv#L264
-idmc-conflict-2026,idmc_conflict_new,NER,,2013,0,,,conflict.csv#L264
+idmc-conflict-2026,idmc_conflict_new,NER,,2013,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L264
 idmc-conflict-2026,idps_idmc_conflict,NGA,,2013,3300000,,,conflict.csv#L265
 idmc-conflict-2026,idmc_conflict_new,NGA,,2013,470500,,,conflict.csv#L265
 idmc-conflict-2026,idps_idmc_conflict,NPL,,2013,50000,,,conflict.csv#L266
-idmc-conflict-2026,idmc_conflict_new,NPL,,2013,0,,,conflict.csv#L266
+idmc-conflict-2026,idmc_conflict_new,NPL,,2013,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L266
 idmc-conflict-2026,idps_idmc_conflict,PAK,,2013,746700,,,conflict.csv#L267
 idmc-conflict-2026,idmc_conflict_new,PAK,,2013,140000,,,conflict.csv#L267
 idmc-conflict-2026,idps_idmc_conflict,PER,,2013,150000,,,conflict.csv#L268
-idmc-conflict-2026,idmc_conflict_new,PER,,2013,0,,,conflict.csv#L268
+idmc-conflict-2026,idmc_conflict_new,PER,,2013,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L268
 idmc-conflict-2026,idps_idmc_conflict,PHL,,2013,115800,,,conflict.csv#L269
 idmc-conflict-2026,idmc_conflict_new,PHL,,2013,327351,,,conflict.csv#L269
 idmc-conflict-2026,idps_idmc_conflict,PSE,,2013,146000,,,conflict.csv#L270
 idmc-conflict-2026,idmc_conflict_new,PSE,,2013,1100,,,conflict.csv#L270
 idmc-conflict-2026,idps_idmc_conflict,RUS,,2013,34900,,,conflict.csv#L271
-idmc-conflict-2026,idmc_conflict_new,RUS,,2013,0,,,conflict.csv#L271
+idmc-conflict-2026,idmc_conflict_new,RUS,,2013,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L271
 idmc-conflict-2026,idps_idmc_conflict,SDN,,2013,2426700,,,conflict.csv#L272
 idmc-conflict-2026,idmc_conflict_new,SDN,,2013,470000,,,conflict.csv#L272
 idmc-conflict-2026,idps_idmc_conflict,SEN,,2013,24000,,,conflict.csv#L273
-idmc-conflict-2026,idmc_conflict_new,SEN,,2013,0,,,conflict.csv#L273
+idmc-conflict-2026,idmc_conflict_new,SEN,,2013,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L273
 idmc-conflict-2026,idps_idmc_conflict,SOM,,2013,1100000,,,conflict.csv#L274
 idmc-conflict-2026,idmc_conflict_new,SOM,,2013,80000,,,conflict.csv#L274
 idmc-conflict-2026,idps_idmc_conflict,SRB,,2013,97300,,,conflict.csv#L275
-idmc-conflict-2026,idmc_conflict_new,SRB,,2013,0,,,conflict.csv#L275
+idmc-conflict-2026,idmc_conflict_new,SRB,,2013,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L275
 idmc-conflict-2026,idps_idmc_conflict,SSD,,2013,383000,,,conflict.csv#L276
 idmc-conflict-2026,idmc_conflict_new,SSD,,2013,383000,,,conflict.csv#L276
 idmc-conflict-2026,idps_idmc_conflict,SYR,,2013,6500000,,,conflict.csv#L277
 idmc-conflict-2026,idmc_conflict_new,SYR,,2013,3500000,,,conflict.csv#L277
 idmc-conflict-2026,idps_idmc_conflict,TCD,,2013,90000,,,conflict.csv#L278
-idmc-conflict-2026,idmc_conflict_new,TCD,,2013,0,,,conflict.csv#L278
+idmc-conflict-2026,idmc_conflict_new,TCD,,2013,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L278
 idmc-conflict-2026,idps_idmc_conflict,TGO,,2013,10000,,,conflict.csv#L279
-idmc-conflict-2026,idmc_conflict_new,TGO,,2013,0,,,conflict.csv#L279
+idmc-conflict-2026,idmc_conflict_new,TGO,,2013,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L279
 idmc-conflict-2026,idps_idmc_conflict,THA,,2013,35000,,,conflict.csv#L280
 idmc-conflict-2026,idmc_conflict_new,THA,,2013,100,,,conflict.csv#L280
 idmc-conflict-2026,idps_idmc_conflict,TKM,,2013,4000,,,conflict.csv#L281
-idmc-conflict-2026,idmc_conflict_new,TKM,,2013,0,,,conflict.csv#L281
+idmc-conflict-2026,idmc_conflict_new,TKM,,2013,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L281
 idmc-conflict-2026,idps_idmc_conflict,TLS,,2013,900,,,conflict.csv#L282
-idmc-conflict-2026,idmc_conflict_new,TLS,,2013,0,,,conflict.csv#L282
+idmc-conflict-2026,idmc_conflict_new,TLS,,2013,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L282
 idmc-conflict-2026,idps_idmc_conflict,TUR,,2013,953700,,,conflict.csv#L283
-idmc-conflict-2026,idmc_conflict_new,TUR,,2013,0,,,conflict.csv#L283
+idmc-conflict-2026,idmc_conflict_new,TUR,,2013,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L283
 idmc-conflict-2026,idps_idmc_conflict,UGA,,2013,29800,,,conflict.csv#L284
-idmc-conflict-2026,idmc_conflict_new,UGA,,2013,0,,,conflict.csv#L284
+idmc-conflict-2026,idmc_conflict_new,UGA,,2013,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L284
 idmc-conflict-2026,idps_idmc_conflict,UZB,,2013,3400,,,conflict.csv#L285
-idmc-conflict-2026,idmc_conflict_new,UZB,,2013,0,,,conflict.csv#L285
+idmc-conflict-2026,idmc_conflict_new,UZB,,2013,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L285
 idmc-conflict-2026,idps_idmc_conflict,XKX,,2013,17300,,,conflict.csv#L286
-idmc-conflict-2026,idmc_conflict_new,XKX,,2013,0,,,conflict.csv#L286
+idmc-conflict-2026,idmc_conflict_new,XKX,,2013,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L286
 idmc-conflict-2026,idps_idmc_conflict,YEM,,2013,307000,,,conflict.csv#L287
 idmc-conflict-2026,idmc_conflict_new,YEM,,2013,20000,,,conflict.csv#L287
-idmc-conflict-2026,idmc_conflict_new,ZWE,,2013,0,,,conflict.csv#L288
+idmc-conflict-2026,idmc_conflict_new,ZWE,,2013,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L288
 idmc-conflict-2026,idps_idmc_conflict,AB9,,2014,20000,,,conflict.csv#L289
-idmc-conflict-2026,idmc_conflict_new,AB9,,2014,0,,,conflict.csv#L289
+idmc-conflict-2026,idmc_conflict_new,AB9,,2014,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L289
 idmc-conflict-2026,idps_idmc_conflict,AFG,,2014,805409,,,conflict.csv#L290
 idmc-conflict-2026,idmc_conflict_new,AFG,,2014,156193,,,conflict.csv#L290
 idmc-conflict-2026,idps_idmc_conflict,ARM,,2014,8400,,,conflict.csv#L291
-idmc-conflict-2026,idmc_conflict_new,ARM,,2014,0,,,conflict.csv#L291
+idmc-conflict-2026,idmc_conflict_new,ARM,,2014,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L291
 idmc-conflict-2026,idps_idmc_conflict,AZE,,2014,568892,,,conflict.csv#L292
-idmc-conflict-2026,idmc_conflict_new,AZE,,2014,0,,,conflict.csv#L292
+idmc-conflict-2026,idmc_conflict_new,AZE,,2014,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L292
 idmc-conflict-2026,idps_idmc_conflict,BDI,,2014,77600,,,conflict.csv#L293
-idmc-conflict-2026,idmc_conflict_new,BDI,,2014,0,,,conflict.csv#L293
+idmc-conflict-2026,idmc_conflict_new,BDI,,2014,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L293
 idmc-conflict-2026,idps_idmc_conflict,BGD,,2014,426490,,,conflict.csv#L294
-idmc-conflict-2026,idmc_conflict_new,BGD,,2014,0,,,conflict.csv#L294
+idmc-conflict-2026,idmc_conflict_new,BGD,,2014,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L294
 idmc-conflict-2026,idps_idmc_conflict,BIH,,2014,100400,,,conflict.csv#L295
-idmc-conflict-2026,idmc_conflict_new,BIH,,2014,0,,,conflict.csv#L295
+idmc-conflict-2026,idmc_conflict_new,BIH,,2014,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L295
 idmc-conflict-2026,idps_idmc_conflict,CAF,,2014,438500,,,conflict.csv#L296
 idmc-conflict-2026,idmc_conflict_new,CAF,,2014,172700,,,conflict.csv#L296
 idmc-conflict-2026,idps_idmc_conflict,CIV,,2014,300900,,,conflict.csv#L297
@@ -554,23 +554,23 @@ idmc-conflict-2026,idmc_conflict_new,CMR,,2014,40000,,,conflict.csv#L298
 idmc-conflict-2026,idps_idmc_conflict,COD,,2014,2756600,,,conflict.csv#L299
 idmc-conflict-2026,idmc_conflict_new,COD,,2014,1003400,,,conflict.csv#L299
 idmc-conflict-2026,idps_idmc_conflict,COG,,2014,7800,,,conflict.csv#L300
-idmc-conflict-2026,idmc_conflict_new,COG,,2014,0,,,conflict.csv#L300
+idmc-conflict-2026,idmc_conflict_new,COG,,2014,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L300
 idmc-conflict-2026,idps_idmc_conflict,COL,,2014,6044151,,,conflict.csv#L301
 idmc-conflict-2026,idmc_conflict_new,COL,,2014,137214,,,conflict.csv#L301
 idmc-conflict-2026,idps_idmc_conflict,CYP,,2014,212400,,,conflict.csv#L302
-idmc-conflict-2026,idmc_conflict_new,CYP,,2014,0,,,conflict.csv#L302
+idmc-conflict-2026,idmc_conflict_new,CYP,,2014,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L302
 idmc-conflict-2026,idps_idmc_conflict,EGY,,2014,4071,,,conflict.csv#L303
 idmc-conflict-2026,idmc_conflict_new,EGY,,2014,4740,,,conflict.csv#L303
 idmc-conflict-2026,idps_idmc_conflict,ERI,,2014,10000,,,conflict.csv#L304
-idmc-conflict-2026,idmc_conflict_new,ERI,,2014,0,,,conflict.csv#L304
+idmc-conflict-2026,idmc_conflict_new,ERI,,2014,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L304
 idmc-conflict-2026,idps_idmc_conflict,ETH,,2014,397241,,,conflict.csv#L305
 idmc-conflict-2026,idmc_conflict_new,ETH,,2014,137073,,,conflict.csv#L305
 idmc-conflict-2026,idps_idmc_conflict,GEO,,2014,232704,,,conflict.csv#L306
-idmc-conflict-2026,idmc_conflict_new,GEO,,2014,0,,,conflict.csv#L306
+idmc-conflict-2026,idmc_conflict_new,GEO,,2014,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L306
 idmc-conflict-2026,idps_idmc_conflict,GTM,,2014,248516,,,conflict.csv#L307
 idmc-conflict-2026,idmc_conflict_new,GTM,,2014,1400,,,conflict.csv#L307
 idmc-conflict-2026,idps_idmc_conflict,HND,,2014,29356,,,conflict.csv#L308
-idmc-conflict-2026,idmc_conflict_new,HND,,2014,0,,,conflict.csv#L308
+idmc-conflict-2026,idmc_conflict_new,HND,,2014,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L308
 idmc-conflict-2026,idps_idmc_conflict,IDN,,2014,84000,,,conflict.csv#L309
 idmc-conflict-2026,idmc_conflict_new,IDN,,2014,800,,,conflict.csv#L309
 idmc-conflict-2026,idps_idmc_conflict,IND,,2014,853900,,,conflict.csv#L310
@@ -580,33 +580,33 @@ idmc-conflict-2026,idmc_conflict_new,IRQ,,2014,2176764,,,conflict.csv#L311
 idmc-conflict-2026,idmc_conflict_new,ISR,,2014,10000,,,conflict.csv#L312
 idmc-conflict-2026,idps_idmc_conflict,KEN,,2014,309200,,,conflict.csv#L313
 idmc-conflict-2026,idmc_conflict_new,KEN,,2014,220177,,,conflict.csv#L313
-idmc-conflict-2026,idmc_conflict_new,LAO,,2014,0,,,conflict.csv#L314
+idmc-conflict-2026,idmc_conflict_new,LAO,,2014,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L314
 idmc-conflict-2026,idps_idmc_conflict,LBN,,2014,19719,,,conflict.csv#L315
-idmc-conflict-2026,idmc_conflict_new,LBN,,2014,0,,,conflict.csv#L315
+idmc-conflict-2026,idmc_conflict_new,LBN,,2014,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L315
 idmc-conflict-2026,idps_idmc_conflict,LBR,,2014,23000,,,conflict.csv#L316
-idmc-conflict-2026,idmc_conflict_new,LBR,,2014,0,,,conflict.csv#L316
+idmc-conflict-2026,idmc_conflict_new,LBR,,2014,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L316
 idmc-conflict-2026,idps_idmc_conflict,LBY,,2014,400000,,,conflict.csv#L317
 idmc-conflict-2026,idmc_conflict_new,LBY,,2014,340600,,,conflict.csv#L317
 idmc-conflict-2026,idps_idmc_conflict,LKA,,2014,90000,,,conflict.csv#L318
-idmc-conflict-2026,idmc_conflict_new,LKA,,2014,0,,,conflict.csv#L318
+idmc-conflict-2026,idmc_conflict_new,LKA,,2014,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L318
 idmc-conflict-2026,idps_idmc_conflict,MEX,,2014,281418,,,conflict.csv#L319
 idmc-conflict-2026,idmc_conflict_new,MEX,,2014,9024,,,conflict.csv#L319
 idmc-conflict-2026,idps_idmc_conflict,MKD,,2014,224,,,conflict.csv#L320
-idmc-conflict-2026,idmc_conflict_new,MKD,,2014,0,,,conflict.csv#L320
+idmc-conflict-2026,idmc_conflict_new,MKD,,2014,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L320
 idmc-conflict-2026,idps_idmc_conflict,MLI,,2014,61600,,,conflict.csv#L321
 idmc-conflict-2026,idmc_conflict_new,MLI,,2014,19200,,,conflict.csv#L321
 idmc-conflict-2026,idps_idmc_conflict,MMR,,2014,645261,,,conflict.csv#L322
 idmc-conflict-2026,idmc_conflict_new,MMR,,2014,6200,,,conflict.csv#L322
 idmc-conflict-2026,idps_idmc_conflict,NER,,2014,11000,,,conflict.csv#L323
-idmc-conflict-2026,idmc_conflict_new,NER,,2014,0,,,conflict.csv#L323
+idmc-conflict-2026,idmc_conflict_new,NER,,2014,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L323
 idmc-conflict-2026,idps_idmc_conflict,NGA,,2014,1075300,,,conflict.csv#L324
 idmc-conflict-2026,idmc_conflict_new,NGA,,2014,975300,,,conflict.csv#L324
 idmc-conflict-2026,idps_idmc_conflict,NPL,,2014,50000,,,conflict.csv#L325
-idmc-conflict-2026,idmc_conflict_new,NPL,,2014,0,,,conflict.csv#L325
+idmc-conflict-2026,idmc_conflict_new,NPL,,2014,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L325
 idmc-conflict-2026,idps_idmc_conflict,PAK,,2014,1900000,,,conflict.csv#L326
 idmc-conflict-2026,idmc_conflict_new,PAK,,2014,907000,,,conflict.csv#L326
 idmc-conflict-2026,idps_idmc_conflict,PER,,2014,150000,,,conflict.csv#L327
-idmc-conflict-2026,idmc_conflict_new,PER,,2014,0,,,conflict.csv#L327
+idmc-conflict-2026,idmc_conflict_new,PER,,2014,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L327
 idmc-conflict-2026,idps_idmc_conflict,PHL,,2014,77700,,,conflict.csv#L328
 idmc-conflict-2026,idmc_conflict_new,PHL,,2014,123800,,,conflict.csv#L328
 idmc-conflict-2026,idps_idmc_conflict,PNG,,2014,7500,,,conflict.csv#L329
@@ -614,57 +614,57 @@ idmc-conflict-2026,idmc_conflict_new,PNG,,2014,1200,,,conflict.csv#L329
 idmc-conflict-2026,idps_idmc_conflict,PSE,,2014,275000,,,conflict.csv#L330
 idmc-conflict-2026,idmc_conflict_new,PSE,,2014,501000,,,conflict.csv#L330
 idmc-conflict-2026,idps_idmc_conflict,RUS,,2014,25378,,,conflict.csv#L331
-idmc-conflict-2026,idmc_conflict_new,RUS,,2014,0,,,conflict.csv#L331
+idmc-conflict-2026,idmc_conflict_new,RUS,,2014,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L331
 idmc-conflict-2026,idps_idmc_conflict,SDN,,2014,3100000,,,conflict.csv#L332
 idmc-conflict-2026,idmc_conflict_new,SDN,,2014,557500,,,conflict.csv#L332
 idmc-conflict-2026,idps_idmc_conflict,SEN,,2014,24000,,,conflict.csv#L333
-idmc-conflict-2026,idmc_conflict_new,SEN,,2014,0,,,conflict.csv#L333
+idmc-conflict-2026,idmc_conflict_new,SEN,,2014,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L333
 idmc-conflict-2026,idmc_conflict_new,SLV,,2014,191205,,,conflict.csv#L334
 idmc-conflict-2026,idps_idmc_conflict,SOM,,2014,1106751,,,conflict.csv#L335
 idmc-conflict-2026,idmc_conflict_new,SOM,,2014,89000,,,conflict.csv#L335
 idmc-conflict-2026,idps_idmc_conflict,SRB,,2014,97300,,,conflict.csv#L336
-idmc-conflict-2026,idmc_conflict_new,SRB,,2014,0,,,conflict.csv#L336
+idmc-conflict-2026,idmc_conflict_new,SRB,,2014,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L336
 idmc-conflict-2026,idps_idmc_conflict,SSD,,2014,1498200,,,conflict.csv#L337
 idmc-conflict-2026,idmc_conflict_new,SSD,,2014,1304200,,,conflict.csv#L337
 idmc-conflict-2026,idps_idmc_conflict,SYR,,2014,7600000,,,conflict.csv#L338
 idmc-conflict-2026,idmc_conflict_new,SYR,,2014,1100000,,,conflict.csv#L338
 idmc-conflict-2026,idps_idmc_conflict,TCD,,2014,71000,,,conflict.csv#L339
-idmc-conflict-2026,idmc_conflict_new,TCD,,2014,0,,,conflict.csv#L339
+idmc-conflict-2026,idmc_conflict_new,TCD,,2014,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L339
 idmc-conflict-2026,idps_idmc_conflict,TGO,,2014,10000,,,conflict.csv#L340
-idmc-conflict-2026,idmc_conflict_new,TGO,,2014,0,,,conflict.csv#L340
+idmc-conflict-2026,idmc_conflict_new,TGO,,2014,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L340
 idmc-conflict-2026,idps_idmc_conflict,THA,,2014,35000,,,conflict.csv#L341
-idmc-conflict-2026,idmc_conflict_new,THA,,2014,0,,,conflict.csv#L341
+idmc-conflict-2026,idmc_conflict_new,THA,,2014,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L341
 idmc-conflict-2026,idps_idmc_conflict,TKM,,2014,4000,,,conflict.csv#L342
-idmc-conflict-2026,idmc_conflict_new,TKM,,2014,0,,,conflict.csv#L342
+idmc-conflict-2026,idmc_conflict_new,TKM,,2014,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L342
 idmc-conflict-2026,idps_idmc_conflict,TLS,,2014,900,,,conflict.csv#L343
 idmc-conflict-2026,idmc_conflict_new,TLS,,2014,2086,,,conflict.csv#L343
 idmc-conflict-2026,idps_idmc_conflict,TUR,,2014,953700,,,conflict.csv#L344
-idmc-conflict-2026,idmc_conflict_new,TUR,,2014,0,,,conflict.csv#L344
+idmc-conflict-2026,idmc_conflict_new,TUR,,2014,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L344
 idmc-conflict-2026,idps_idmc_conflict,UGA,,2014,29800,,,conflict.csv#L345
-idmc-conflict-2026,idmc_conflict_new,UGA,,2014,0,,,conflict.csv#L345
+idmc-conflict-2026,idmc_conflict_new,UGA,,2014,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L345
 idmc-conflict-2026,idps_idmc_conflict,UKR,,2014,646500,,,conflict.csv#L346
 idmc-conflict-2026,idmc_conflict_new,UKR,,2014,646500,,,conflict.csv#L346
 idmc-conflict-2026,idps_idmc_conflict,UZB,,2014,3400,,,conflict.csv#L347
-idmc-conflict-2026,idmc_conflict_new,UZB,,2014,0,,,conflict.csv#L347
+idmc-conflict-2026,idmc_conflict_new,UZB,,2014,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L347
 idmc-conflict-2026,idps_idmc_conflict,XKX,,2014,17113,,,conflict.csv#L348
-idmc-conflict-2026,idmc_conflict_new,XKX,,2014,0,,,conflict.csv#L348
+idmc-conflict-2026,idmc_conflict_new,XKX,,2014,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L348
 idmc-conflict-2026,idps_idmc_conflict,YEM,,2014,334090,,,conflict.csv#L349
 idmc-conflict-2026,idmc_conflict_new,YEM,,2014,100000,,,conflict.csv#L349
-idmc-conflict-2026,idmc_conflict_new,ZWE,,2014,0,,,conflict.csv#L350
+idmc-conflict-2026,idmc_conflict_new,ZWE,,2014,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L350
 idmc-conflict-2026,idps_idmc_conflict,AB9,,2015,82000,,,conflict.csv#L351
-idmc-conflict-2026,idmc_conflict_new,AB9,,2015,0,,,conflict.csv#L351
+idmc-conflict-2026,idmc_conflict_new,AB9,,2015,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L351
 idmc-conflict-2026,idps_idmc_conflict,AFG,,2015,1174306,,,conflict.csv#L352
 idmc-conflict-2026,idmc_conflict_new,AFG,,2015,335409,,,conflict.csv#L352
 idmc-conflict-2026,idps_idmc_conflict,ARM,,2015,8400,,,conflict.csv#L353
-idmc-conflict-2026,idmc_conflict_new,ARM,,2015,0,,,conflict.csv#L353
+idmc-conflict-2026,idmc_conflict_new,ARM,,2015,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L353
 idmc-conflict-2026,idps_idmc_conflict,AZE,,2015,564220,,,conflict.csv#L354
-idmc-conflict-2026,idmc_conflict_new,AZE,,2015,0,,,conflict.csv#L354
+idmc-conflict-2026,idmc_conflict_new,AZE,,2015,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L354
 idmc-conflict-2026,idps_idmc_conflict,BDI,,2015,99300,,,conflict.csv#L355
 idmc-conflict-2026,idmc_conflict_new,BDI,,2015,22844,,,conflict.csv#L355
 idmc-conflict-2026,idps_idmc_conflict,BGD,,2015,426438,,,conflict.csv#L356
-idmc-conflict-2026,idmc_conflict_new,BGD,,2015,0,,,conflict.csv#L356
+idmc-conflict-2026,idmc_conflict_new,BGD,,2015,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L356
 idmc-conflict-2026,idps_idmc_conflict,BIH,,2015,98300,,,conflict.csv#L357
-idmc-conflict-2026,idmc_conflict_new,BIH,,2015,0,,,conflict.csv#L357
+idmc-conflict-2026,idmc_conflict_new,BIH,,2015,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L357
 idmc-conflict-2026,idps_idmc_conflict,CAF,,2015,451986,,,conflict.csv#L358
 idmc-conflict-2026,idmc_conflict_new,CAF,,2015,209793,,,conflict.csv#L358
 idmc-conflict-2026,idps_idmc_conflict,CIV,,2015,303150,,,conflict.csv#L359
@@ -674,21 +674,21 @@ idmc-conflict-2026,idmc_conflict_new,CMR,,2015,70539,,,conflict.csv#L360
 idmc-conflict-2026,idps_idmc_conflict,COD,,2015,1500000,,,conflict.csv#L361
 idmc-conflict-2026,idmc_conflict_new,COD,,2015,621000,,,conflict.csv#L361
 idmc-conflict-2026,idps_idmc_conflict,COG,,2015,7800,,,conflict.csv#L362
-idmc-conflict-2026,idmc_conflict_new,COG,,2015,0,,,conflict.csv#L362
+idmc-conflict-2026,idmc_conflict_new,COG,,2015,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L362
 idmc-conflict-2026,idps_idmc_conflict,COL,,2015,6270436,,,conflict.csv#L363
 idmc-conflict-2026,idmc_conflict_new,COL,,2015,224324,,,conflict.csv#L363
 idmc-conflict-2026,idps_idmc_conflict,CYP,,2015,272400,,,conflict.csv#L364
-idmc-conflict-2026,idmc_conflict_new,CYP,,2015,0,,,conflict.csv#L364
+idmc-conflict-2026,idmc_conflict_new,CYP,,2015,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L364
 idmc-conflict-2026,idps_idmc_conflict,EGY,,2015,9068,,,conflict.csv#L365
 idmc-conflict-2026,idmc_conflict_new,EGY,,2015,8421,,,conflict.csv#L365
 idmc-conflict-2026,idps_idmc_conflict,ETH,,2015,450203,,,conflict.csv#L366
 idmc-conflict-2026,idmc_conflict_new,ETH,,2015,55835,,,conflict.csv#L366
 idmc-conflict-2026,idps_idmc_conflict,GEO,,2015,239191,,,conflict.csv#L367
-idmc-conflict-2026,idmc_conflict_new,GEO,,2015,0,,,conflict.csv#L367
+idmc-conflict-2026,idmc_conflict_new,GEO,,2015,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L367
 idmc-conflict-2026,idps_idmc_conflict,GTM,,2015,250850,,,conflict.csv#L368
-idmc-conflict-2026,idmc_conflict_new,GTM,,2015,0,,,conflict.csv#L368
+idmc-conflict-2026,idmc_conflict_new,GTM,,2015,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L368
 idmc-conflict-2026,idps_idmc_conflict,HND,,2015,174000,,,conflict.csv#L369
-idmc-conflict-2026,idmc_conflict_new,HND,,2015,0,,,conflict.csv#L369
+idmc-conflict-2026,idmc_conflict_new,HND,,2015,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L369
 idmc-conflict-2026,idps_idmc_conflict,IDN,,2015,6057,,,conflict.csv#L370
 idmc-conflict-2026,idmc_conflict_new,IDN,,2015,153,,,conflict.csv#L370
 idmc-conflict-2026,idps_idmc_conflict,IND,,2015,611763,,,conflict.csv#L371
@@ -696,19 +696,19 @@ idmc-conflict-2026,idmc_conflict_new,IND,,2015,1000,,,conflict.csv#L371
 idmc-conflict-2026,idps_idmc_conflict,IRQ,,2015,3290310,,,conflict.csv#L372
 idmc-conflict-2026,idmc_conflict_new,IRQ,,2015,1113546,,,conflict.csv#L372
 idmc-conflict-2026,idps_idmc_conflict,KEN,,2015,309200,,,conflict.csv#L374
-idmc-conflict-2026,idmc_conflict_new,KEN,,2015,0,,,conflict.csv#L374
+idmc-conflict-2026,idmc_conflict_new,KEN,,2015,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L374
 idmc-conflict-2026,idps_idmc_conflict,LBN,,2015,12419,,,conflict.csv#L375
 idmc-conflict-2026,idmc_conflict_new,LBN,,2015,3000,,,conflict.csv#L375
 idmc-conflict-2026,idps_idmc_conflict,LBY,,2015,500000,,,conflict.csv#L376
 idmc-conflict-2026,idmc_conflict_new,LBY,,2015,100000,,,conflict.csv#L376
 idmc-conflict-2026,idps_idmc_conflict,LKA,,2015,43977,,,conflict.csv#L377
-idmc-conflict-2026,idmc_conflict_new,LKA,,2015,0,,,conflict.csv#L377
+idmc-conflict-2026,idmc_conflict_new,LKA,,2015,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L377
 idmc-conflict-2026,idps_idmc_conflict,MEX,,2015,287430,,,conflict.csv#L378
 idmc-conflict-2026,idmc_conflict_new,MEX,,2015,6000,,,conflict.csv#L378
 idmc-conflict-2026,idps_idmc_conflict,MKD,,2015,199,,,conflict.csv#L379
-idmc-conflict-2026,idmc_conflict_new,MKD,,2015,0,,,conflict.csv#L379
+idmc-conflict-2026,idmc_conflict_new,MKD,,2015,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L379
 idmc-conflict-2026,idps_idmc_conflict,MLI,,2015,49883,,,conflict.csv#L380
-idmc-conflict-2026,idmc_conflict_new,MLI,,2015,0,,,conflict.csv#L380
+idmc-conflict-2026,idmc_conflict_new,MLI,,2015,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L380
 idmc-conflict-2026,idps_idmc_conflict,MMR,,2015,644000,,,conflict.csv#L381
 idmc-conflict-2026,idmc_conflict_new,MMR,,2015,16000,,,conflict.csv#L381
 idmc-conflict-2026,idps_idmc_conflict,NER,,2015,152926,,,conflict.csv#L382
@@ -716,23 +716,23 @@ idmc-conflict-2026,idmc_conflict_new,NER,,2015,46988,,,conflict.csv#L382
 idmc-conflict-2026,idps_idmc_conflict,NGA,,2015,2095812,,,conflict.csv#L383
 idmc-conflict-2026,idmc_conflict_new,NGA,,2015,736671,,,conflict.csv#L383
 idmc-conflict-2026,idps_idmc_conflict,NPL,,2015,50000,,,conflict.csv#L384
-idmc-conflict-2026,idmc_conflict_new,NPL,,2015,0,,,conflict.csv#L384
+idmc-conflict-2026,idmc_conflict_new,NPL,,2015,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L384
 idmc-conflict-2026,idps_idmc_conflict,PAK,,2015,1459312,,,conflict.csv#L385
-idmc-conflict-2026,idmc_conflict_new,PAK,,2015,0,,,conflict.csv#L385
+idmc-conflict-2026,idmc_conflict_new,PAK,,2015,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L385
 idmc-conflict-2026,idps_idmc_conflict,PER,,2015,60000,,,conflict.csv#L386
-idmc-conflict-2026,idmc_conflict_new,PER,,2015,0,,,conflict.csv#L386
+idmc-conflict-2026,idmc_conflict_new,PER,,2015,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L386
 idmc-conflict-2026,idps_idmc_conflict,PHL,,2015,62454,,,conflict.csv#L387
 idmc-conflict-2026,idmc_conflict_new,PHL,,2015,287970,,,conflict.csv#L387
 idmc-conflict-2026,idps_idmc_conflict,PNG,,2015,6300,,,conflict.csv#L388
-idmc-conflict-2026,idmc_conflict_new,PNG,,2015,0,,,conflict.csv#L388
+idmc-conflict-2026,idmc_conflict_new,PNG,,2015,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L388
 idmc-conflict-2026,idps_idmc_conflict,PSE,,2015,221425,,,conflict.csv#L389
 idmc-conflict-2026,idmc_conflict_new,PSE,,2015,741,,,conflict.csv#L389
 idmc-conflict-2026,idps_idmc_conflict,RUS,,2015,26607,,,conflict.csv#L390
-idmc-conflict-2026,idmc_conflict_new,RUS,,2015,0,,,conflict.csv#L390
+idmc-conflict-2026,idmc_conflict_new,RUS,,2015,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L390
 idmc-conflict-2026,idps_idmc_conflict,SDN,,2015,3182286,,,conflict.csv#L391
 idmc-conflict-2026,idmc_conflict_new,SDN,,2015,143760,,,conflict.csv#L391
 idmc-conflict-2026,idps_idmc_conflict,SEN,,2015,24000,,,conflict.csv#L392
-idmc-conflict-2026,idmc_conflict_new,SEN,,2015,0,,,conflict.csv#L392
+idmc-conflict-2026,idmc_conflict_new,SEN,,2015,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L392
 idmc-conflict-2026,idmc_conflict_new,SLV,,2015,170105,,,conflict.csv#L393
 idmc-conflict-2026,idps_idmc_conflict,SOM,,2015,1223000,,,conflict.csv#L394
 idmc-conflict-2026,idmc_conflict_new,SOM,,2015,90000,,,conflict.csv#L394
@@ -743,17 +743,17 @@ idmc-conflict-2026,idmc_conflict_new,SYR,,2015,1300000,,,conflict.csv#L396
 idmc-conflict-2026,idps_idmc_conflict,TCD,,2015,107157,,,conflict.csv#L397
 idmc-conflict-2026,idmc_conflict_new,TCD,,2015,36157,,,conflict.csv#L397
 idmc-conflict-2026,idps_idmc_conflict,TGO,,2015,3000,,,conflict.csv#L398
-idmc-conflict-2026,idmc_conflict_new,TGO,,2015,0,,,conflict.csv#L398
+idmc-conflict-2026,idmc_conflict_new,TGO,,2015,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L398
 idmc-conflict-2026,idps_idmc_conflict,THA,,2015,35000,,,conflict.csv#L399
-idmc-conflict-2026,idmc_conflict_new,THA,,2015,0,,,conflict.csv#L399
+idmc-conflict-2026,idmc_conflict_new,THA,,2015,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L399
 idmc-conflict-2026,idps_idmc_conflict,TUR,,2015,954000,,,conflict.csv#L400
-idmc-conflict-2026,idmc_conflict_new,TUR,,2015,0,,,conflict.csv#L400
+idmc-conflict-2026,idmc_conflict_new,TUR,,2015,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L400
 idmc-conflict-2026,idps_idmc_conflict,UGA,,2015,29776,,,conflict.csv#L401
-idmc-conflict-2026,idmc_conflict_new,UGA,,2015,0,,,conflict.csv#L401
+idmc-conflict-2026,idmc_conflict_new,UGA,,2015,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L401
 idmc-conflict-2026,idps_idmc_conflict,UKR,,2015,1678587,,,conflict.csv#L402
 idmc-conflict-2026,idmc_conflict_new,UKR,,2015,942418,,,conflict.csv#L402
 idmc-conflict-2026,idps_idmc_conflict,XKX,,2015,16862,,,conflict.csv#L403
-idmc-conflict-2026,idmc_conflict_new,XKX,,2015,0,,,conflict.csv#L403
+idmc-conflict-2026,idmc_conflict_new,XKX,,2015,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L403
 idmc-conflict-2026,idps_idmc_conflict,YEM,,2015,2509068,,,conflict.csv#L404
 idmc-conflict-2026,idmc_conflict_new,YEM,,2015,2174968,,,conflict.csv#L404
 idmc-conflict-2026,idps_idmc_conflict,AB9,,2016,20000,,,conflict.csv#L405
@@ -852,7 +852,7 @@ idmc-conflict-2026,idps_idmc_conflict,AB9,,2017,30874,,,conflict.csv#L462
 idmc-conflict-2026,idps_idmc_conflict,AFG,,2017,1286483,,,conflict.csv#L463
 idmc-conflict-2026,idmc_conflict_new,AFG,,2017,473892,,,conflict.csv#L463
 idmc-conflict-2026,idps_idmc_conflict,AZE,,2017,642982,,,conflict.csv#L464
-idmc-conflict-2026,idmc_conflict_new,AZE,,2017,0,,,conflict.csv#L464
+idmc-conflict-2026,idmc_conflict_new,AZE,,2017,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L464
 idmc-conflict-2026,idps_idmc_conflict,BDI,,2017,57258,,,conflict.csv#L465
 idmc-conflict-2026,idmc_conflict_new,BDI,,2017,13630,,,conflict.csv#L465
 idmc-conflict-2026,idps_idmc_conflict,BFA,,2017,4911,,,conflict.csv#L466
@@ -1015,7 +1015,7 @@ idmc-conflict-2026,idps_idmc_conflict,PER,,2018,59302,,,conflict.csv#L557
 idmc-conflict-2026,idps_idmc_conflict,PHL,,2018,300806,,,conflict.csv#L558
 idmc-conflict-2026,idmc_conflict_new,PHL,,2018,188314,,,conflict.csv#L558
 idmc-conflict-2026,idps_idmc_conflict,PNG,,2018,12423,,,conflict.csv#L559
-idmc-conflict-2026,idmc_conflict_new,PNG,,2018,0,,,conflict.csv#L559
+idmc-conflict-2026,idmc_conflict_new,PNG,,2018,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L559
 idmc-conflict-2026,idps_idmc_conflict,PSE,,2018,237556,,,conflict.csv#L560
 idmc-conflict-2026,idmc_conflict_new,PSE,,2018,490,,,conflict.csv#L560
 idmc-conflict-2026,idps_idmc_conflict,RUS,,2018,2279,,,conflict.csv#L561
@@ -1360,7 +1360,7 @@ idmc-conflict-2026,idmc_conflict_new,AFG,,2022,32424,,,conflict.csv#L764
 idmc-conflict-2026,idps_idmc_conflict,ARM,,2022,7600,,,conflict.csv#L765
 idmc-conflict-2026,idmc_conflict_new,ARM,,2022,7600,,,conflict.csv#L765
 idmc-conflict-2026,idps_idmc_conflict,AZE,,2022,658742,,,conflict.csv#L766
-idmc-conflict-2026,idmc_conflict_new,AZE,,2022,0,,,conflict.csv#L766
+idmc-conflict-2026,idmc_conflict_new,AZE,,2022,,,"IDMC's file writes 0 here and gives no rounded value; IDMC's own website shows nothing for this year, so it is treated as not reported.",conflict.csv#L766
 idmc-conflict-2026,idps_idmc_conflict,BDI,,2022,8495,,,conflict.csv#L767
 idmc-conflict-2026,idmc_conflict_new,BDI,,2022,601,,,conflict.csv#L767
 idmc-conflict-2026,idps_idmc_conflict,BEN,,2022,1231,,,conflict.csv#L768

@@ -47,6 +47,7 @@ main.innerHTML = `<div class="page page--narrow">
         ${d.rows ? `<dt>Rows</dt><dd>${numHTML(d.rows)}</dd>` : ""}
         ${d.release ? `<dt>Release</dt><dd>${esc(d.release)}</dd>` : ""}
         ${d.accessed ? `<dt>Accessed</dt><dd>${esc(d.accessed)}</dd>` : ""}
+        ${(d.notes || []).length ? `<dt>Notes</dt><dd>${d.notes.map(esc).join("<br>")}</dd>` : ""}
         <dt>Licence</dt><dd>${d.licence_url ? `<a href="${esc(d.licence_url)}" rel="noopener">${esc(d.licence)}</a>` : esc(d.licence || "")}</dd>
       </dl>
       ${c ? `<p class="small dset__cite" data-cite-for="${esc(d.id)}">${c.html}</p>` : ""}

@@ -197,7 +197,10 @@
       "URL": "https://www.internal-displacement.org/database/displacement-data/"
     },
     "caveat": "Please note that most of the figures are estimates.",
-    "caveat_source": "IDMC dataset caveats on HDX"
+    "caveat_source": "IDMC dataset caveats on HDX",
+    "notes": [
+      "In the conflict file, 230 new-displacement values (almost all 2009 to 2015) are 0 with no rounded value. IDMC's own website shows nothing for those years, so this site treats them as not reported and shows them as no data. Year-end stock figures are not changed."
+    ]
   },
   {
     "id": "idmc-disaster-2026",
