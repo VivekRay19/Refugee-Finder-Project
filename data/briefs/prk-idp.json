@@ -63,10 +63,8 @@
     5345,
     13000
   ],
-  "prompt_version": 4,
   "writer": "AI",
   "generated_on": "2026-11-29",
-  "factpack_hash": "fde212613a0459df",
   "status": "live",
   "check": {
     "attempts": 1,

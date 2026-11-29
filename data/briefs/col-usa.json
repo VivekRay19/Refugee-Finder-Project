@@ -84,10 +84,8 @@
     190214,
     250260
   ],
-  "prompt_version": 3,
   "writer": "AI",
   "generated_on": "2026-11-28",
-  "factpack_hash": "2c00cf48087f8185",
   "status": "live",
   "check": {
     "attempts": 1,

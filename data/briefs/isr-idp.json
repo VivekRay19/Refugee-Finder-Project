@@ -73,10 +73,8 @@
     31382,
     200000
   ],
-  "prompt_version": 4,
   "writer": "AI",
   "generated_on": "2026-11-29",
-  "factpack_hash": "11cddfb8411d8b2e",
   "status": "live",
   "check": {
     "attempts": 1,

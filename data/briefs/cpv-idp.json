@@ -62,10 +62,8 @@
   "numbers": [
     1500
   ],
-  "prompt_version": 4,
   "writer": "AI",
   "generated_on": "2026-11-29",
-  "factpack_hash": "e8ddfb3533dded0d",
   "status": "live",
   "check": {
     "attempts": 1,

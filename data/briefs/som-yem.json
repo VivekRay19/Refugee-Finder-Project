@@ -70,10 +70,8 @@
     40335,
     255894
   ],
-  "prompt_version": 4,
   "writer": "AI",
   "generated_on": "2026-11-29",
-  "factpack_hash": "1ce0526b6e04fac1",
   "status": "live",
   "check": {
     "attempts": 1,

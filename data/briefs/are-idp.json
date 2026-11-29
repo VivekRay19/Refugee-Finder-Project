@@ -60,10 +60,8 @@
     "idmc-disaster-2026"
   ],
   "numbers": [],
-  "prompt_version": 4,
   "writer": "AI",
   "generated_on": "2026-11-29",
-  "factpack_hash": "1ee2d942297b7576",
   "status": "live",
   "check": {
     "attempts": 1,

@@ -66,10 +66,8 @@
     100,
     6000
   ],
-  "prompt_version": 4,
   "writer": "AI",
   "generated_on": "2026-11-29",
-  "factpack_hash": "90cc7b93e11bd149",
   "status": "live",
   "check": {
     "attempts": 1,

@@ -70,10 +70,8 @@
     70020,
     70255
   ],
-  "prompt_version": 4,
   "writer": "AI",
   "generated_on": "2026-11-29",
-  "factpack_hash": "3274ac7d764d1abf",
   "status": "live",
   "check": {
     "attempts": 1,

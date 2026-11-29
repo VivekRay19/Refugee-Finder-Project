@@ -86,10 +86,8 @@
     201324,
     212630
   ],
-  "prompt_version": 4,
   "writer": "AI",
   "generated_on": "2026-11-29",
-  "factpack_hash": "e81ef501044d13e6",
   "status": "live",
   "check": {
     "attempts": 1,

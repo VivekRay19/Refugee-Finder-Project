@@ -70,10 +70,8 @@
   "numbers": [
     125830
   ],
-  "prompt_version": 4,
   "writer": "AI",
   "generated_on": "2026-11-29",
-  "factpack_hash": "59bd5d3fb4cb6d48",
   "status": "live",
   "check": {
     "attempts": 1,

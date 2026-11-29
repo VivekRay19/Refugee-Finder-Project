@@ -64,10 +64,8 @@
     4800,
     79073
   ],
-  "prompt_version": 4,
   "writer": "AI",
   "generated_on": "2026-11-29",
-  "factpack_hash": "4930f55e06d6ae99",
   "status": "live",
   "check": {
     "attempts": 1,
