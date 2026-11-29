@@ -56,7 +56,7 @@
   ],
   "how": [
     {
-      "text": "The sources do not say what routes people took when moving.",
+      "text": "The sources give no detail on where displaced people stayed.",
       "source_ids": [
         "unhcr-pop-2026",
         "idmc-conflict-2026"
@@ -87,13 +87,13 @@
     53292,
     209453
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-28",
+  "generated_on": "2026-11-29",
   "factpack_hash": "5b39ed5805fc90bb",
   "status": "live",
   "check": {
-    "attempts": 2,
+    "attempts": 1,
     "bad_numbers": [],
     "bad_sources": []
   }

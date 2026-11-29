@@ -22,7 +22,7 @@
   ],
   "why": [
     {
-      "text": "The fact pack does not contain recorded conflicts or specific events explaining the causes of displacement from Venezuela.",
+      "text": "The sources used here contain no recorded conflicts or specific events explaining the causes of displacement from Venezuela.",
       "source_ids": [
         "ucdp-ov-26.1"
       ]
@@ -62,7 +62,7 @@
   ],
   "how": [
     {
-      "text": "The sources don't say what travel routes people took to reach Spain or where and how they live in the host country.",
+      "text": "UNHCR counts refugees as people outside their own country who need international protection because of conflict or persecution.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -91,9 +91,9 @@
     114690,
     169051
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-28",
+  "generated_on": "2026-11-29",
   "factpack_hash": "10244d072af8f4c9",
   "status": "live",
   "check": {

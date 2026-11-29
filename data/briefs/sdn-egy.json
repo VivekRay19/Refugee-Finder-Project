@@ -62,7 +62,7 @@
       ]
     },
     {
-      "text": "The sources don't say which routes people took or where in Egypt they live.",
+      "text": "The series counts people who have asked for international protection and whose claim is still undecided, as UNHCR records them each year.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -78,10 +78,10 @@
     37684,
     796517
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-22",
-  "factpack_hash": "51753de0ecdce7e6",
+  "generated_on": "2026-11-29",
+  "factpack_hash": "a0ca6e20f78de4c2",
   "status": "live",
   "check": {
     "attempts": 1,

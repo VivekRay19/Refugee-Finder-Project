@@ -67,7 +67,7 @@
   ],
   "how": [
     {
-      "text": "The sources don't say which routes people took from Myanmar to Bangladesh.",
+      "text": "UNHCR counts refugees as people outside their own country who need international protection because of conflict or persecution.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -101,13 +101,13 @@
     932204,
     1178003
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-28",
+  "generated_on": "2026-11-29",
   "factpack_hash": "c65463f228743801",
   "status": "live",
   "check": {
-    "attempts": 2,
+    "attempts": 1,
     "bad_numbers": [],
     "bad_sources": []
   }

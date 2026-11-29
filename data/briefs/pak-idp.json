@@ -69,7 +69,7 @@
       ]
     },
     {
-      "text": "The sources don't say where inside Pakistan people moved to.",
+      "text": "No breakdown of where displaced people are living is given in the sources used here.",
       "source_ids": [
         "idmc-conflict-2026"
       ]
@@ -87,10 +87,10 @@
     1900000,
     3044740
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-22",
-  "factpack_hash": "f00a645e0c41c6b9",
+  "generated_on": "2026-11-29",
+  "factpack_hash": "a3cc36a4a08dfb5a",
   "status": "live",
   "check": {
     "attempts": 1,

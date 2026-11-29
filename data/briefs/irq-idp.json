@@ -71,7 +71,7 @@
       ]
     },
     {
-      "text": "The sources don't say where inside Iraq people moved to.",
+      "text": "Where displaced people are living is not recorded in these sources.",
       "source_ids": [
         "idmc-conflict-2026"
       ]
@@ -87,10 +87,10 @@
     997334,
     3290310
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-22",
-  "factpack_hash": "cca15c2c21e1ce56",
+  "generated_on": "2026-11-29",
+  "factpack_hash": "44654c4d97b68d80",
   "status": "live",
   "check": {
     "attempts": 1,

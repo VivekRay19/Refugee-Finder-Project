@@ -69,7 +69,7 @@
       ]
     },
     {
-      "text": "The sources don't say which routes people took or where in South Sudan they live.",
+      "text": "The series counts people outside their own country who need international protection because of conflict or persecution, as UNHCR records them each year.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -85,10 +85,10 @@
     76845,
     571066
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-22",
-  "factpack_hash": "3f1e3611aae8af76",
+  "generated_on": "2026-11-29",
+  "factpack_hash": "eef3a15a35033841",
   "status": "live",
   "check": {
     "attempts": 1,

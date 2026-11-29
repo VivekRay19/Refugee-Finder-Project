@@ -28,7 +28,7 @@
       ]
     },
     {
-      "text": "The fact pack records no other conflict and no dated events, so it does not say why people left.",
+      "text": "No other conflict or dated events are recorded in the sources used here, so they don't say why people left.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -50,7 +50,7 @@
   ],
   "how": [
     {
-      "text": "The sources don't say which routes people took.",
+      "text": "The series counts people outside their own country who need international protection because of conflict or persecution, as UNHCR records them each year.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -71,9 +71,9 @@
     48236,
     84310
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-28",
+  "generated_on": "2026-11-29",
   "factpack_hash": "5100caa1463bdc20",
   "status": "live",
   "check": {

@@ -56,7 +56,7 @@
   ],
   "how": [
     {
-      "text": "The sources don't say which routes people took or where they live in Tanzania.",
+      "text": "UNHCR counts refugees as people outside their own country who need international protection because of conflict or persecution.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -77,9 +77,9 @@
     131156,
     540861
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-28",
+  "generated_on": "2026-11-29",
   "factpack_hash": "8d0d22fafcfd7ccb",
   "status": "live",
   "check": {

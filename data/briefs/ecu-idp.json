@@ -62,7 +62,7 @@
       ]
     },
     {
-      "text": "The sources don't say where inside Ecuador people moved to.",
+      "text": "The sources give no detail on where displaced people stayed.",
       "source_ids": [
         "idmc-conflict-2026"
       ]
@@ -77,9 +77,9 @@
     48593,
     316000
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-22",
+  "generated_on": "2026-11-29",
   "factpack_hash": "89ab069bb6866ae4",
   "status": "live",
   "check": {

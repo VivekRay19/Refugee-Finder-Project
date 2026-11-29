@@ -22,7 +22,7 @@
       ]
     },
     {
-      "text": "The fact pack records no armed conflict for France in these years.",
+      "text": "No armed conflict is recorded for France in these years in these sources.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
@@ -50,7 +50,7 @@
       ]
     },
     {
-      "text": "The sources don't say where people went inside France.",
+      "text": "No regional breakdown inside France is given in the sources used here.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
@@ -63,10 +63,10 @@
     105,
     4452
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
   "generated_on": "2026-11-29",
-  "factpack_hash": "2f26c9b221839e74",
+  "factpack_hash": "c61b516ac6e4d0fb",
   "status": "live",
   "check": {
     "attempts": 1,

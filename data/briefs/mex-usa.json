@@ -62,7 +62,7 @@
       ]
     },
     {
-      "text": "The sources don't say how people travelled or where in the United States they live.",
+      "text": "Asylum seekers here are people whose claim for international protection has not yet been decided, counted by UNHCR at year end.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -77,10 +77,10 @@
     13850,
     209796
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-22",
-  "factpack_hash": "e53f4fc907a88d61",
+  "generated_on": "2026-11-29",
+  "factpack_hash": "0a3c9efc8b410e6c",
   "status": "live",
   "check": {
     "attempts": 1,

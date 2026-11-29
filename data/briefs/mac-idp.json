@@ -22,7 +22,7 @@
       ]
     },
     {
-      "text": "The fact pack records no armed conflict for Macao SAR, China.",
+      "text": "No armed conflict is recorded for Macao SAR, China in these sources.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
@@ -44,7 +44,7 @@
   ],
   "how": [
     {
-      "text": "The sources don't say where people went inside Macao SAR, China.",
+      "text": "IDMC counts people displaced inside their own country, and the sources used here do not say where in Macao SAR, China they live.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
@@ -62,7 +62,7 @@
   "numbers": [
     3388
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
   "generated_on": "2026-11-29",
   "factpack_hash": "05fa5c4cfd002136",

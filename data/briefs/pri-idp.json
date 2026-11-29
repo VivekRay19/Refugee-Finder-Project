@@ -22,7 +22,7 @@
       ]
     },
     {
-      "text": "The fact pack records no armed conflict for Puerto Rico.",
+      "text": "No armed conflict is recorded for Puerto Rico in these sources.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
@@ -50,7 +50,7 @@
       ]
     },
     {
-      "text": "The sources don't say where people went inside Puerto Rico.",
+      "text": "The sources give no detail on where inside Puerto Rico people stayed.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
@@ -65,10 +65,10 @@
     341,
     1105
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
   "generated_on": "2026-11-29",
-  "factpack_hash": "c59565457ecdc607",
+  "factpack_hash": "329b09266e1829b1",
   "status": "live",
   "check": {
     "attempts": 1,

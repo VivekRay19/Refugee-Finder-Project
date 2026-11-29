@@ -62,7 +62,7 @@
       ]
     },
     {
-      "text": "The sources don't say how people travelled or where in Colombia they live.",
+      "text": "The series counts people outside their country, usually forced across a border, who likely need international protection but are not refugees or asylum seekers.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -76,10 +76,10 @@
     2810778,
     2851160
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-18",
-  "factpack_hash": "e60c64c0db3793e4",
+  "generated_on": "2026-11-29",
+  "factpack_hash": "89d6d261f44cbf55",
   "status": "live",
   "check": {
     "attempts": 1,

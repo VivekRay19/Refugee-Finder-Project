@@ -50,7 +50,7 @@
   ],
   "how": [
     {
-      "text": "The sources don't say which routes people took or where they live in Greece.",
+      "text": "UNHCR counts refugees as people outside their own country who need international protection because of conflict or persecution.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -71,9 +71,9 @@
     19540,
     45878
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-28",
+  "generated_on": "2026-11-29",
   "factpack_hash": "5e781210d9cd5dab",
   "status": "live",
   "check": {

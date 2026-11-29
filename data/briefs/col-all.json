@@ -69,7 +69,7 @@
       ]
     },
     {
-      "text": "The sources don't say which routes people took.",
+      "text": "The series counts people who have asked for international protection and whose claim is still undecided, as UNHCR records them each year.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -84,10 +84,10 @@
     303273,
     397872
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-22",
-  "factpack_hash": "e21f1d700022205f",
+  "generated_on": "2026-11-29",
+  "factpack_hash": "8887e6d5891e80db",
   "status": "live",
   "check": {
     "attempts": 1,

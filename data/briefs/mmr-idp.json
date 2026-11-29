@@ -64,7 +64,7 @@
       ]
     },
     {
-      "text": "The sources don't say where displaced people are living inside Myanmar.",
+      "text": "Where in Myanmar displaced people are living is not recorded in these sources.",
       "source_ids": [
         "idmc-conflict-2026"
       ]
@@ -81,9 +81,9 @@
     3628840,
     3639400
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-19",
+  "generated_on": "2026-11-29",
   "factpack_hash": "b70a9a74256a5dc2",
   "status": "live",
   "check": {

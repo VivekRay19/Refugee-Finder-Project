@@ -44,7 +44,7 @@
   ],
   "how": [
     {
-      "text": "The sources don't say which routes people took or where they live in Japan.",
+      "text": "UNHCR counts asylum seekers as people who have asked for international protection and are still waiting for a decision.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -64,9 +64,9 @@
     6,
     5298
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-28",
+  "generated_on": "2026-11-29",
   "factpack_hash": "8ae2a8994d5d9584",
   "status": "live",
   "check": {

@@ -16,7 +16,7 @@
   ],
   "why": [
     {
-      "text": "The fact pack records no armed conflict for the Bahamas in these years.",
+      "text": "No armed conflict is recorded for the Bahamas in these years in these sources.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
@@ -44,13 +44,13 @@
   ],
   "how": [
     {
-      "text": "The data shows no year-end count of people still displaced.",
+      "text": "IDMC's latest year-end count of people still displaced by disasters is 30, for 2024.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
     },
     {
-      "text": "The sources don't say where people went inside the Bahamas.",
+      "text": "No regional breakdown inside the Bahamas is given in the sources used here.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
@@ -60,12 +60,13 @@
     "idmc-disaster-2026"
   ],
   "numbers": [
+    30,
     14782
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
   "generated_on": "2026-11-29",
-  "factpack_hash": "77356d522e3881c0",
+  "factpack_hash": "1cf15ac3ca5fcb1e",
   "status": "live",
   "check": {
     "attempts": 1,

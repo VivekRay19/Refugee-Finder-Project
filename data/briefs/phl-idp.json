@@ -53,7 +53,7 @@
   ],
   "how": [
     {
-      "text": "The sources don't say where displaced people are living or which routes they took.",
+      "text": "No breakdown of where displaced people are living is given in the sources used here.",
       "source_ids": [
         "idmc-conflict-2026"
       ]
@@ -77,9 +77,9 @@
     125000,
     445268
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-28",
+  "generated_on": "2026-11-29",
   "factpack_hash": "ccac28c46a984430",
   "status": "live",
   "check": {

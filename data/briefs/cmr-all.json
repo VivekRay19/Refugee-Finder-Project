@@ -56,7 +56,7 @@
   ],
   "how": [
     {
-      "text": "The sources don't say which routes people took.",
+      "text": "UNHCR counts refugees as people outside their own country who need international protection because of conflict or persecution.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -79,9 +79,9 @@
     140366,
     147352
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-28",
+  "generated_on": "2026-11-29",
   "factpack_hash": "9bab6b69510b4208",
   "status": "live",
   "check": {

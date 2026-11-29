@@ -16,7 +16,7 @@
   ],
   "why": [
     {
-      "text": "The fact pack records no armed conflict and no dated events for the State of Palestine, so it does not say why people left.",
+      "text": "No armed conflict or dated events are recorded for the State of Palestine in the sources used here, so they don't say why people left.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -44,7 +44,7 @@
   ],
   "how": [
     {
-      "text": "The sources don't say which routes people took or where they live in Kuwait.",
+      "text": "Asylum seekers here are people whose claim for international protection has not yet been decided, counted by UNHCR at year end.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -63,7 +63,7 @@
     5,
     137
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
   "generated_on": "2026-11-29",
   "factpack_hash": "d97fc2db2d15ccb2",

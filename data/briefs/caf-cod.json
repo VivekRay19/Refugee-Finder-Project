@@ -69,7 +69,7 @@
       ]
     },
     {
-      "text": "The sources don't say which routes people took.",
+      "text": "The series counts people outside their own country who need international protection because of conflict or persecution, as UNHCR records them each year.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -86,10 +86,10 @@
     201324,
     212630
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-22",
-  "factpack_hash": "57fb4bfac4ce066d",
+  "generated_on": "2026-11-29",
+  "factpack_hash": "e81ef501044d13e6",
   "status": "live",
   "check": {
     "attempts": 1,

@@ -69,7 +69,7 @@
       ]
     },
     {
-      "text": "The sources don't say which routes people took or where in Kenya they live.",
+      "text": "The series counts people outside their own country who need international protection because of conflict or persecution, as UNHCR records them each year.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -86,10 +86,10 @@
     319471,
     517666
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-22",
-  "factpack_hash": "0d3238ed6bdccce3",
+  "generated_on": "2026-11-29",
+  "factpack_hash": "531aa62ece733c9c",
   "status": "live",
   "check": {
     "attempts": 1,

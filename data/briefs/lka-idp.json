@@ -60,7 +60,7 @@
       ]
     },
     {
-      "text": "The sources don't say where people went inside Sri Lanka.",
+      "text": "The sources give no detail on where inside Sri Lanka people stayed.",
       "source_ids": [
         "idmc-conflict-2026"
       ]
@@ -78,9 +78,9 @@
     4806,
     400000
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-28",
+  "generated_on": "2026-11-29",
   "factpack_hash": "7f1f4aa60b9c2ee4",
   "status": "live",
   "check": {

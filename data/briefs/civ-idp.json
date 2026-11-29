@@ -50,7 +50,7 @@
       ]
     },
     {
-      "text": "The sources don't say where people went inside Côte d'Ivoire.",
+      "text": "The sources give no detail on where inside Côte d'Ivoire people stayed.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
@@ -65,7 +65,7 @@
     300,
     2629
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
   "generated_on": "2026-11-29",
   "factpack_hash": "a164dca26cc784e6",

@@ -51,7 +51,7 @@
   ],
   "how": [
     {
-      "text": "The sources don't say which routes people took or where they live in Italy.",
+      "text": "Refugees here are people outside their own country who need international protection because of conflict or persecution, counted by UNHCR at year end.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -72,9 +72,9 @@
     706,
     5953
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-28",
+  "generated_on": "2026-11-29",
   "factpack_hash": "1014a45acf7a96b2",
   "status": "live",
   "check": {

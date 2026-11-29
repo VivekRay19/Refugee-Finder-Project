@@ -43,7 +43,7 @@
       ]
     },
     {
-      "text": "The fact pack has no figures for this group before or after that year.",
+      "text": "The sources used here have no figures for this group before or after that year.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -51,7 +51,7 @@
   ],
   "how": [
     {
-      "text": "The sources don't say which routes people took or how they lived in Equatorial Guinea.",
+      "text": "UNHCR counts refugees as people outside their own country who need international protection because of conflict or persecution.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -70,9 +70,9 @@
   "numbers": [
     40000
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-28",
+  "generated_on": "2026-11-29",
   "factpack_hash": "cc44a174f79d4b38",
   "status": "live",
   "check": {

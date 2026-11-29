@@ -28,7 +28,7 @@
       ]
     },
     {
-      "text": "The fact pack records no armed conflict in the main years of displacement, so it does not say why people left then.",
+      "text": "No armed conflict is recorded in the main years of displacement in the sources used here, so they don't say why people left then.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -50,7 +50,7 @@
   ],
   "how": [
     {
-      "text": "The sources don't say which routes people took.",
+      "text": "UNHCR counts refugees as people outside their own country who need international protection because of conflict or persecution.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -71,9 +71,9 @@
     12661,
     291055
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-28",
+  "generated_on": "2026-11-29",
   "factpack_hash": "470d836fc0ab2ed9",
   "status": "live",
   "check": {

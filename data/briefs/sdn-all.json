@@ -57,7 +57,7 @@
       ]
     },
     {
-      "text": "The sources don't say which routes people took to reach Chad, South Sudan or other countries.",
+      "text": "UNHCR counts refugees as people outside their own country who need international protection because of conflict or persecution.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -71,10 +71,10 @@
     13000,
     2820737
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-18",
-  "factpack_hash": "d4155617489ffa7a",
+  "generated_on": "2026-11-29",
+  "factpack_hash": "1ea97211f8c9a0a3",
   "status": "live",
   "check": {
     "attempts": 1,

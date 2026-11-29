@@ -71,7 +71,7 @@
       ]
     },
     {
-      "text": "The sources don't say where inside Cameroon people moved to.",
+      "text": "Where displaced people are living is not recorded in these sources.",
       "source_ids": [
         "idmc-conflict-2026"
       ]
@@ -90,10 +90,10 @@
     1004257,
     1043924
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-22",
-  "factpack_hash": "8bc9e3fb49712c24",
+  "generated_on": "2026-11-29",
+  "factpack_hash": "fc776cc3cca6deb5",
   "status": "live",
   "check": {
     "attempts": 1,

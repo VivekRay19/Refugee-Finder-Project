@@ -22,7 +22,7 @@
       ]
     },
     {
-      "text": "The fact pack records no armed conflict for Italy.",
+      "text": "No armed conflict is recorded for Italy in these sources.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
@@ -50,7 +50,7 @@
       ]
     },
     {
-      "text": "The sources don't say where people went inside Italy.",
+      "text": "No regional breakdown inside Italy is given in the sources used here.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
@@ -65,10 +65,10 @@
     300,
     1691
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
   "generated_on": "2026-11-29",
-  "factpack_hash": "598dd7c3e9fed5de",
+  "factpack_hash": "62bd5e92f9bbd8c5",
   "status": "live",
   "check": {
     "attempts": 1,

@@ -75,7 +75,7 @@
       ]
     },
     {
-      "text": "The sources don't say which routes people took.",
+      "text": "Refugees here are people outside their own country who need international protection because of conflict or persecution, counted by UNHCR at year end.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -92,10 +92,10 @@
     318291,
     871376
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-22",
-  "factpack_hash": "3d875b1b3a1bd902",
+  "generated_on": "2026-11-29",
+  "factpack_hash": "2175dd7a27412f3b",
   "status": "live",
   "check": {
     "attempts": 1,

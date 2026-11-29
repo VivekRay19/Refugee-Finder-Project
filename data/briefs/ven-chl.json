@@ -62,7 +62,7 @@
       ]
     },
     {
-      "text": "The sources don't say how people travelled or where in Chile they live.",
+      "text": "This group is made up of people outside their country who are not counted as refugees or asylum seekers but likely need international protection, at year end.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -76,10 +76,10 @@
     285122,
     662504
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-22",
-  "factpack_hash": "bd5aa6a8ebd2a5ba",
+  "generated_on": "2026-11-29",
+  "factpack_hash": "fdaa092ce6ca846a",
   "status": "live",
   "check": {
     "attempts": 1,

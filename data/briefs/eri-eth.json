@@ -34,7 +34,7 @@
       ]
     },
     {
-      "text": "The fact pack does not give other reasons why people left Eritrea.",
+      "text": "The sources used here give no other reasons why people left Eritrea.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -62,7 +62,7 @@
   ],
   "how": [
     {
-      "text": "The sources don't say which routes people took or where in Ethiopia they live.",
+      "text": "Refugees here are people outside their own country who need international protection because of conflict or persecution, counted by UNHCR at year end.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -83,9 +83,9 @@
     162126,
     181091
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-28",
+  "generated_on": "2026-11-29",
   "factpack_hash": "c2c800cab83d23aa",
   "status": "live",
   "check": {

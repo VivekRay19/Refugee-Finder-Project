@@ -22,7 +22,7 @@
       ]
     },
     {
-      "text": "The fact pack records no armed conflict for Greece in these years.",
+      "text": "No armed conflict is recorded for Greece in these years in these sources.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
@@ -50,7 +50,7 @@
       ]
     },
     {
-      "text": "The sources don't say where people went inside Greece.",
+      "text": "No regional breakdown inside Greece is given in the sources used here.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
@@ -64,10 +64,10 @@
     4800,
     79073
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
   "generated_on": "2026-11-29",
-  "factpack_hash": "9e920f932941c8ee",
+  "factpack_hash": "4930f55e06d6ae99",
   "status": "live",
   "check": {
     "attempts": 1,

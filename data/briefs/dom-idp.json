@@ -22,7 +22,7 @@
       ]
     },
     {
-      "text": "The fact pack records no armed conflict for the Dominican Republic.",
+      "text": "No armed conflict is recorded for the Dominican Republic in these sources.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
@@ -50,7 +50,7 @@
       ]
     },
     {
-      "text": "The sources don't say where people went inside the Dominican Republic.",
+      "text": "The sources give no detail on where inside the Dominican Republic people stayed.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
@@ -65,10 +65,10 @@
     7872,
     30808
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
   "generated_on": "2026-11-29",
-  "factpack_hash": "a784ccc8ea3b0bec",
+  "factpack_hash": "bb8cb8fc570cf1d1",
   "status": "live",
   "check": {
     "attempts": 1,

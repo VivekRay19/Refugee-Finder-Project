@@ -28,7 +28,7 @@
       ]
     },
     {
-      "text": "The fact pack does not give reasons for the displacement in the 1990s.",
+      "text": "The sources used here give no reasons for the displacement in the 1990s.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -50,7 +50,7 @@
   ],
   "how": [
     {
-      "text": "The sources don't say which routes people took or where they live in Ghana.",
+      "text": "Refugees here are people outside their own country who need international protection because of conflict or persecution, counted by UNHCR at year end.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -70,9 +70,9 @@
     3405,
     135000
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-28",
+  "generated_on": "2026-11-29",
   "factpack_hash": "b995a5ecac9b4abc",
   "status": "live",
   "check": {

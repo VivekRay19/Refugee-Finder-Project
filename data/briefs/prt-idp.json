@@ -22,7 +22,7 @@
       ]
     },
     {
-      "text": "The fact pack records no armed conflict for Portugal.",
+      "text": "No armed conflict is recorded for Portugal in these sources.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
@@ -50,7 +50,7 @@
       ]
     },
     {
-      "text": "The sources don't say where people went inside Portugal.",
+      "text": "Where in Portugal displaced people are living is not recorded in these sources.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
@@ -64,10 +64,10 @@
     14,
     670
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
   "generated_on": "2026-11-29",
-  "factpack_hash": "0731d503b2c7f3ac",
+  "factpack_hash": "e66b24356b0003ae",
   "status": "live",
   "check": {
     "attempts": 1,

@@ -66,7 +66,7 @@
       ]
     },
     {
-      "text": "The sources don't say where inside Mexico people moved to.",
+      "text": "IDMC counts people displaced inside their own country; the sources used here do not say where they live.",
       "source_ids": [
         "idmc-conflict-2026"
       ]
@@ -83,9 +83,9 @@
     262411,
     390250
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-22",
+  "generated_on": "2026-11-29",
   "factpack_hash": "ca900b75b487aa28",
   "status": "live",
   "check": {

@@ -50,7 +50,7 @@
       ]
     },
     {
-      "text": "The sources don't say where people went inside Malaysia.",
+      "text": "IDMC counts people displaced inside their own country, and the sources used here do not say where in Malaysia they live.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
@@ -65,10 +65,10 @@
     15286,
     148207
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-28",
-  "factpack_hash": "7f5ee6f0f97a9795",
+  "generated_on": "2026-11-29",
+  "factpack_hash": "52a7e456925e43d9",
   "status": "live",
   "check": {
     "attempts": 1,

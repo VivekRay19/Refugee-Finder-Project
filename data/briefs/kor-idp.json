@@ -16,7 +16,7 @@
   ],
   "why": [
     {
-      "text": "The fact pack records no armed conflict for South Korea in these years.",
+      "text": "No armed conflict is recorded for South Korea in these years in these sources.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
@@ -44,13 +44,13 @@
   ],
   "how": [
     {
-      "text": "The data shows no year-end count of people still displaced.",
+      "text": "IDMC's latest year-end count of people still displaced by disasters is 6004, for 2023.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
     },
     {
-      "text": "The sources don't say where people went inside South Korea.",
+      "text": "IDMC counts people displaced inside their own country, and the sources used here do not say where in South Korea they live.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
@@ -60,12 +60,13 @@
     "idmc-disaster-2026"
   ],
   "numbers": [
+    6004,
     61869
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
   "generated_on": "2026-11-29",
-  "factpack_hash": "ccbf22f18b504028",
+  "factpack_hash": "2c1de8093d63c164",
   "status": "live",
   "check": {
     "attempts": 1,

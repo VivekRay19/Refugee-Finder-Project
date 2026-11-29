@@ -22,7 +22,7 @@
       ]
     },
     {
-      "text": "The fact pack records no armed conflict for Panama.",
+      "text": "No armed conflict is recorded for Panama in these sources.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
@@ -36,7 +36,7 @@
       ]
     },
     {
-      "text": "The data shows no year-end count of people still displaced.",
+      "text": "IDMC's latest year-end count of people still displaced by disasters is 29, for 2019.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
@@ -44,7 +44,7 @@
   ],
   "how": [
     {
-      "text": "The sources don't say where people went inside Panama.",
+      "text": "No regional breakdown inside Panama is given in the sources used here.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
@@ -60,12 +60,13 @@
     "idmc-disaster-2026"
   ],
   "numbers": [
+    29,
     439
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
   "generated_on": "2026-11-29",
-  "factpack_hash": "6281e2aff6bcb138",
+  "factpack_hash": "17ae20f90ed4271a",
   "status": "live",
   "check": {
     "attempts": 1,

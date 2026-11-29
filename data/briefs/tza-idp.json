@@ -36,7 +36,7 @@
       ]
     },
     {
-      "text": "The data shows no year-end count of people still displaced above zero.",
+      "text": "IDMC's latest year-end count of people still displaced by disasters is 6275, for 2025.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
@@ -44,7 +44,7 @@
   ],
   "how": [
     {
-      "text": "The sources don't say where people went inside Tanzania.",
+      "text": "Where in Tanzania displaced people are living is not recorded in these sources.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
@@ -61,12 +61,13 @@
     "ucdp-acd-26.1"
   ],
   "numbers": [
+    6275,
     10945
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-28",
-  "factpack_hash": "78d558898bc10d55",
+  "generated_on": "2026-11-29",
+  "factpack_hash": "884c093c662c88c4",
   "status": "live",
   "check": {
     "attempts": 1,

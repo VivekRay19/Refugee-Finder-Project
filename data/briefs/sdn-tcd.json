@@ -68,7 +68,7 @@
       ]
     },
     {
-      "text": "The sources don't say which routes people took or where in Chad they live.",
+      "text": "The series counts people outside their own country who need international protection because of conflict or persecution, as UNHCR records them each year.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -83,10 +83,10 @@
     70,
     1330950
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-22",
-  "factpack_hash": "52bc076b967f14c4",
+  "generated_on": "2026-11-29",
+  "factpack_hash": "9a384c21e9c5dae4",
   "status": "live",
   "check": {
     "attempts": 1,

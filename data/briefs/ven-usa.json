@@ -62,7 +62,7 @@
       ]
     },
     {
-      "text": "The sources don't say how people travelled or where in the United States they live.",
+      "text": "UNHCR counts asylum seekers as people who have asked for international protection and are still waiting for a decision.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -76,10 +76,10 @@
     405464,
     620074
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-22",
-  "factpack_hash": "e9fc93ff406d71ea",
+  "generated_on": "2026-11-29",
+  "factpack_hash": "4b47157e03b7a89b",
   "status": "live",
   "check": {
     "attempts": 1,

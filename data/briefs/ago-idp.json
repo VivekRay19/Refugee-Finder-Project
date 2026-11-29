@@ -44,13 +44,13 @@
   ],
   "how": [
     {
-      "text": "The data shows no year-end count of people still displaced.",
+      "text": "UNHCR's last figure for IDPs of concern is 188728, for 2002.",
       "source_ids": [
-        "idmc-disaster-2026"
+        "unhcr-pop-2026"
       ]
     },
     {
-      "text": "The sources don't say where people went inside Angola.",
+      "text": "IDMC counts people displaced inside their own country, and the sources used here do not say where in Angola they live.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
@@ -58,12 +58,14 @@
   ],
   "sources": [
     "idmc-disaster-2026",
-    "ucdp-acd-26.1"
+    "ucdp-acd-26.1",
+    "unhcr-pop-2026"
   ],
   "numbers": [
-    43900
+    43900,
+    188728
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
   "generated_on": "2026-11-29",
   "factpack_hash": "bceed52bf666f628",

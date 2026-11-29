@@ -22,7 +22,7 @@
   ],
   "why": [
     {
-      "text": "The fact pack records no armed conflict for Russia in 1966, the main year of displacement in the data.",
+      "text": "No armed conflict is recorded for Russia in 1966, the main year of displacement in the data in the sources used here.",
       "source_ids": [
         "ucdp-acd-26.1"
       ]
@@ -50,7 +50,7 @@
   ],
   "how": [
     {
-      "text": "The sources don't say which routes people took or where they live in Serbia and Kosovo.",
+      "text": "UNHCR counts refugees as people outside their own country who need international protection because of conflict or persecution.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -70,7 +70,7 @@
     57,
     17970
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
   "generated_on": "2026-11-29",
   "factpack_hash": "c5ca76afb77a2ab9",

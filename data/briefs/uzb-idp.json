@@ -50,7 +50,7 @@
       ]
     },
     {
-      "text": "The sources don't say where people went inside Uzbekistan.",
+      "text": "Where in Uzbekistan displaced people are living is not recorded in these sources.",
       "source_ids": [
         "idmc-conflict-2026"
       ]
@@ -65,10 +65,10 @@
     360,
     3400
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-28",
-  "factpack_hash": "63ef418f2959b850",
+  "generated_on": "2026-11-29",
+  "factpack_hash": "f92f4e5f4b22791b",
   "status": "live",
   "check": {
     "attempts": 1,

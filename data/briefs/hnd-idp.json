@@ -24,7 +24,7 @@
   ],
   "why": [
     {
-      "text": "The fact pack records no armed conflict for Honduras; IDMC counts displacement from conflict and violence.",
+      "text": "No armed conflict is recorded for Honduras; IDMC counts displacement from conflict and violence in the sources used here.",
       "source_ids": [
         "idmc-conflict-2026"
       ]
@@ -52,7 +52,7 @@
   ],
   "how": [
     {
-      "text": "The sources don't say where displaced people are living or which routes they took.",
+      "text": "The sources give no detail on where displaced people stayed.",
       "source_ids": [
         "idmc-conflict-2026"
       ]
@@ -74,9 +74,9 @@
     247090,
     423845
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-28",
+  "generated_on": "2026-11-29",
   "factpack_hash": "3f457a9845b104f4",
   "status": "live",
   "check": {

@@ -56,7 +56,7 @@
       ]
     },
     {
-      "text": "The sources don't say where inside Jamaica people moved to.",
+      "text": "No breakdown of where displaced people are living is given in the sources used here.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
@@ -69,9 +69,9 @@
   "numbers": [
     279000
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-22",
+  "generated_on": "2026-11-29",
   "factpack_hash": "58ec6706783d1b70",
   "status": "live",
   "check": {

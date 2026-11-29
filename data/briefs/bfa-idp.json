@@ -78,7 +78,7 @@
       ]
     },
     {
-      "text": "The sources don't say where inside Burkina Faso people moved to.",
+      "text": "IDMC counts people displaced inside their own country; the sources used here do not say where they live.",
       "source_ids": [
         "idmc-conflict-2026"
       ]
@@ -95,9 +95,9 @@
     351209,
     2062534
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-22",
+  "generated_on": "2026-11-29",
   "factpack_hash": "81ed265b2a1d807d",
   "status": "live",
   "check": {

@@ -22,7 +22,7 @@
       ]
     },
     {
-      "text": "The fact pack records no armed conflict for Vanuatu.",
+      "text": "No armed conflict is recorded for Vanuatu in these sources.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
@@ -50,7 +50,7 @@
       ]
     },
     {
-      "text": "The sources don't say where people went inside Vanuatu.",
+      "text": "No regional breakdown inside Vanuatu is given in the sources used here.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
@@ -64,10 +64,10 @@
     3088,
     64067
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-28",
-  "factpack_hash": "ba314723a3ab3374",
+  "generated_on": "2026-11-29",
+  "factpack_hash": "1ee1c96a008a9640",
   "status": "live",
   "check": {
     "attempts": 1,

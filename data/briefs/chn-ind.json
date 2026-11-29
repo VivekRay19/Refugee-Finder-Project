@@ -28,7 +28,7 @@
       ]
     },
     {
-      "text": "It also records interstate armed conflicts between China and Vietnam in 1987 to 1988 and between China and India in 2020; the fact pack does not link these to the refugee figures.",
+      "text": "It also records interstate armed conflicts between China and Vietnam in 1987 to 1988 and between China and India in 2020; the sources used here do not link these to the refugee figures.",
       "source_ids": [
         "ucdp-acd-26.1"
       ]
@@ -50,7 +50,7 @@
   ],
   "how": [
     {
-      "text": "The sources don't say which routes people took or where they live in India.",
+      "text": "The series counts people outside their own country who need international protection because of conflict or persecution, as UNHCR records them each year.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -71,9 +71,9 @@
     80000,
     110098
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-28",
+  "generated_on": "2026-11-29",
   "factpack_hash": "aaaecd202445a6a2",
   "status": "live",
   "check": {

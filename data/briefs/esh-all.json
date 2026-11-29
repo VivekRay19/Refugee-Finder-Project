@@ -22,7 +22,7 @@
       ]
     },
     {
-      "text": "No specific events, active conflicts, or opposition groups are recorded in the fact pack.",
+      "text": "No specific events, active conflicts, or opposition groups are recorded in the sources used here.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -78,9 +78,9 @@
     173600,
     174607
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-28",
+  "generated_on": "2026-11-29",
   "factpack_hash": "efe012bb481d7669",
   "status": "live",
   "check": {

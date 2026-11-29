@@ -63,7 +63,7 @@
       ]
     },
     {
-      "text": "The sources don't say where displaced people are living inside Yemen.",
+      "text": "The sources give no detail on where inside Yemen people stayed.",
       "source_ids": [
         "idmc-conflict-2026"
       ]
@@ -79,9 +79,9 @@
     175000,
     4795983
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-19",
+  "generated_on": "2026-11-29",
   "factpack_hash": "7b496d1d3ca45eb7",
   "status": "live",
   "check": {

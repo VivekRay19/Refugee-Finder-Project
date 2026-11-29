@@ -69,7 +69,7 @@
       ]
     },
     {
-      "text": "The sources don't say where inside Bangladesh people moved to.",
+      "text": "Where displaced people are living is not recorded in these sources.",
       "source_ids": [
         "idmc-conflict-2026"
       ]
@@ -87,10 +87,10 @@
     582991,
     584836
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-22",
-  "factpack_hash": "96b3269b59cc9d40",
+  "generated_on": "2026-11-29",
+  "factpack_hash": "3e61080235f01340",
   "status": "live",
   "check": {
     "attempts": 1,

@@ -65,7 +65,7 @@
       ]
     },
     {
-      "text": "The sources don't say where displaced people are living inside Ukraine.",
+      "text": "Where in Ukraine displaced people are living is not recorded in these sources.",
       "source_ids": [
         "idmc-conflict-2026"
       ]
@@ -82,10 +82,10 @@
     3712000,
     5913638
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-19",
-  "factpack_hash": "3a48b39944144d29",
+  "generated_on": "2026-11-29",
+  "factpack_hash": "65e877613b71232d",
   "status": "live",
   "check": {
     "attempts": 1,

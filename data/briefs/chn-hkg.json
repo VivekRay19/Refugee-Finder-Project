@@ -50,7 +50,7 @@
       ]
     },
     {
-      "text": "The sources don't say how people travelled, where in Hong Kong they lived or why the series stops after 1966.",
+      "text": "The series counts people outside their own country who need international protection because of conflict or persecution, as UNHCR records them each year. The sources don't say why the series stops after 1966.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -64,9 +64,9 @@
     1120000,
     1250040
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-22",
+  "generated_on": "2026-11-29",
   "factpack_hash": "29b7e8fd21026149",
   "status": "live",
   "check": {

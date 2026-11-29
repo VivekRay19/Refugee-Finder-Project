@@ -69,7 +69,7 @@
       ]
     },
     {
-      "text": "The sources don't say which routes people took or where in Uganda they live.",
+      "text": "Refugees here are people outside their own country who need international protection because of conflict or persecution, counted by UNHCR at year end.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -86,10 +86,10 @@
     1033579,
     1037412
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-22",
-  "factpack_hash": "f727e627d8bc22c5",
+  "generated_on": "2026-11-29",
+  "factpack_hash": "dc750b9b937b5f92",
   "status": "live",
   "check": {
     "attempts": 1,

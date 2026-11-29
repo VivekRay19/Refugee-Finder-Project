@@ -16,7 +16,7 @@
   ],
   "why": [
     {
-      "text": "The fact pack records no armed conflict and no dated events for Timor-Leste, so it does not say why people left.",
+      "text": "No armed conflict or dated events are recorded for Timor-Leste in the sources used here, so they don't say why people left.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -44,7 +44,7 @@
   ],
   "how": [
     {
-      "text": "The sources don't say which routes people took or where they live in Indonesia.",
+      "text": "Refugees here are people outside their own country who need international protection because of conflict or persecution, counted by UNHCR at year end.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -62,7 +62,7 @@
   "numbers": [
     162472
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
   "generated_on": "2026-11-29",
   "factpack_hash": "b42045ff7c579360",

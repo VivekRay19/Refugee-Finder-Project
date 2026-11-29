@@ -44,7 +44,7 @@
   ],
   "how": [
     {
-      "text": "The sources don't say where people went inside Jordan.",
+      "text": "IDMC counts people displaced inside their own country, and the sources used here do not say where in Jordan they live.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
@@ -63,10 +63,10 @@
   "numbers": [
     335
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-28",
-  "factpack_hash": "1c200f0fb562f344",
+  "generated_on": "2026-11-29",
+  "factpack_hash": "fe1cb96376359b98",
   "status": "live",
   "check": {
     "attempts": 1,

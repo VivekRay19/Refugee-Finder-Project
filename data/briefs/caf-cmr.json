@@ -69,7 +69,7 @@
       ]
     },
     {
-      "text": "The sources don't say which routes people took or where in Cameroon they live.",
+      "text": "Refugees here are people outside their own country who need international protection because of conflict or persecution, counted by UNHCR at year end.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -86,10 +86,10 @@
     277873,
     353956
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-22",
-  "factpack_hash": "d5a9d4beafe004fb",
+  "generated_on": "2026-11-29",
+  "factpack_hash": "636d1126046de44e",
   "status": "live",
   "check": {
     "attempts": 1,

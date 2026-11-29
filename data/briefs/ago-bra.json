@@ -50,7 +50,7 @@
   ],
   "how": [
     {
-      "text": "The sources don't say which routes people took or where they live in Brazil.",
+      "text": "Asylum seekers here are people whose claim for international protection has not yet been decided, counted by UNHCR at year end.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -71,9 +71,9 @@
     1629,
     8443
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-28",
+  "generated_on": "2026-11-29",
   "factpack_hash": "70a44637d7270beb",
   "status": "live",
   "check": {

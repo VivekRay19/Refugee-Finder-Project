@@ -22,7 +22,7 @@
       ]
     },
     {
-      "text": "The fact pack records no armed conflict for the Isle of Man.",
+      "text": "No armed conflict is recorded for the Isle of Man in these sources.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
@@ -44,7 +44,7 @@
   ],
   "how": [
     {
-      "text": "The sources don't say where people went inside the Isle of Man.",
+      "text": "Where in the Isle of Man displaced people are living is not recorded in these sources.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
@@ -62,10 +62,10 @@
   "numbers": [
     5
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
   "generated_on": "2026-11-29",
-  "factpack_hash": "a75a47e9f61a6de7",
+  "factpack_hash": "36ae627268e2701c",
   "status": "live",
   "check": {
     "attempts": 1,

@@ -28,7 +28,7 @@
       ]
     },
     {
-      "text": "The fact pack does not link these conflicts to the asylum figures.",
+      "text": "The sources used here do not link these conflicts to the asylum figures.",
       "source_ids": [
         "ucdp-acd-26.1"
       ]
@@ -50,7 +50,7 @@
   ],
   "how": [
     {
-      "text": "The sources don't say which routes people took or where they live in Canada.",
+      "text": "Asylum seekers here are people whose claim for international protection has not yet been decided, counted by UNHCR at year end.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -70,9 +70,9 @@
     1315,
     48209
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-28",
+  "generated_on": "2026-11-29",
   "factpack_hash": "82d541375a8a6ad6",
   "status": "live",
   "check": {

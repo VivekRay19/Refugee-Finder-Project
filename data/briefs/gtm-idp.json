@@ -65,7 +65,7 @@
       ]
     },
     {
-      "text": "The sources don't say where inside Guatemala people moved to.",
+      "text": "No breakdown of where displaced people are living is given in the sources used here.",
       "source_ids": [
         "idmc-conflict-2026"
       ]
@@ -82,9 +82,9 @@
     572813,
     573000
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-22",
+  "generated_on": "2026-11-29",
   "factpack_hash": "16ca4dc691bc3c69",
   "status": "live",
   "check": {

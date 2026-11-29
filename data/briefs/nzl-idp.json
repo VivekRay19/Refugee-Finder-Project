@@ -22,7 +22,7 @@
       ]
     },
     {
-      "text": "The fact pack records no armed conflict for New Zealand.",
+      "text": "No armed conflict is recorded for New Zealand in these sources.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
@@ -50,7 +50,7 @@
       ]
     },
     {
-      "text": "The sources don't say where people went inside New Zealand.",
+      "text": "IDMC counts people displaced inside their own country, and the sources used here do not say where in New Zealand they live.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
@@ -65,10 +65,10 @@
     530,
     2313
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
   "generated_on": "2026-11-29",
-  "factpack_hash": "988756d7dd217859",
+  "factpack_hash": "0a0e82fd1d883643",
   "status": "live",
   "check": {
     "attempts": 1,

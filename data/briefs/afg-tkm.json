@@ -50,7 +50,7 @@
   ],
   "how": [
     {
-      "text": "The sources don't say which routes people took or where they live in Turkmenistan.",
+      "text": "This group is made up of people outside their country who are not counted as refugees or asylum seekers but likely need international protection, at year end.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -69,9 +69,9 @@
   "numbers": [
     3200
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-28",
+  "generated_on": "2026-11-29",
   "factpack_hash": "3454e884d3829efd",
   "status": "live",
   "check": {

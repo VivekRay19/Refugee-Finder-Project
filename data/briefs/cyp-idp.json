@@ -63,7 +63,7 @@
       ]
     },
     {
-      "text": "The sources don't say where inside Cyprus people live.",
+      "text": "IDMC counts people displaced inside their own country; the sources used here do not say where they live.",
       "source_ids": [
         "idmc-conflict-2026"
       ]
@@ -80,10 +80,10 @@
     265000,
     272400
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-22",
-  "factpack_hash": "4230d9a28ec17f6d",
+  "generated_on": "2026-11-29",
+  "factpack_hash": "16d0944416504bd3",
   "status": "live",
   "check": {
     "attempts": 1,

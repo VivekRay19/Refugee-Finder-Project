@@ -22,7 +22,7 @@
   ],
   "why": [
     {
-      "text": "The fact pack records no armed conflict and no dated events for Nicaragua, so it does not say why people left.",
+      "text": "No armed conflict or dated events are recorded for Nicaragua in the sources used here, so they don't say why people left.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -56,7 +56,7 @@
   ],
   "how": [
     {
-      "text": "The sources don't say which routes people took or where they live in Costa Rica.",
+      "text": "UNHCR counts asylum seekers as people who have asked for international protection and are still waiting for a decision.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -76,9 +76,9 @@
     160398,
     217125
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-28",
+  "generated_on": "2026-11-29",
   "factpack_hash": "e22cce01a3088d1e",
   "status": "live",
   "check": {

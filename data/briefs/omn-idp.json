@@ -22,7 +22,7 @@
       ]
     },
     {
-      "text": "The fact pack records no armed conflict for Oman.",
+      "text": "No armed conflict is recorded for Oman in these sources.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
@@ -44,7 +44,7 @@
   ],
   "how": [
     {
-      "text": "The sources don't say where people went inside Oman.",
+      "text": "No regional breakdown inside Oman is given in the sources used here.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
@@ -62,9 +62,9 @@
   "numbers": [
     1590
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-28",
+  "generated_on": "2026-11-29",
   "factpack_hash": "cfa317d9350e80f5",
   "status": "live",
   "check": {

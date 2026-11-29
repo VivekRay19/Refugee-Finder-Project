@@ -28,7 +28,7 @@
       ]
     },
     {
-      "text": "The fact pack records no conflict-related displacement inside the country.",
+      "text": "No conflict-related displacement inside the country is recorded in the sources used here.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
@@ -50,7 +50,7 @@
   ],
   "how": [
     {
-      "text": "The sources don't say where displaced people are living.",
+      "text": "Where displaced people are living is not recorded in these sources.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
@@ -71,10 +71,10 @@
     15267,
     161812
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-28",
-  "factpack_hash": "4af95f72309644c8",
+  "generated_on": "2026-11-29",
+  "factpack_hash": "cc3ed16bbbcce9ec",
   "status": "live",
   "check": {
     "attempts": 1,

@@ -62,7 +62,7 @@
       ]
     },
     {
-      "text": "The sources don't say how people travelled or where in Ecuador they live.",
+      "text": "UNHCR counts these people as outside their country and likely in need of international protection, but not as refugees or asylum seekers.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -77,10 +77,10 @@
     432888,
     503882
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-22",
-  "factpack_hash": "cd55fb88f177be86",
+  "generated_on": "2026-11-29",
+  "factpack_hash": "ceecef8625f5c30c",
   "status": "live",
   "check": {
     "attempts": 1,

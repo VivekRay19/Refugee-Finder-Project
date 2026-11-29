@@ -16,7 +16,7 @@
   ],
   "why": [
     {
-      "text": "The fact pack records no armed conflict and no dated events for the Cayman Islands, so it does not say why people left.",
+      "text": "No armed conflict or dated events are recorded for the Cayman Islands in the sources used here, so they don't say why people left.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -44,7 +44,7 @@
   ],
   "how": [
     {
-      "text": "The sources don't say which routes people took.",
+      "text": "The series counts people who have asked for international protection and whose claim is still undecided, as UNHCR records them each year.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -62,7 +62,7 @@
   "numbers": [
     5
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
   "generated_on": "2026-11-29",
   "factpack_hash": "1186c1f38bd4575f",

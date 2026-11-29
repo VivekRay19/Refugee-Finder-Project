@@ -44,7 +44,7 @@
   ],
   "how": [
     {
-      "text": "The sources don't say which routes people took or where they live in Saudi Arabia.",
+      "text": "Asylum seekers here are people whose claim for international protection has not yet been decided, counted by UNHCR at year end.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -65,7 +65,7 @@
     9,
     35
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
   "generated_on": "2026-11-29",
   "factpack_hash": "f5451e956069608e",

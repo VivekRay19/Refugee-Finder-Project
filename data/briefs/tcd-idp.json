@@ -71,7 +71,7 @@
       ]
     },
     {
-      "text": "The sources don't say where inside Chad people moved to.",
+      "text": "The sources give no detail on where displaced people stayed.",
       "source_ids": [
         "idmc-conflict-2026"
       ]
@@ -89,10 +89,10 @@
     373035,
     592630
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-22",
-  "factpack_hash": "6e8a163824a05ec5",
+  "generated_on": "2026-11-29",
+  "factpack_hash": "9d4543aa3943ce5e",
   "status": "live",
   "check": {
     "attempts": 1,

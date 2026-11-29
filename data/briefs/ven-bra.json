@@ -62,7 +62,7 @@
       ]
     },
     {
-      "text": "The sources don't say how people travelled or where in Brazil they live.",
+      "text": "UNHCR counts these people as outside their country and likely in need of international protection, but not as refugees or asylum seekers.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -77,10 +77,10 @@
     149501,
     549534
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-22",
-  "factpack_hash": "1e61183fcf73758e",
+  "generated_on": "2026-11-29",
+  "factpack_hash": "59707857b0161d4d",
   "status": "live",
   "check": {
     "attempts": 1,

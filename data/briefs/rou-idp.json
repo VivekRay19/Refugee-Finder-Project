@@ -16,7 +16,7 @@
   ],
   "why": [
     {
-      "text": "The fact pack records no armed conflict for Romania, so it does not say why people were displaced by violence.",
+      "text": "No armed conflict is recorded for Romania in these sources, so they don't say why people were displaced by violence.",
       "source_ids": [
         "idmc-conflict-2026"
       ]
@@ -36,9 +36,9 @@
       ]
     },
     {
-      "text": "The data shows no year-end count of people still displaced.",
+      "text": "IDMC's latest year-end count of people still displaced by disasters is 103, for 2025.",
       "source_ids": [
-        "idmc-conflict-2026"
+        "idmc-disaster-2026"
       ]
     }
   ],
@@ -50,7 +50,7 @@
       ]
     },
     {
-      "text": "The sources don't say where people went inside Romania.",
+      "text": "Where in Romania displaced people are living is not recorded in these sources.",
       "source_ids": [
         "idmc-conflict-2026"
       ]
@@ -61,13 +61,14 @@
     "idmc-disaster-2026"
   ],
   "numbers": [
+    103,
     246,
     1325
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
   "generated_on": "2026-11-29",
-  "factpack_hash": "8bd5ce09262d9285",
+  "factpack_hash": "69958ccbafd701da",
   "status": "live",
   "check": {
     "attempts": 1,

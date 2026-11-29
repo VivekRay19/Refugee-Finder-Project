@@ -69,7 +69,7 @@
       ]
     },
     {
-      "text": "The sources don't say where inside India people moved to.",
+      "text": "The sources give no detail on where displaced people stayed.",
       "source_ids": [
         "idmc-conflict-2026"
       ]
@@ -87,10 +87,10 @@
     672101,
     1000000
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-22",
-  "factpack_hash": "d9d09d369fb586c5",
+  "generated_on": "2026-11-29",
+  "factpack_hash": "d3cda074b06a1968",
   "status": "live",
   "check": {
     "attempts": 1,

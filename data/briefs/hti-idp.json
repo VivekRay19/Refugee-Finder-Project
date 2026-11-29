@@ -79,7 +79,7 @@
       ]
     },
     {
-      "text": "The sources don't say where inside Haiti people moved to.",
+      "text": "The sources give no detail on where displaced people stayed.",
       "source_ids": [
         "idmc-conflict-2026"
       ]
@@ -95,9 +95,9 @@
     2128,
     1430903
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-22",
+  "generated_on": "2026-11-29",
   "factpack_hash": "6ab450fa5a2e40dd",
   "status": "live",
   "check": {

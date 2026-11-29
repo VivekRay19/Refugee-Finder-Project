@@ -50,7 +50,7 @@
       ]
     },
     {
-      "text": "The sources don't say where people went inside Nepal.",
+      "text": "The sources give no detail on where inside Nepal people stayed.",
       "source_ids": [
         "idmc-conflict-2026"
       ]
@@ -65,7 +65,7 @@
     2,
     2105
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
   "generated_on": "2026-11-29",
   "factpack_hash": "c640b3b286d9b7c8",

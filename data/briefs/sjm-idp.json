@@ -22,7 +22,7 @@
       ]
     },
     {
-      "text": "The fact pack records no armed conflict for Svalbard and Jan Mayen.",
+      "text": "No armed conflict is recorded for Svalbard and Jan Mayen in these sources.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
@@ -44,7 +44,7 @@
   ],
   "how": [
     {
-      "text": "The sources don't say where people went inside Svalbard and Jan Mayen.",
+      "text": "Where in Svalbard and Jan Mayen displaced people are living is not recorded in these sources.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
@@ -62,7 +62,7 @@
   "numbers": [
     16
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
   "generated_on": "2026-11-29",
   "factpack_hash": "83c063de29e44d0c",

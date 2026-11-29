@@ -44,13 +44,13 @@
   ],
   "how": [
     {
-      "text": "The data shows no year-end count of people still displaced.",
+      "text": "IDMC's latest year-end count of people still displaced by disasters is 80, for 2022.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
     },
     {
-      "text": "The sources don't say where people went inside the United Kingdom.",
+      "text": "The sources give no detail on where inside the United Kingdom people stayed.",
       "source_ids": [
         "idmc-disaster-2026"
       ]
@@ -61,12 +61,13 @@
     "ucdp-acd-26.1"
   ],
   "numbers": [
+    80,
     910
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
   "generated_on": "2026-11-29",
-  "factpack_hash": "f8b8af882403b7c0",
+  "factpack_hash": "e84779f3baf3cbd0",
   "status": "live",
   "check": {
     "attempts": 1,

@@ -50,7 +50,7 @@
       ]
     },
     {
-      "text": "The sources don't say where people went inside Algeria.",
+      "text": "No regional breakdown inside Algeria is given in the sources used here.",
       "source_ids": [
         "idmc-conflict-2026"
       ]
@@ -66,9 +66,9 @@
     2800,
     3083
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-28",
+  "generated_on": "2026-11-29",
   "factpack_hash": "d7256018f7b4605f",
   "status": "live",
   "check": {

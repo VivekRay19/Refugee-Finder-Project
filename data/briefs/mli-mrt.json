@@ -68,7 +68,7 @@
       ]
     },
     {
-      "text": "The sources don't say which routes people took or where in Mauritania they live.",
+      "text": "Refugees here are people outside their own country who need international protection because of conflict or persecution, counted by UNHCR at year end.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -84,9 +84,9 @@
     153974,
     300192
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-22",
+  "generated_on": "2026-11-29",
   "factpack_hash": "6f2143de4df49785",
   "status": "live",
   "check": {

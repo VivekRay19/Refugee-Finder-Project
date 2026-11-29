@@ -16,7 +16,7 @@
   ],
   "why": [
     {
-      "text": "The fact pack records no armed conflict for Malawi, so it does not say why people were displaced by violence.",
+      "text": "No armed conflict is recorded for Malawi in these sources, so they don't say why people were displaced by violence.",
       "source_ids": [
         "idmc-conflict-2026"
       ]
@@ -50,7 +50,7 @@
       ]
     },
     {
-      "text": "The sources don't say where people went inside Malawi.",
+      "text": "No regional breakdown inside Malawi is given in the sources used here.",
       "source_ids": [
         "idmc-conflict-2026"
       ]
@@ -65,9 +65,9 @@
     2377,
     46437
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-28",
+  "generated_on": "2026-11-29",
   "factpack_hash": "6fb7cec5e83db33c",
   "status": "live",
   "check": {

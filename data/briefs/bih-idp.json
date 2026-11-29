@@ -24,7 +24,7 @@
   ],
   "why": [
     {
-      "text": "The fact pack records no armed conflict in these years and no dated events for Bosnia and Herzegovina, so it does not say why people were displaced.",
+      "text": "No armed conflict is recorded in these years and no dated events for Bosnia and Herzegovina in the sources used here, so they don't say why people were displaced.",
       "source_ids": [
         "idmc-conflict-2026"
       ]
@@ -52,7 +52,7 @@
   ],
   "how": [
     {
-      "text": "The sources don't say where displaced people are living.",
+      "text": "IDMC counts people displaced inside their own country; the sources used here do not say where they live.",
       "source_ids": [
         "idmc-conflict-2026"
       ]
@@ -74,9 +74,9 @@
     94796,
     113600
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-28",
+  "generated_on": "2026-11-29",
   "factpack_hash": "b3fdf564bd7e4887",
   "status": "live",
   "check": {

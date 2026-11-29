@@ -28,7 +28,7 @@
       ]
     },
     {
-      "text": "The fact pack records no armed conflict in Peru in recent years, so it does not say why the number of asylum seekers grew.",
+      "text": "No armed conflict is recorded in Peru in recent years in the sources used here, so they don't say why the number of asylum seekers grew.",
       "source_ids": [
         "ucdp-acd-26.1"
       ]
@@ -50,7 +50,7 @@
   ],
   "how": [
     {
-      "text": "The sources don't say which routes people took.",
+      "text": "The series counts people who have asked for international protection and whose claim is still undecided, as UNHCR records them each year.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -71,9 +71,9 @@
     113900,
     119061
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-28",
+  "generated_on": "2026-11-29",
   "factpack_hash": "528e215fd067060e",
   "status": "live",
   "check": {

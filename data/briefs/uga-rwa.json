@@ -51,7 +51,7 @@
   ],
   "how": [
     {
-      "text": "The sources don't say which routes people took or where they live in Rwanda.",
+      "text": "UNHCR counts refugees as people outside their own country who need international protection because of conflict or persecution.",
       "source_ids": [
         "unhcr-pop-2026"
       ]
@@ -72,7 +72,7 @@
     100,
     38000
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
   "generated_on": "2026-11-29",
   "factpack_hash": "d1b0b6715627222e",

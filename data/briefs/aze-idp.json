@@ -71,7 +71,7 @@
       ]
     },
     {
-      "text": "The sources don't say where inside Azerbaijan people moved to.",
+      "text": "Where displaced people are living is not recorded in these sources.",
       "source_ids": [
         "idmc-conflict-2026"
       ]
@@ -88,9 +88,9 @@
     657155,
     735455
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-22",
+  "generated_on": "2026-11-29",
   "factpack_hash": "5fb18ba0ac1c3f80",
   "status": "live",
   "check": {

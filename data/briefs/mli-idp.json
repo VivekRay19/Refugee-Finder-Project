@@ -65,7 +65,7 @@
       ]
     },
     {
-      "text": "The sources don't say where inside Mali people moved to.",
+      "text": "No breakdown of where displaced people are living is given in the sources used here.",
       "source_ids": [
         "idmc-conflict-2026"
       ]
@@ -82,10 +82,10 @@
     408646,
     414524
   ],
-  "prompt_version": 3,
+  "prompt_version": 4,
   "writer": "AI",
-  "generated_on": "2026-11-22",
-  "factpack_hash": "99797f397b5669bb",
+  "generated_on": "2026-11-29",
+  "factpack_hash": "1f1d0e6187bd9457",
   "status": "live",
   "check": {
     "attempts": 1,
