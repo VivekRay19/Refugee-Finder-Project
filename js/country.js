@@ -72,7 +72,7 @@ try {
     <section class="learn__section" id="country-sits"><h2>Situations involving ${esc(c.name)}</h2>
       ${Object.entries(groups).map(([g, list]) => `<h3 class="sub-h">${esc(g)} (${list.length})</h3><ul class="plain-list">${list.slice(0, 40).map((s) => `<li><a href="situation.html?id=${esc(s.id)}">${esc(s.title)}</a> <span class="small muted tabular">${s.years ? `${s.years[0]} to ${s.years[1]}` : ""}</span></li>`).join("")}</ul>`).join("") || '<p class="muted">No situations.</p>'}
     </section>
-    <p class="small muted">${esc(c.notes.hosted)} ${esc(c.notes.from)} ${esc(c.notes.internal)}</p></div>`;
+    <p class="small muted">${esc(c.notes.hosted)} ${esc(c.notes.from)} ${esc(c.notes.internal)}${c.notes.idmc ? ` ${esc(c.notes.idmc)}` : ""}</p></div>`;
   applyNumbers(main);
   setTopic({ title: main.querySelector("h1")?.textContent.trim(), type: "Country", heading: main.querySelector("h1") });
   main.querySelectorAll("[data-term-help]").forEach((b) => b.addEventListener("click", () => openTerm(G[b.dataset.termHelp], b)));
@@ -91,7 +91,7 @@ try {
     if (!ls.length) return;
     const years = [...new Set(ls.flatMap((l) => l.pts.map((p) => p.year)))].sort((a, b) => a - b);
     // list a source only if this chart draws its data
-    const srcs = [ls.some((l) => UNHCR_KEYS.has(l.k)) && "UNHCR Refugee Data Finder (2026 release)", ls.some((l) => l.k === "idps_idmc_conflict") && "IDMC GIDD (2026)"].filter(Boolean);
+    const srcs = [ls.some((l) => UNHCR_KEYS.has(l.k)) && "UNHCR Refugee Data Finder (2026 release)", ls.some((l) => l.k === "idps_idmc_conflict") && "IDMC GIDD (HDX file of 24 May 2026)"].filter(Boolean);
     chartBlock(document.getElementById(id), {
       id: `${iso}-${id}`, filename: `${iso}_${id}`, title, source: `${srcs.length > 1 ? "Sources" : "Source"}: ${srcs.join("; ")}`,
       summary: `${title}. Lines for ${ls.map((l) => LABEL[l.k] || l.k).join(", ")}.`,
@@ -121,7 +121,7 @@ try {
     const domain = Array.from({ length: y1 - y0 + 1 }, (_, i) => y0 + i);
     chartBlock(document.getElementById(`flow-${k}`), {
       id: `${iso}-${k}`, filename: `${iso}_${k}`, title: `${title}, ${y0 === y1 ? y0 : `${y0} to ${y1}`}`,
-      source: `Source: IDMC GIDD (2026), new displacements (${word})`,
+      source: `Source: IDMC GIDD (HDX file of 24 May 2026), new displacements (${word})`,
       summary: `Bar chart of IDMC new displacements from ${word} in ${c.name}, a yearly count of movements.`,
       note: "A yearly count of movements, not people. Years without a bar have no figure in IDMC's data.",
       draw: (w) => {

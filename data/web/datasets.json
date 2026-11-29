@@ -236,10 +236,10 @@
  {
   "id": "idmc-conflict-2026",
   "short": "IDMC",
-  "label": "IDMC conflict displacement data (2026)",
+  "label": "IDMC conflict displacement data (HDX file of 24 May 2026)",
   "organisation": "IDMC (Internal Displacement Monitoring Centre)",
   "dataset": "Global Internal Displacement Database (GIDD): internal displacement associated with conflict and violence",
-  "release": "2026 release (data to end-2025), as published by IDMC on HDX",
+  "release": "HDX file of 24 May 2026 (data to end-2025)",
   "url": "https://data.humdata.org/dataset/idmc-internal-displacements-new-displacements-idps",
   "licence": "CC BY 3.0 IGO (IDMC terms of use); CC BY-IGO on HDX",
   "licence_url": "https://creativecommons.org/licenses/by/3.0/igo/",
@@ -263,10 +263,15 @@
    },
    "title": "Global Internal Displacement Database: Conflict and violence",
    "publisher": "Internal Displacement Monitoring Centre",
-   "URL": "https://www.internal-displacement.org/database/displacement-data/"
+   "URL": "https://www.internal-displacement.org/database/displacement-data/",
+   "version": "HDX file of 24 May 2026"
   },
   "caveat": "Please note that most of the figures are estimates.",
   "caveat_source": "IDMC dataset caveats on HDX",
+  "notes": [
+   "In the conflict file, 230 new-displacement values (almost all 2009 to 2015) are 0 with no rounded value. IDMC's own website shows nothing for those years, so this site treats them as not reported and shows them as no data. Year-end stock figures are not changed.",
+   "IDMC revised its historical figures in September 2026. Its website may show different values for earlier years than this file."
+  ],
   "accessed": "2026-11-13",
   "years": [
    2009,
@@ -282,10 +287,10 @@
  {
   "id": "idmc-disaster-2026",
   "short": "IDMC",
-  "label": "IDMC disaster displacement data (2026)",
+  "label": "IDMC disaster displacement data (HDX file of 24 May 2026)",
   "organisation": "IDMC (Internal Displacement Monitoring Centre)",
   "dataset": "Global Internal Displacement Database (GIDD): internal displacement associated with disasters, by event and hazard",
-  "release": "2026 release (data to end-2025), as published by IDMC on HDX",
+  "release": "HDX file of 24 May 2026 (data to end-2025)",
   "url": "https://data.humdata.org/dataset/idmc-internal-displacements-new-displacements-associated-with-disasters",
   "licence": "CC BY 3.0 IGO (IDMC terms of use); CC BY-IGO on HDX",
   "licence_url": "https://creativecommons.org/licenses/by/3.0/igo/",
@@ -309,10 +314,14 @@
    },
    "title": "Global Internal Displacement Database: Disasters",
    "publisher": "Internal Displacement Monitoring Centre",
-   "URL": "https://www.internal-displacement.org/database/displacement-data/"
+   "URL": "https://www.internal-displacement.org/database/displacement-data/",
+   "version": "HDX file of 24 May 2026"
   },
   "caveat": "Please note that most of the figures are estimates.",
   "caveat_source": "IDMC dataset caveats on HDX",
+  "notes": [
+   "IDMC revised its historical figures in September 2026. Its website may show different values for earlier years than this file."
+  ],
   "accessed": "2026-11-13",
   "years": [
    2008,
