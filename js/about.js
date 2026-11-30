@@ -5,7 +5,7 @@ initPage({ page: "about" });
 document.body.classList.add("page-about");
 
 const PEOPLE = [
-  { name: "Vishwa Sahay", line: "Third-year student, BSc Computer Science and Design (Hons), FLAME University, Pune" },
+  { name: "Vishwa Sahay", site: { href: "https://vishwasahay.com", text: "vishwasahay.com" }, line: "Third-year student, BSc Computer Science and Design (Hons), FLAME University, Pune" },
   { name: "Vivek Ray", line: "Third-year student, BSc Computer Science and Design (Hons), FLAME University, Pune" },
 ];
 
@@ -25,8 +25,7 @@ document.getElementById("main").innerHTML = `<div class="page page--narrow about
 
   <section class="about__section" aria-labelledby="h-made">
     <h2 id="h-made">Made by</h2>
-    <ul class="about__people">${PEOPLE.map((p) => `<li class="card about__person"><h3>${p.name}</h3><p class="muted">${p.line}</p></li>`).join("")}</ul>
-    <p>Made as a final project for Information and Data Visualization at FLAME University, Pune.</p>
+    <ul class="about__people">${PEOPLE.map((p) => `<li class="card about__person"><h3>${p.name}</h3>${p.site ? `<p class="about__byline"><a href="${p.site.href}">${p.site.text}</a></p>` : ""}<p class="muted">${p.line}</p></li>`).join("")}</ul>
   </section>
 
   <section class="about__section" aria-labelledby="h-data">

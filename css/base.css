@@ -1853,3 +1853,23 @@ body.page-home .topbar__inner { grid-template-columns: auto minmax(0, 1fr) auto;
 .about__data { padding-left: var(--s-5); margin: 0 0 var(--s-4); }
 .about__data li { margin-bottom: var(--s-1); }
 @media (max-width: 700px) { .about__people { grid-template-columns: 1fr; } }
+
+/* ================================================================== top bar: named slots, no gaps (30 Nov 2026)
+   The bar used to place its children by order (brand, number switch, search, links). A page without the number switch
+   (About) pushed the search into the narrow "auto" column and the links into the wide one. Now every child names its
+   slot, so a page can leave any of them out and the rest keep their places. The space between items is a margin on
+   the item, not a column gap, so a slot that is empty takes no space at all. Home keeps its own three-slot layout. */
+@media (min-width: 861px) {
+  .topbar__inner { --tb-gap: var(--s-5); grid-template-columns: auto auto minmax(160px, 1fr) auto; grid-template-areas: "brand fmt ask right"; column-gap: 0; }
+  body:not(.page-home) .topbar__inner { column-gap: 0; }
+  .topbar__inner > .topbar__lead { grid-area: brand; }
+  .topbar__inner > .topbar__fmt { grid-area: fmt; margin-left: var(--tb-gap); }
+  /* the search keeps one gap on each side of its slot: narrower than the slot (never margins: its width is 100%), centred */
+  .topbar__inner > .topbar__ask, .topbar__inner > .topbar__ask-slot { grid-area: ask; width: calc(100% - 2 * var(--tb-gap)); }
+  .topbar__inner > .topbar__right { grid-area: right; }
+  body.page-home .topbar__inner { grid-template-columns: auto minmax(0, 1fr) auto; grid-template-areas: "brand ask right"; }
+}
+@media (min-width: 861px) and (max-width: 1279px) { .topbar__inner { --tb-gap: 12px; } }
+.about__person h3 { margin-bottom: 2px; }
+.about__person .about__byline { font-size: var(--fs-13); margin: 0 0 var(--s-2); }
+.about__person .about__byline a { text-underline-offset: 2px; }
