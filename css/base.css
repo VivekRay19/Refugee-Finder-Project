@@ -1873,3 +1873,5 @@ body.page-home .topbar__inner { grid-template-columns: auto minmax(0, 1fr) auto;
 .about__person h3 { margin-bottom: 2px; }
 .about__person .about__byline { font-size: var(--fs-13); margin: 0 0 var(--s-2); }
 .about__person .about__byline a { text-underline-offset: 2px; }
+
+.about__mail { overflow-wrap: anywhere; text-underline-offset: 2px; }
