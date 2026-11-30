@@ -1,0 +1,12 @@
+{
+  "_about": "Exceptions to the IDMC zero rules in pipeline/clean.py and pipeline/build_web.py (decided by the user, 30 Nov 2026). No IDMC annual-file figures are stored here.",
+  "new_displacement_real_zero": {
+    "reason": "IDMC's own annual data shows a real 0 for these country-years, so the 0 stays a 0 although the HDX file has no rounded value.",
+    "rows": [["AZE", 2017], ["AZE", 2022], ["PNG", 2018]]
+  },
+  "disaster_stock_no_data": {
+    "reason": "Every event in the HDX file has stock 0 for this country-year, but IDMC's annual data gives a figure, so a total of 0 would be wrong. The country-year total is null; the event rows stay as they are.",
+    "note": "The event file carries no stock for this year, but IDMC's annual data gives one, so 0 would be wrong.",
+    "rows": [["JPN", 2021], ["JPN", 2023], ["JPN", 2025], ["MOZ", 2022]]
+  }
+}

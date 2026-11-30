@@ -245,7 +245,7 @@
   "licence_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/igo/",
   "terms_url": "https://www.internal-displacement.org/database/api-documentation",
   "credit": "IDMC",
-  "changes": "Cleaned, reshaped to long format, zero values with no rounded value treated as not reported; some figures summed",
+  "changes": "Cleaned and reshaped to long format; new-displacement zeros with no rounded value treated as not reported (except 3 where IDMC's annual data also shows 0); 4 disaster-stock country-years set to no data; some figures summed",
   "share_note": "Files derived from IDMC data are shared on the same terms: non-commercial, share-alike. IDMC has not yet confirmed which licence applies to the HDX files.",
   "origin": "fetched",
   "raw": "data/raw/idmc/2026/conflict.csv",
@@ -274,7 +274,7 @@
   "caveat_source": "IDMC dataset caveats on HDX",
   "notes": [
    "In the conflict file, 230 new-displacement values (almost all 2009 to 2015) are 0 with no rounded value. IDMC's own website shows nothing for those years, so this site treats them as not reported and shows them as no data. Year-end stock figures are not changed.",
-   "IDMC revised its historical figures in September 2026. Its website may show different values for earlier years than this file."
+   "IDMC revised its historical figures in September 2026, especially 2008 to 2016. Its website may show different values for earlier years than this file."
   ],
   "accessed": "2026-11-13",
   "years": [
@@ -282,7 +282,7 @@
    2025
   ],
   "rows": 1798,
-  "clean_file_bytes": 162916,
+  "clean_file_bytes": 163796,
   "measures": [
    "idps_idmc_conflict",
    "idmc_conflict_new"
@@ -300,7 +300,7 @@
   "licence_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/igo/",
   "terms_url": "https://www.internal-displacement.org/database/api-documentation",
   "credit": "IDMC",
-  "changes": "Cleaned, reshaped to long format, zero values with no rounded value treated as not reported; some figures summed",
+  "changes": "Cleaned and reshaped to long format; new-displacement zeros with no rounded value treated as not reported (except 3 where IDMC's annual data also shows 0); 4 disaster-stock country-years set to no data; some figures summed",
   "share_note": "Files derived from IDMC data are shared on the same terms: non-commercial, share-alike. IDMC has not yet confirmed which licence applies to the HDX files.",
   "origin": "fetched",
   "raw": "data/raw/idmc/2026/disaster.csv",
@@ -328,7 +328,7 @@
   "caveat": "Please note that most of the figures are estimates.",
   "caveat_source": "IDMC dataset caveats on HDX",
   "notes": [
-   "IDMC revised its historical figures in September 2026. Its website may show different values for earlier years than this file."
+   "IDMC revised its historical figures in September 2026, especially 2008 to 2016. Its website may show different values for earlier years than this file."
   ],
   "accessed": "2026-11-13",
   "years": [
