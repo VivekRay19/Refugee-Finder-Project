@@ -77,4 +77,5 @@ for (const d of ds) {
   if (!d.csl) continue;
   cite(d.csl, "apa").then((c) => { const el = main.querySelector(`[data-cite-for="${d.id}"]`); if (el) el.innerHTML = c.html; });
 }
-if (location.hash) document.querySelector(location.hash)?.scrollIntoView();
+// ids such as ucdp-acd-26.1 are not valid CSS selectors, so look the id up directly
+if (location.hash) document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView();

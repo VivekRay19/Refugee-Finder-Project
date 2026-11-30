@@ -1820,3 +1820,36 @@ body.page-home .topbar__inner { grid-template-columns: auto minmax(0, 1fr) auto;
 .tour-dim[hidden] { display: none; }
 .tour-ring--multi { box-shadow: 0 0 0 3px var(--accent); }
 .tour-ring--extra[hidden] { display: none; }
+
+/* ================================================================== About button on the home page (30 Nov 2026)
+   Bottom-left, the same pill as the year button at the bottom right. Both sit 16 px from the screen edges (plus the
+   safe-area insets on phones). The footer spans the whole width so the corners are the corners; the caption stays in
+   the middle and, under 1180 px, goes on its own row above the two buttons. */
+.home {
+  padding-bottom: max(16px, env(safe-area-inset-bottom));
+  padding-left: max(16px, env(safe-area-inset-left)); padding-right: max(16px, env(safe-area-inset-right));
+}
+.home__foot { max-width: none; padding-inline: 0; }
+.home__about { grid-column: 1; justify-self: start; align-self: end; }
+.home__foot .range { align-self: end; }
+@media (max-width: 1180px) {
+  .home__foot { grid-template-columns: auto 1fr auto; grid-template-areas: "cap cap cap" "about . range"; justify-items: stretch; text-align: left; row-gap: var(--s-2); }
+  .home__caption { grid-area: cap; text-align: center; }
+  .home__about { grid-area: about; }
+  .home__foot .range { grid-area: range; justify-self: end; }
+}
+
+/* ================================================================== About page (30 Nov 2026) */
+.about { max-width: 760px; }
+.about h1 { margin-bottom: var(--s-4); }
+.about__lead { font-size: var(--fs-17); max-width: var(--measure); }
+.about__section { margin-top: var(--s-8); }
+.about__section h2 { font-size: var(--fs-20); margin-bottom: var(--s-3); }
+.about__section p, .about__data { max-width: var(--measure); }
+.about__people { list-style: none; margin: 0 0 var(--s-4); padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: var(--s-4); }
+.about__person { padding: var(--s-4) var(--s-5); }
+.about__person h3 { font-size: var(--fs-17); margin: 0 0 var(--s-1); }
+.about__person p { margin: 0; font-size: var(--fs-15); }
+.about__data { padding-left: var(--s-5); margin: 0 0 var(--s-4); }
+.about__data li { margin-bottom: var(--s-1); }
+@media (max-width: 700px) { .about__people { grid-template-columns: 1fr; } }
