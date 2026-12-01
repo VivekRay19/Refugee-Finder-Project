@@ -42,7 +42,7 @@ function render() {
 
 function emptyHTML() {
   return `<div class="empty-state" style="margin-top:24px"><h3>Nothing pinned yet</h3>
-    <p class="muted">Use the <span class="inline-pin" aria-label="pin">${icon("pin", { size: 14 })}</span> button next to any number, chart or reading to collect it here with its source and citation.</p>
+    <p class="muted">Use the <span class="inline-pin" role="img" aria-label="pin">${icon("pin", { size: 14 })}</span> button next to any number, chart or reading to collect it here with its source and citation.</p>
     <p><a href="situation.html?id=lka-ind">Open an example: Sri Lankan refugees in India &rsaquo;</a></p></div>`;
 }
 
