@@ -17,6 +17,7 @@
 import { reducedMotion } from "./motion.js";
 import { store } from "./store.js";
 import { icon } from "./icons.js";
+import { MORPH_OPEN_MS, MORPH_CLOSE_MS } from "./map-morph.js";
 
 export { reducedMotion };
 export const phoneWidth = () => document.documentElement.clientWidth < 600;
@@ -45,6 +46,7 @@ let mode = null;                    // "split" | "sheet"
 let queue = Promise.resolve();
 let lastPageFocus = null;
 let unmark = null;
+let inflight = null;                // the open or close animation running now: { kind, stop() } (the other one can cut in)
 
 const top = () => hist[hist.length - 1];
 const vw = () => html.clientWidth;
@@ -98,6 +100,11 @@ function anchorFor(origin) {
   return at ? { el: at, top: at.getBoundingClientRect().top } : null;
 }
 function holdPlace(anchor) {
+  // a page put back as it was before a panel opened (js/map-morph.js): its own scroll
+  if (anchor?.restoreY != null) {
+    if (Math.abs(scrollY - anchor.restoreY) > 0.5) window.scrollTo({ top: anchor.restoreY, behavior: "instant" });
+    return;
+  }
   if (!anchor?.el?.isConnected) return;
   const d = anchor.el.getBoundingClientRect().top - anchor.top;
   if (Math.abs(d) > 0.5) window.scrollBy({ top: d, behavior: "instant" });        // the page scrolls smoothly otherwise
@@ -114,6 +121,35 @@ function holdDuring(anchor, ms) {
   });
 }
 const settled = () => document.dispatchEvent(new CustomEvent("sp-settled"));
+
+/** Where an element will be once the page has finished re-flowing: the page's margin transitions are run to their
+ *  end for one measurement (then put back), and the scroll that keeps the reader's place is taken into account. */
+function settledRect(target, anchor) {
+  void document.body.offsetWidth;                  // start the transitions the class change just caused
+  const ts = document.getAnimations().filter((a) => typeof CSSTransition !== "undefined" && a instanceof CSSTransition && a.playState === "running");
+  const saved = ts.map((a) => a.currentTime);
+  ts.forEach((a) => { const t = a.effect?.getComputedTiming?.(); if (t) a.currentTime = t.endTime; });
+  const r = target.getBoundingClientRect();
+  const ar = anchor?.el?.isConnected ? anchor.el.getBoundingClientRect() : null;
+  ts.forEach((a, i) => { a.currentTime = saved[i]; });
+  const dy = ar ? ar.top - anchor.top : 0;
+  return { left: r.left, top: r.top - dy, width: r.width, height: r.height };
+}
+
+/** Wait for the animations, unless the other direction cuts in: then resolve true at once. */
+function interruptible(kind, promises) {
+  let stop;
+  const stopped = new Promise((r) => { stop = () => r(true); });
+  const token = { kind, stop };
+  inflight = token;
+  return Promise.race([Promise.allSettled(promises).then(() => false), stopped]).then((cut) => { if (inflight === token) inflight = null; return cut; });
+}
+/** Freeze an element's running slide where it is (its transform stays as an inline style). */
+function freeze(a) {
+  const t = getComputedStyle(el).transform;
+  a?.cancel?.();
+  el.style.transform = t && t !== "none" ? t : "";
+}
 
 // ------------------------------------------------------------------ the highlight on the page
 function mark(origin) {
@@ -304,9 +340,11 @@ const serial = (fn) => { queue = queue.then(fn, fn); return queue; };
 /** Open a side detail. If the panel is open, its content is replaced (or, for the highlighted element, it closes). */
 export function openSide(entry) {
   build();
+  if (inflight?.kind === "close") inflight.stop();      // opening again while it closes: turn round from where it is
   return serial(async () => {
     if (isOpen) {
       if (sameOrigin(top(), entry)) return doClose();
+      leaving(top(), entry);
       hist.push(entry);
       if (hist.length > MAX_HISTORY) hist.shift();
       return swap(entry, { fly: true });
@@ -331,14 +369,20 @@ export function pushSide(entry) {
 export function sideBack() {
   return serial(async () => {
     if (!isOpen || hist.length < 2) return;
-    hist.pop();
+    leaving(hist.pop(), top());
     return swap(top(), { fly: false });
   });
 }
 
 export function closeSide({ instant = false } = {}) {
   if (!el) return Promise.resolve();
+  if (inflight?.kind === "open") inflight.stop();       // closing while it opens: turn round from where it is
   return serial(() => doClose({ instant }));
+}
+/** The panel moves on from a map that travelled into it: the mini map comes back to its place. */
+function leaving(prev, next) {
+  const m = prev?.origin?.morph;
+  if (m && next?.origin?.morph !== m) m.release();
 }
 export const closeCurrentPopout = closeSide;
 export const sideOpen = () => isOpen;
@@ -350,6 +394,10 @@ async function doOpen(entry) {
   const reduced = reducedMotion();
   const anchor = anchorFor(entry.origin);
   if (anchor) anchor.top = anchor.el.getBoundingClientRect().top;
+  // a map that travels into the panel (js/map-morph.js): where it starts, before the page re-flows
+  const morph = entry.origin?.morph || null;
+  morph?.prepare();
+  const fromT = el.style.transform;                  // a close that was turned round: slide in from where it got to
   el.hidden = false;
   isOpen = true;
   if (!reduced) html.classList.add("sp-moving", "sp-anim");
@@ -360,20 +408,26 @@ async function doOpen(entry) {
   titleEl.focus({ preventScroll: true });
   announce(entry.announce || `${entry.title} opened beside the page`);
   if (reduced) {
+    el.style.transform = "";
+    if (morph) { morph.open(res.morphTarget, el); el.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 150, easing: "ease-out" }); }
     holdPlace(anchor);
     settled();
     res.landed?.();
     return;
   }
-  const anims = [el.animate([{ transform: mode === "sheet" ? "translateY(100%)" : "translateX(100%)" }, { transform: "none" }],
-    { duration: mode === "sheet" ? OPEN_MS + 40 : OPEN_MS, easing: EASE_OUT })];
+  const flight = morph ? morph.open(res.morphTarget, el) : null;
+  el.style.transform = "";
+  const slide = el.animate([{ transform: fromT || (mode === "sheet" ? "translateY(100%)" : "translateX(100%)") }, { transform: "none" }],
+    { duration: morph ? MORPH_OPEN_MS : mode === "sheet" ? OPEN_MS + 40 : OPEN_MS, easing: EASE_OUT });
+  const anims = [slide];
+  if (flight) anims.push({ finished: flight });
   const flyer = entry.origin?.flyFrom || entry.origin?.el;
   if (res.flyTo && flyer) {
     const a = flyNumber(flyer, res.flyTo);
     if (a) anims.push(a);
   }
-  if (mode === "split") anims.push({ finished: holdDuring(anchor, OPEN_MS + 40) });
-  await Promise.allSettled(anims.map((a) => a.finished));
+  if (mode === "split") anims.push({ finished: holdDuring(anchor, (morph ? MORPH_OPEN_MS : OPEN_MS) + 40) });
+  if (await interruptible("open", anims.map((a) => a.finished))) { freeze(slide); return; }
   html.classList.remove("sp-moving", "sp-anim");
   holdPlace(anchor);
   settled();
@@ -403,25 +457,43 @@ async function doClose({ instant = false } = {}) {
   if (!isOpen) return;
   const cur = top();
   const reduced = instant || reducedMotion();
-  const anchor = anchorFor(cur?.origin);
+  let anchor = anchorFor(cur?.origin);
   if (anchor) anchor.top = anchor.el.getBoundingClientRect().top;
   const focusTo = cur?.origin?.focusEl || cur?.origin?.el;
   unmark?.();
   unmark = null;
+  // a map that travelled in travels back: the stand-in takes the big map's place before the page re-flows
+  const morph = cur?.origin?.morph && !instant ? cur.origin.morph : null;
+  // the map goes back to exactly where it was before the panel opened (the page re-flows back with it)
+  const home = morph ? morph.home() : null;
+  if (home) anchor = { restoreY: home.y };
+  const morphing = morph ? morph.closeStart(bodyEl.querySelector("[data-morph-target]")) : false;
+  if (cur?.origin?.morph && !morphing) cur.origin.morph.release();
   if (!reduced) {
     html.classList.add("sp-moving", "sp-anim");
-    const out = el.animate([{ transform: el.style.transform || "none" }, { transform: mode === "sheet" ? "translateY(100%)" : "translateX(100%)" }],
-      { duration: CLOSE_MS, easing: EASE_IN, fill: "forwards" });
+    const ms = morphing ? MORPH_CLOSE_MS : CLOSE_MS;
+    const out = el.animate([{ transform: el.style.transform || getComputedStyle(el).transform.replace(/^none$/, "") || "none" }, { transform: mode === "sheet" ? "translateY(100%)" : "translateX(100%)" }],
+      { duration: ms, easing: EASE_IN, fill: "forwards" });
+    el.style.transform = "";
     clearLayout();
     html.classList.remove("pop-locked");
     scrim.hidden = true;
-    await Promise.allSettled([out.finished, mode === "split" ? holdDuring(anchor, CLOSE_MS + 40) : null]);
+    const back = morphing ? morph.closeFly((t) => (home ? home.rect : settledRect(t, anchor))) : null;
+    if (await interruptible("close", [out.finished, mode === "split" ? holdDuring(anchor, ms + 40) : null, back])) {
+      // opened again on the way out: the panel turns round from here (doOpen takes over)
+      freeze(out);
+      isOpen = false;
+      hist = [];
+      return;
+    }
     out.cancel();
     html.classList.remove("sp-moving", "sp-anim");
   } else {
+    if (morphing) el.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 150, easing: "ease-in" });
     clearLayout();
     html.classList.remove("pop-locked");
     scrim.hidden = true;
+    if (morphing) await morph.closeFly((t) => (home ? home.rect : settledRect(t, anchor)));
   }
   el.hidden = true;
   el.removeAttribute("data-open");

@@ -143,7 +143,12 @@ try {
   }
   // an area India's official map doesn't show separately: the note in place of the mini map (whose figures: the page's)
   const figSrc = ["hosted", "from"].some((g) => Object.values(c[g] || {}).some((v) => v?.some?.(([, x]) => x != null))) ? "UNHCR" : "IDMC";
+  const cgNote = NOT_SEPARATE[iso] ? MAP_SOURCE.notSeparate(NOT_SEPARATE[iso], figSrc)
+    : PART_OF[iso] ? MAP_SOURCE.partOf(c.name, PART_OF[iso].name, figSrc)
+    : NO_SHAPE[iso] ? MAP_SOURCE.noShape(NO_SHAPE[iso], figSrc) : "";
   renderMiniGlobe(document.getElementById("cg"), { origin: iso, hosts: [], originName: NOT_SEPARATE[iso] || c.name, figures: { originRole: "" },
+    // click (or Enter/Space) opens the larger map beside the page; the mini map travels into it
+    onExpand: (btn) => import("./map-dialog.js").then((m) => m.openCountryMap({ iso, name: NOT_SEPARATE[iso] || c.name, trigger: btn, missingNote: cgNote })),
     missingNote: NOT_SEPARATE[iso] ? MAP_SOURCE.notSeparate(NOT_SEPARATE[iso], figSrc)
       : PART_OF[iso] ? MAP_SOURCE.partOf(c.name, PART_OF[iso].name, figSrc)
       : NO_SHAPE[iso] ? MAP_SOURCE.noShape(NO_SHAPE[iso], figSrc) : "" }).catch(() => {});

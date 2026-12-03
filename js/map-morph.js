@@ -1,0 +1,246 @@
+// The map as one object: the mini map travels into the side panel when it opens, and back to its place when it
+// closes. A stand-in (a static copy of the map's drawing, like js/morph.js uses for the home globe) does the
+// travelling; the live maps are never redrawn during the flight. Only transform and opacity move.
+//   prepare(mini)    before the page re-flows: where the mini map is, and the stand-in on top of it (the mini map is
+//                    hidden with visibility, so its space stays reserved and nothing shifts)
+//   open(target)     fly to the panel's map area (measured where it will end up, without the panel's own slide)
+//   land(mapArea)    the big map is drawn: it fades in over the stand-in, which then goes
+//   closeStart()     the big map's place: the stand-in takes over (its labels and the panel's controls fade)
+//   closeFly(rectOf) fly back to where the mini map will be once the page has re-flowed; the mini map shows again
+//   release()        the panel shows something else (or is gone): the mini map comes back at once
+// A new flight always starts from where the stand-in is, so an open interrupted by a close (or the reverse) turns
+// round without a jump. If the mini map's place is off screen, the stand-in fades where it is instead of flying.
+// Reduced motion: no travelling; the maps fade.
+import { reducedMotion } from "./motion.js";
+
+export const MORPH_OPEN_MS = 320;
+export const MORPH_CLOSE_MS = 220;
+const FADE_MS = 150;
+
+/** cubic-bezier(x1, y1, x2, y2) as a function of progress (the curves js/popout.js uses). */
+function bezier(x1, y1, x2, y2) {
+  const cx = 3 * x1, bx = 3 * (x2 - x1) - cx, ax = 1 - cx - bx;
+  const cy = 3 * y1, by = 3 * (y2 - y1) - cy, ay = 1 - cy - by;
+  const X = (t) => ((ax * t + bx) * t + cx) * t;
+  const Y = (t) => ((ay * t + by) * t + cy) * t;
+  return (x) => {
+    if (x <= 0) return 0;
+    if (x >= 1) return 1;
+    let lo = 0, hi = 1, t = x;
+    for (let i = 0; i < 24; i++) { const v = X(t); if (Math.abs(v - x) < 1e-5) break; if (v < x) lo = t; else hi = t; t = (lo + hi) / 2; }
+    return Y(t);
+  };
+}
+const EASE = bezier(0.2, 0.8, 0.2, 1);          // js/popout.js EASE_OUT
+
+// one stand-in for the whole site (an open and a close of two different panels can hand it on)
+const S = { gen: 0, el: null, mini: null, rect: null, base: 0, raf: 0, flight: null, hidden: null, area: null, fades: [] };
+
+// on screen: works for DOMRects and for plain {left, top, width, height}
+const vis = (r) => !!r && r.width > 0 && r.top + r.height > 0 && r.top < innerHeight && r.left + r.width > 0 && r.left < document.documentElement.clientWidth;
+const box = (r) => ({ left: r.left, top: r.top, width: r.width, height: r.height });
+
+/** A static copy of an svg, with its ids renamed so they don't clash with the live map's (clip paths, markers). */
+function copyOf(svg, drop = "") {
+  const c = svg.cloneNode(true);
+  if (drop) c.querySelectorAll(drop).forEach((n) => n.remove());
+  c.removeAttribute("role");
+  c.removeAttribute("aria-label");
+  c.querySelectorAll("[tabindex]").forEach((n) => n.removeAttribute("tabindex"));
+  const html = c.outerHTML.replace(/\b(mgl?\d+)-/g, "s$1-");
+  const t = document.createElement("template");
+  t.innerHTML = html;
+  return t.content.firstElementChild;
+}
+
+/** The mini map's resting place: its button lifts 2 px on hover and focus, which is not where it lives. */
+function restingRect(mini, svg) {
+  const t = mini.style.transform, tr = mini.style.transition;
+  mini.style.transition = "none";
+  mini.style.transform = "none";
+  const r = box(svg.getBoundingClientRect());
+  mini.style.transform = t;
+  mini.style.transition = tr;
+  return r;
+}
+
+function place(r) {
+  S.rect = r;
+  const k = r.width / S.base;
+  S.el.style.transform = `translate(${r.left}px, ${r.top}px) scale(${k})`;
+}
+
+function ensure(svg, rect) {
+  if (S.el) return S.el;
+  const el = document.createElement("div");
+  el.className = "map-standin";
+  el.setAttribute("aria-hidden", "true");
+  el.innerHTML = '<div class="map-standin__big"></div><div class="map-standin__mini"></div>';
+  el.querySelector(".map-standin__mini").append(copyOf(svg));
+  document.body.append(el);
+  S.el = el;
+  S.base = Math.max(rect.width, 1);
+  el.style.width = el.style.height = `${S.base}px`;
+  place(rect);
+  return el;
+}
+
+function stopFlight() {
+  cancelAnimationFrame(S.raf);
+  S.raf = 0;
+  S.flight?.done();
+  S.flight = null;
+}
+
+/** Move the stand-in from where it is to `to` in `ms`; the size never grows past its base (no blurry upscaling). */
+function fly(to, ms) {
+  stopFlight();
+  const from = S.rect;
+  // re-base to the larger of the two sizes so the copy is only ever drawn smaller than its own size
+  const big = Math.max(from.width, to.width);
+  if (Math.abs(big - S.base) > 0.5) { S.base = big; S.el.style.width = S.el.style.height = `${big}px`; place(from); }
+  return new Promise((resolve) => {
+    const t0 = performance.now();
+    S.flight = { done: resolve, to };
+    const step = (now) => {
+      const p = Math.min(1, (now - t0) / ms);
+      const e = EASE(p);
+      place({ left: from.left + (to.left - from.left) * e, top: from.top + (to.top - from.top) * e,
+        width: from.width + (to.width - from.width) * e, height: from.height + (to.height - from.height) * e });
+      if (p < 1) S.raf = requestAnimationFrame(step);
+      else { S.raf = 0; S.flight = null; resolve(); }
+    };
+    S.raf = requestAnimationFrame(step);
+  });
+}
+
+function fade(el, from, to, ms) {
+  const a = el.animate([{ opacity: from }, { opacity: to }], { duration: ms, easing: "ease-out", fill: "forwards" });
+  S.fades.push(a);
+  return a.finished.catch(() => {});
+}
+
+function hideMini(mini) {
+  if (S.hidden && S.hidden !== mini) S.hidden.classList.remove("is-morph-hidden");
+  mini.classList.add("is-morph-hidden");
+  S.hidden = mini;
+}
+function showMini() {
+  S.hidden?.classList.remove("is-morph-hidden");
+  S.hidden = null;
+}
+function drop() {
+  stopFlight();
+  S.el?.remove();
+  S.el = null;
+  S.rect = null;
+}
+
+/** The controller for one mini map: `mini` is the element that holds its svg (the button, or the figure). */
+export function mapMorph(mini) {
+  const svgOf = () => mini.querySelector("svg");
+  let reduced = false;
+  return {
+    mini,
+    prepare() {
+      reduced = reducedMotion();
+      S.gen++;
+      S.mini = mini;
+      if (!S.hidden) { const sv = svgOf(); S.home = sv ? { rect: restingRect(mini, sv), y: scrollY } : null; S.openY = null; }
+      S.fades.forEach((a) => a.cancel());
+      S.fades = [];
+      if (reduced) { drop(); hideMini(mini); return; }
+      const svg = svgOf();
+      const r = svg?.getBoundingClientRect();
+      // already flying (a close turned round): carry on from where it is; else start on the mini map if it's on screen
+      if (!S.el && svg && vis(r)) ensure(svg, box(r));
+      hideMini(mini);
+    },
+    open(target, panel) {
+      if (!target) return Promise.resolve();
+      target.style.opacity = "0";
+      S.area = target;
+      if (reduced || !S.el) return Promise.resolve();
+      // where the map area will be once the panel has slid in (its own transform left out)
+      const t = panel?.style.transform || "";
+      if (panel) panel.style.transform = "none";
+      const r = box(target.getBoundingClientRect());
+      if (panel) panel.style.transform = t;
+      return fly(r, MORPH_OPEN_MS);
+    },
+    async land(area) {
+      const gen = S.gen;
+      S.openY = scrollY;                                   // the page's scroll once the panel has opened
+      if (!area?.isConnected) { drop(); return; }
+      area.style.opacity = "";
+      if (!S.el || reduced) { if (reduced) await fade(area, 0, 1, FADE_MS); drop(); return; }
+      if (S.flight) await new Promise((r) => { const f = S.flight; const d = f.done; f.done = () => { d(); r(); }; });
+      if (gen !== S.gen) return;                        // closing already: the stand-in is on its way back
+      await fade(area, 0, 1, FADE_MS);
+      if (gen === S.gen && S.area === area) drop();
+    },
+    closeStart(area) {
+      reduced = reducedMotion();
+      S.gen++;
+      S.fades.forEach((a) => a.cancel());
+      S.fades = [];
+      if (!S.hidden) return false;                      // this map never hid the mini map: nothing to bring back
+      if (reduced) return true;
+      const bigSvg = area?.querySelector(".mgl__svg svg");
+      const r = area?.getBoundingClientRect();
+      if (!S.el && vis(r)) {
+        // the big map's drawing without its figures, cross-fading into the mini map's as it shrinks
+        ensure(svgOf() || bigSvg, box(r));
+        if (bigSvg) {
+          const b = S.el.querySelector(".map-standin__big");
+          b.replaceChildren(copyOf(bigSvg, ".mgl-texts, .mgl-lite"));
+          S.el.querySelector(".map-standin__mini").style.opacity = "0";
+          fade(b, 1, 0, MORPH_CLOSE_MS * 0.6);
+          fade(S.el.querySelector(".map-standin__mini"), 0, 1, MORPH_CLOSE_MS * 0.6);
+        }
+      }
+      if (area) area.style.opacity = "0";
+      return true;
+    },
+    async closeFly(rectOf) {
+      const gen = S.gen;
+      if (!S.hidden) { drop(); return; }
+      const svg = svgOf();
+      if (reduced || !S.el || !svg) {
+        drop();
+        showMini();
+        if (reduced && svg) await fade(mini, 0, 1, FADE_MS);
+        return;
+      }
+      const t0 = mini.style.transform, tr0 = mini.style.transition;
+      mini.style.transition = "none"; mini.style.transform = "none";     // its resting place, not a hover lift
+      const to = rectOf(svg);
+      mini.style.transform = t0; mini.style.transition = tr0;
+      if (vis(to)) {
+        await fly(to, MORPH_CLOSE_MS);
+      } else {
+        // its place is off screen (the page was scrolled): no flight across the screen, the copy just fades
+        stopFlight();
+        await fade(S.el, 1, 0, MORPH_CLOSE_MS);
+      }
+      if (gen === S.gen) { showMini(); drop(); }      // not turned round on the way (an open in between takes over)
+    },
+    release() {
+      S.fades.forEach((a) => a.cancel());
+      S.fades = [];
+      if (S.area) S.area.style.opacity = "";
+      drop();
+      showMini();
+    },
+    get busy() { return !!S.flight; },
+    /** Going home: if the reader hasn't scrolled since the panel opened, closing puts the page back exactly as it was
+     *  before it opened (its scroll, and the mini map's place). Else null: the page stays where the reader is. */
+    home() {
+      if (!S.home || S.openY == null || Math.abs(scrollY - S.openY) > 1) return null;
+      return S.home;
+    },
+  };
+}
+
+/** Test hook: the stand-in, where it is, and which map is hidden. */
+globalThis.wv1MapMorph = { state: () => ({ standIn: !!S.el, rect: S.rect, flying: !!S.flight, hidden: !!S.hidden, home: S.home, openY: S.openY }) };

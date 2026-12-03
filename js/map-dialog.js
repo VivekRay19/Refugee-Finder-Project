@@ -11,6 +11,7 @@ import { bordersNoteHTML, wireBordersNotes } from "./borders.js";
 import { pinButton } from "./icons.js";
 import { pin, syncPins } from "./collection.js";
 import { figuresFor } from "./map-figures.js";
+import { mapMorph } from "./map-morph.js";
 
 let dlg = null;          // the map as drawn in the side panel (a new element each time it is shown)
 let fmtWired = false;
@@ -34,7 +35,7 @@ function shell(body) {
           <h3 id="map-dialog-title" class="map-dialog__title"></h3>
         </header>
         <div class="map-dialog__body">
-          <div class="map-dialog__map"></div>
+          <div class="map-dialog__map" data-morph-target></div>
           <div class="map-dialog__table" hidden></div>
         </div>
         <div class="map-dialog__bar">
@@ -65,52 +66,76 @@ function shell(body) {
 
 let ctx = null;   // { trigger, map, S, MEAS, SRC, fig, table }
 
-/** Open the larger map for a situation, beside the page. `trigger` is the mini globe button (it stays highlighted). */
+/** Open the larger map for a situation, beside the page. `trigger` is the mini globe button (it stays highlighted).
+ *  The mini map travels into the panel and back (js/map-morph.js). */
 export function openMapDialog({ S, MEAS, SRC, trigger, pinItem = null, missingNote = "" }) {
+  const fig = figuresFor(S, MEAS, SRC);
+  const hostNames = hostNamesFor(S, fig.hostIsos);
+  return openSpec({
+    key: `map:${S.id}`, trigger, pinItem, missingNote, fig, hostNames, S, MEAS, SRC,
+    origin: S.origin_iso3, originName: S.origin_name, source: sourceLine(S, SRC),
+    figures: { measureWord: fig.measureWord, hosts: fig.hosts, originText: fig.originText, extra: fig.extra, origin: fig.origin, originAll: fig.originAll },
+  });
+}
+
+/** The larger map for a country page: the country alone (names on hover, no figures, so no table or number format). */
+export function openCountryMap({ iso, name, trigger, missingNote = "" }) {
+  return openSpec({
+    key: `map:country:${iso}`, trigger, missingNote, fig: { hostIsos: [], extra: [] }, hostNames: [], origin: iso, originName: name,
+    source: MAP_SOURCE.mini, figures: { originRole: "" }, plain: true,
+  });
+}
+
+function openSpec(spec) {
   wireFmt();
+  const morph = mapMorph(spec.trigger);
   return openSide({
-    kind: "map", title: "Map", announce: "Map opened beside the page", key: `map:${S.id}`, origin: { el: trigger },
+    kind: "map", title: "Map", announce: "Map opened beside the page", key: spec.key, origin: { el: spec.trigger, morph },
     render: (body) => {
-      const mine = fill(body, { S, MEAS, SRC, trigger, pinItem, missingNote });
-      return { landed: () => draw(mine) };
+      const mine = fill(body, spec);
+      mine.morph = morph;
+      return { landed: () => draw(mine), morphTarget: mine.root.querySelector("[data-morph-target]") };
     },
   });
 }
 
-function fill(body, { S, MEAS, SRC, trigger, pinItem, missingNote }) {
+function fill(body, spec) {
+  const { S, trigger, pinItem, missingNote, fig, hostNames, originName } = spec;
   shell(body);
-  const fig = figuresFor(S, MEAS, SRC);
-  const hostNames = hostNamesFor(S, fig.hostIsos);
-  dlg.querySelector(".map-dialog__title").textContent = `${S.origin_name}${hostNames.length ? ` to ${hostNames.join(" and ")}` : ""}`;
+  dlg.querySelector(".map-dialog__title").textContent = `${originName}${hostNames.length ? ` to ${hostNames.join(" and ")}` : ""}`;
   dlg.querySelector(".map-dialog__cap").innerHTML = hostNames.length
-    ? `from ${esc(S.origin_name)} <span aria-hidden="true">&rsaquo;</span> to ${hostNames.map(esc).join(" and ")}` : esc(S.origin_name);
+    ? `from ${esc(originName)} <span aria-hidden="true">&rsaquo;</span> to ${hostNames.map(esc).join(" and ")}` : esc(originName);
   const miss = dlg.querySelector(".map-missing");
   miss.textContent = missingNote;
   miss.hidden = !missingNote;
   const pinSlot = dlg.querySelector(".map-dialog__pin");
-  pinSlot.innerHTML = pinItem ? pinButton({ key: pinItem.key, label: `the map of ${S.title}` }) : "";
+  pinSlot.innerHTML = pinItem ? pinButton({ key: pinItem.key, label: `the map of ${S?.title || originName}` }) : "";
   pinSlot.querySelector(".pin-btn")?.addEventListener("click", (e) => pin(pinItem, e.currentTarget));
   syncPins(pinSlot);
   const srcEl = dlg.querySelector(".map-dialog__src");
-  srcEl.innerHTML = `${esc(sourceLine(S, SRC))} ${bordersNoteHTML()}`;
+  srcEl.innerHTML = `${esc(spec.source)} ${bordersNoteHTML()}`;
   wireBordersNotes(srcEl);
   dlg.querySelector(".map-dialog__toggle").hidden = !fig.extra.length;
+  // a country map has no figures: no number format and no table view
+  if (spec.plain) dlg.querySelectorAll(".map-dialog__fmt, [data-mapview]").forEach((n) => { n.hidden = true; });
   dlg.querySelector(".map-dialog__map").innerHTML = '<p class="small muted map-dialog__loading">Loading the map…</p>';
   syncFmt();
-  ctx = { trigger, S, MEAS, SRC, fig, hostNames, root: dlg };
+  ctx = { ...spec, root: dlg };
   wire(dlg);
   return ctx;
 }
 
 async function draw(mine) {
   if (!mine.root.isConnected || mine.map) return;
-  const { S, fig, hostNames } = mine;
-  const out = await renderMiniGlobe(mine.root.querySelector(".map-dialog__map"), {
-    size: "large", origin: S.origin_iso3, hosts: fig.hostIsos, originName: S.origin_name, hostNames,
-    figures: { measureWord: fig.measureWord, hosts: fig.hosts, originText: fig.originText, extra: fig.extra, origin: fig.origin, originAll: fig.originAll },
+  const { fig, hostNames } = mine;
+  const area = mine.root.querySelector(".map-dialog__map");
+  const out = await renderMiniGlobe(area, {
+    size: "large", origin: mine.origin, hosts: fig.hostIsos, originName: mine.originName, hostNames, figures: mine.figures,
   });
   mine.map = out?.controls || null;
   if (ctx === mine) globalThis.wv1MapDialog = { controls: mine.map, drawn: () => mine.map?.drawn };
+  // the big map is ready: it fades in over the mini map that travelled here
+  await mine.morph?.land(area);
 }
 
 function syncFmt() {
@@ -177,6 +202,7 @@ function toggleTable() {
 
 function renderTable() {
   const { S, fig, hostNames } = ctx;
+  if (!S) return;
   const showExtra = dlg.querySelector("[data-extra]").checked;
   const num = (v) => (v && Number.isFinite(v.value) ? fmt(v.value) : '<span class="no-data">no data</span>');
   const o = fig.origin;

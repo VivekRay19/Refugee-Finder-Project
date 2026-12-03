@@ -1875,3 +1875,13 @@ body.page-home .topbar__inner { grid-template-columns: auto minmax(0, 1fr) auto;
 .mgl__svg.is-turning .mgl-lite { display: inline; }
 .mgl__svg.is-turning svg > g:not(.mgl-lite) { opacity: 0; }
 .mgl-lite .mg-o, .mgl-lite .mg-h { filter: none; }
+
+/* ================================================================== the map travels into the side panel (3 Dec 2026)
+   js/map-morph.js: a static copy of the map flies between the mini map and the panel's map area (transform and
+   opacity only). The mini map is hidden with visibility while it is "in" the panel, so its space stays reserved. */
+.is-morph-hidden { visibility: hidden !important; }
+.map-standin { position: fixed; left: 0; top: 0; z-index: 38; pointer-events: none; transform-origin: 0 0; contain: layout paint; }
+html.sp-sheet .map-standin { z-index: 75; }
+.map-standin__big, .map-standin__mini { position: absolute; inset: 0; }
+.map-standin svg { display: block; width: 100%; height: 100%; }
+.map-standin .mg-flow { animation: none; }
