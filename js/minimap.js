@@ -191,6 +191,33 @@ function fitProjection(focusAll, D, aroundAll = focusAll) {
   return proj;
 }
 
+/** A circle on the globe around each country (centre, angular radius), computed once: a country whose circle lies
+ *  wholly beyond the visible cap can't draw anything, so it is skipped without projecting it (the same output, cheaper).
+ *  A country wider than a hemisphere is never skipped. */
+const capCache = new WeakMap();
+function capOf(f) {
+  let c = capCache.get(f);
+  if (c) return c;
+  const m = d3.geoCentroid(f);
+  let r = 0;
+  for (const poly of polygonsOf(f)) for (const ring of poly) for (const pt of ring) r = Math.max(r, d3.geoDistance(m, pt));
+  c = { m, r: Number.isFinite(m[0]) && r < Math.PI / 2 ? r : Infinity };
+  capCache.set(f, c);
+  return c;
+}
+/** Is any of the country inside the visible cap (centre `mid`, half-angle `a` radians)? A degree of margin. */
+const mayShow = (f, mid, a) => { const c = capOf(f); return c.r === Infinity || d3.geoDistance(mid, c.m) - c.r < a + 0.018; };
+
+/** Borders shared by the given countries, built once per set (the mesh doesn't move; only its projection does). */
+const meshCache = new WeakMap();
+function bordersFor(sharedBorders, isos) {
+  let m = meshCache.get(sharedBorders);
+  if (!m) meshCache.set(sharedBorders, (m = new Map()));
+  const key = [...isos].sort().join();
+  if (!m.has(key)) m.set(key, sharedBorders(isos));
+  return m.get(key);
+}
+
 /** Everything both sizes draw: land, host borders, inside points and arrows. */
 function scene({ features, sharedBorders }, D, proj, fo, origin, hostPairs, { extraPairs = [], fast = false } = {}) {
   const { S } = D;
@@ -204,7 +231,10 @@ function scene({ features, sharedBorders }, D, proj, fo, origin, hostPairs, { ex
   const hostIsos = new Set(hostPairs.map((h) => h.draw || h.iso));
   const extraIsos = new Set(extraPairs.map((h) => h.iso));
   const landPaths = [];
+  const mid = proj.invert([S / 2, S / 2]);
+  const cap = (proj.clipAngle() * Math.PI) / 180;
   for (const f of features) {
+    if (mid && !mayShow(f, mid, cap)) continue;
     const iso = f.properties.iso3;
     const cls = iso === origin ? "o" : hostIsos.has(iso) ? "h" : extraIsos.has(iso) ? "hx" : "l";
     const d = path(f);
@@ -215,7 +245,7 @@ function scene({ features, sharedBorders }, D, proj, fo, origin, hostPairs, { ex
   landPaths.sort((a, b) => order[a.cls] - order[b.cls]);
   // borders between two host countries: a clear light line, so neighbouring hosts read as separate countries
   const borderSet = new Set([...hostIsos, ...extraIsos]);
-  const hostBorders = borderSet.size > 1 ? path(sharedBorders(borderSet)) : "";
+  const hostBorders = borderSet.size > 1 ? path(bordersFor(sharedBorders, borderSet)) : "";
   const anchorO = fo ? insidePoint(proj, path, fo, D) : null;
   const all = [...hostPairs, ...extraPairs];
   const anchors = new Map(all.map((h) => [h.iso, insidePoint(proj, path, h.f, D)]));
@@ -391,11 +421,12 @@ function upArc(start, end, D, inClip, lift = 1) {
 
 // ------------------------------------------------------------------ labels
 let measureCtx = null;
-/** Width of a label in SVG units (the map's text uses the page font). */
+let measureFam = "";
+/** Width of a label in SVG units (the map's text uses the page font, read once). */
 function textW(text, px, weight = 400) {
   measureCtx ||= document.createElement("canvas").getContext("2d");
-  const fam = getComputedStyle(document.body).fontFamily || "sans-serif";
-  measureCtx.font = `${weight} ${px}px ${fam}`;
+  measureFam ||= getComputedStyle(document.body).fontFamily || "sans-serif";
+  measureCtx.font = `${weight} ${px}px ${measureFam}`;
   return measureCtx.measureText(text).width;
 }
 const labelBox = (x, y, w, h) => [x - w / 2, y - h * 0.8, x + w / 2, y + h * 0.25];
@@ -435,11 +466,18 @@ function attachTip(box, tip, lineFor, { busy = () => false } = {}) {
     place(cx, cy);
   };
   const hide = () => { clearTimeout(timer); tip.hidden = true; key = null; by = null; };
+  // the tooltip follows the pointer once per frame: pointermove only stores where it is
+  let at = null;
+  let placeRaf = 0;
+  const placeSoon = (x, y) => {
+    at = [x, y];
+    if (!placeRaf) placeRaf = requestAnimationFrame(() => { placeRaf = 0; if (key && at) place(at[0], at[1]); });
+  };
   box.addEventListener("pointermove", (e) => {
     if (e.pointerType === "touch" || busy()) return;
     const el = e.target.closest?.("[data-name], [data-iso]");
     if (!el) { hide(); return; }
-    if (tipKey(el) === key) { place(e.clientX, e.clientY); return; }
+    if (tipKey(el) === key) { placeSoon(e.clientX, e.clientY); return; }
     clearTimeout(timer);
     const { clientX: x, clientY: y } = e;
     timer = setTimeout(() => show(el, x, y), key ? 0 : 80);
@@ -504,10 +542,80 @@ function largeMap(el, geo, D, base, opts) {
   const measureWord = figures.measureWord || "people";
   const fig = (x) => (x && Number.isFinite(x.value) ? `${fmt(x.value)} ${measureWord} (${x.year})` : "no data");
 
+  // ---- light drawing while the globe turns (drag or arrow keys). The full map (50m borders, arrows, figures, host
+  // borders, rings) costs about 25 ms a frame, so while turning only the land is drawn, from the 110m borders, into a
+  // layer on top of the full map (which is hidden, not removed, so keyboard focus stays on its country). The full map
+  // is drawn once when the turning stops. Nothing here reads layout or measures text.
+  let geo110 = null;
+  worldFeatures(110).then((g) => { geo110 = g; }).catch(() => {});
+  let lite = null;            // { svg, paths: [{ f, el }], grat } for the svg it was built in
+  function liteLayer() {
+    const svg = svgBox.querySelector("svg");
+    if (!geo110 || !svg) return null;
+    if (lite?.svg === svg) return lite;
+    const clipId = svg.querySelector("clipPath")?.id;
+    const roles = new Map([[base.originDraw, "o"], ...base.hostPairs.map((h) => [h.draw || h.iso, "h"]), ...pairs().map((h) => [h.iso, "hx"])]);
+    const order = { o: 3, h: 2, hx: 1, l: 0 };
+    const feats = geo110.features.map((f) => ({ f, cls: roles.get(f.properties.iso3) || "l" })).sort((a, b) => order[a.cls] - order[b.cls]);
+    const NS = "http://www.w3.org/2000/svg";
+    const g = document.createElementNS(NS, "g");
+    g.setAttribute("class", "mgl-lite");
+    if (clipId) g.setAttribute("clip-path", `url(#${clipId})`);
+    g.setAttribute("aria-hidden", "true");
+    const grat = document.createElementNS(NS, "path");
+    grat.setAttribute("fill", "none");
+    grat.setAttribute("stroke", "var(--g-graticule)");
+    g.append(grat);
+    const paths = feats.map(({ f, cls }) => {
+      const el = document.createElementNS(NS, "path");
+      el.setAttribute("class", `mg-${cls}`);
+      g.append(el);
+      return { f, el };
+    });
+    // above the full map's land, under the sphere outline
+    const full = svg.querySelector(":scope > g");
+    full.after(g);
+    lite = { svg, paths, grat, gratGeo: d3.geoGraticule10() };
+    return lite;
+  }
+  function drawLite() {
+    const L = liteLayer();
+    if (!L) return false;
+    const r = state.scale;
+    const reach = Math.min(1, (Math.min(r, D.S / 2 - 1) + 1.2) / r);
+    // a coarser path (precision 1 instead of 0.3) is invisible while the globe moves and much cheaper
+    const proj = d3.geoOrthographic().rotate(state.rot).scale(r).translate([D.S / 2, D.S / 2])
+      .clipAngle(reach < 1 ? (Math.asin(reach) * 180) / Math.PI : 90).precision(1);
+    const path = d3.geoPath(proj).digits(1);
+    L.grat.setAttribute("d", path(L.gratGeo) || "");
+    const mid = proj.invert([D.S / 2, D.S / 2]);
+    const cap = (proj.clipAngle() * Math.PI) / 180;
+    for (const p of L.paths) {
+      const d = mid && !mayShow(p.f, mid, cap) ? "" : path(p.f) || "";
+      if (p.d !== d) { p.el.setAttribute("d", d); p.d = d; }
+    }
+    svgBox.classList.add("is-turning");
+    return true;
+  }
+  let fullTimer = 0;
+  /** While turning: the light map now, the full map once the turning has paused for about 120 ms. */
+  function turnTo(rot) {
+    state.rot = rot;
+    clearTimeout(fullTimer);
+    if (!drawLite()) { draw(); return; }
+    fullTimer = setTimeout(() => { if (!state.dragging) settle(); }, 120);
+  }
+  function settle() {
+    clearTimeout(fullTimer);
+    draw();
+    svgBox.classList.remove("is-turning");
+  }
+
   let last = null;
+  let shownW = 0;            // the map's width on screen, read when drawing at rest (never while turning)
   function draw({ fast = false } = {}) {
     // text scale: on a narrow screen the 640-unit map is drawn small, so labels grow to stay readable
-    const shown = svgBox.getBoundingClientRect().width || D.S;
+    const shown = (shownW = svgBox.getBoundingClientRect().width) || D.S;
     const ts = Math.max(1, Math.min(1.7, (D.S / shown) * 0.8));
     svgBox.style.setProperty("--mgl-ts", ts.toFixed(3));
     const proj = d3.geoOrthographic().rotate(state.rot).scale(state.scale).translate([D.S / 2, D.S / 2]).clipAngle(90).precision(0.3);
@@ -582,6 +690,7 @@ function largeMap(el, geo, D, base, opts) {
         ? ` tabindex="0" role="img" aria-label="${esc(tipLine(p.iso, p.name).replace(/<[^>]+>/g, ""))}"` : ""),
     });
     trimArrows(svgBox, D);
+    svgBox.classList.remove("is-turning");
     if (focused) svgBox.querySelector(`[data-iso="${focused}"][tabindex]`)?.focus({ preventScroll: true });
     last = { proj: sc.proj, origin: base.fo, hosts: [...base.hostPairs, ...pairs()], arrows: sc.arrows };
     return last;
@@ -619,7 +728,12 @@ function largeMap(el, geo, D, base, opts) {
   // ---- drag to rotate (mouse, pen, touch); a tap without movement shows the tooltip on touch screens
   let drag = null;
   let raf = 0;
-  const redrawFast = () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(() => draw({ fast: true })); };
+  let pending = null;
+  // pointer events can come faster than the screen refreshes: keep the latest rotation, draw it once per frame
+  const turnSoon = (rot) => {
+    pending = rot;
+    if (!raf) raf = requestAnimationFrame(() => { raf = 0; if (pending) { const r = pending; pending = null; turnTo(r); } });
+  };
   svgBox.addEventListener("pointerdown", (e) => {
     // remember the country under the finger now: after pointer capture, later events target the map itself
     drag = { x: e.clientX, y: e.clientY, rot: state.rot.slice(), moved: false, el: e.target.closest?.("[data-name], [data-iso]") };
@@ -630,19 +744,25 @@ function largeMap(el, geo, D, base, opts) {
     const dx = e.clientX - drag.x;
     const dy = e.clientY - drag.y;
     if (!drag.moved && Math.abs(dx) + Math.abs(dy) < 4) return;
-    drag.moved = true;
-    state.dragging = true;
-    hideTip();
-    const k = (75 / state.scale) * (D.S / svgBox.getBoundingClientRect().width);
-    state.rot = [drag.rot[0] + dx * k, Math.max(-80, Math.min(80, drag.rot[1] - dy * k)), drag.rot[2] || 0];
-    redrawFast();
+    if (!drag.moved) {
+      drag.moved = true;
+      state.dragging = true;
+      hideTip();
+      drag.k = (75 / state.scale) * (D.S / (shownW || svgBox.getBoundingClientRect().width || D.S));   // read once per drag
+    }
+    turnSoon([drag.rot[0] + dx * drag.k, Math.max(-80, Math.min(80, drag.rot[1] - dy * drag.k)), drag.rot[2] || 0]);
   });
   const endDrag = (e) => {
     if (!drag) return;
     const was = drag;
     drag = null;
     state.dragging = false;
-    if (was.moved) { draw(); return; }
+    if (was.moved) {
+      cancelAnimationFrame(raf); raf = 0;
+      if (pending) { state.rot = pending; pending = null; }
+      settle();
+      return;
+    }
     if (e.pointerType === "touch") {
       if (was.el && (tipKey(was.el) !== tips.key || tips.by !== "tap")) tips.show(was.el, e.clientX, e.clientY, "tap"); else hideTip();
     }
@@ -653,15 +773,15 @@ function largeMap(el, geo, D, base, opts) {
     const step = { ArrowLeft: [8, 0], ArrowRight: [-8, 0], ArrowUp: [0, -8], ArrowDown: [0, 8] }[e.key];
     if (step) {
       e.preventDefault();
-      state.rot = [state.rot[0] + step[0], Math.max(-80, Math.min(80, state.rot[1] + step[1])), state.rot[2] || 0];
-      draw();
+      // a held arrow key repeats: the light map while it turns, the full map when it stops
+      turnTo([state.rot[0] + step[0], Math.max(-80, Math.min(80, state.rot[1] + step[1])), state.rot[2] || 0]);
     } else if (e.key === "+" || e.key === "=") { e.preventDefault(); controls.zoom(ZOOM_STEP); }
     else if (e.key === "-" || e.key === "_") { e.preventDefault(); controls.zoom(1 / ZOOM_STEP); }
   });
 
   const controls = {
-    zoom(f) { state.scale = clampScale(state.scale * f); draw(); return state.scale; },
-    reset() { refit(); draw(); },
+    zoom(f) { clearTimeout(fullTimer); state.scale = clampScale(state.scale * f); draw(); return state.scale; },
+    reset() { clearTimeout(fullTimer); refit(); draw(); },
     setExtra(on) { state.showExtra = !!on && extraAll.length > 0; refit(); draw(); },
     redraw() { draw(); if (tips.key) hideTip(); },
     get limits() { return { scale: state.scale, min: whole, max: clampScale(Infinity), fit: state.fitScale }; },

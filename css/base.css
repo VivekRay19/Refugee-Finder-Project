@@ -1875,3 +1875,12 @@ body.page-home .topbar__inner { grid-template-columns: auto minmax(0, 1fr) auto;
 .about__person .about__byline a { text-underline-offset: 2px; }
 
 .about__mail { overflow-wrap: anywhere; text-underline-offset: 2px; }
+
+/* ================================================================== big map: light drawing while it turns (3 Dec 2026)
+   While the globe is dragged or turned with the arrow keys, js/minimap.js draws only the land (110m borders) in
+   .mgl-lite over the full map, which is hidden (not removed: keyboard focus stays on its country). No glow filters
+   while turning; the full map comes back when the turning stops. */
+.mgl-lite { display: none; pointer-events: none; }
+.mgl__svg.is-turning .mgl-lite { display: inline; }
+.mgl__svg.is-turning svg > g:not(.mgl-lite) { opacity: 0; }
+.mgl-lite .mg-o, .mgl-lite .mg-h { filter: none; }
