@@ -9,7 +9,6 @@ A calm, static website for researchers who bring a question about displaced peop
 5. **is open about limitations:** what the data can't tell you;
 6. **lets you collect numbers and references,** then export them as Word, Excel or CSV with APA, Chicago or Harvard citations.
 
-It was built for an Information and Data Visualization course project, based on interviews with Dr. Divya Balan and Prof. Harsh Vasani.
 
 ## How it works
 - **No backend and no build step.** Plain HTML, CSS and vanilla JavaScript (ES modules). Libraries load from jsDelivr with pinned versions; fonts come from Google Fonts.
@@ -17,18 +16,6 @@ It was built for an Information and Data Visualization course project, based on 
 - **Search understands meaning.** The browser compares your question with each situation using a small language model (Transformers.js, `all-MiniLM-L6-v2`). Keyword search (MiniSearch) answers instantly while the model loads.
 - **Situation briefs are labelled** on each page with how they were written and whether they have been checked.
 - **Your collection stays in your browser** (localStorage).
-
-## Run it locally
-ES modules need a web server (opening the files directly won't work):
-```bash
-python3 -m http.server 8000
-# then open http://localhost:8000
-```
-
-## Host it on Vercel
-1. In Vercel, choose **Add New → Project** and import this GitHub repository.
-2. Framework preset: **Other**. Leave the build command and output directory empty (the site is served from the repository root as it is).
-3. Deploy. Every push to `main` redeploys the site.
 
 ## Data sources and licences
 Full details are in `data/web/sources.json` and on the site's Datasets page.
@@ -58,14 +45,3 @@ Footnotes from UNHCR are in `unhcr_footnotes.csv`, and the clean rows point to t
 - use no IDMC logo and imply no endorsement.
 
 **Not included:** EM-DAT data is deliberately left out, because its terms don't allow redistribution.
-
-## Repository layout
-```
-*.html           pages (home, situation, country, collection, learn, datasets, request)
-css/ js/         styles and ES modules
-data/clean/      cleaned CSVs (downloadable)
-data/web/        JSON the site loads
-data/briefs/     situation briefs
-content/         team-written events, readings, definitions, government figures
-vercel.json      hosting settings for Vercel
-```
