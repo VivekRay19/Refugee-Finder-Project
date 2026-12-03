@@ -209,7 +209,6 @@ function headHTML() {
     <h1 class="sit-title" id="sit-title">${esc(S.title)}</h1>
     <p class="sit-meta"><span>${TYPE_LABEL[S.type] || "Situation"}</span><span class="sep" aria-hidden="true">·</span>
       <span class="tabular">${years}</span><span class="sep" aria-hidden="true">·</span><span>${esc(S.region || "")}</span>
-      ${S.status === "verified" ? `<span class="status status--verified" title="${esc(S.status_note || "")}">Numbers checked</span>` : ""}
     </p>
     <div class="sit-badges" aria-label="Sources used">
       ${shorts.map((sh) => `<a class="badge" href="#sources">${esc(sh)}</a>`).join("")}

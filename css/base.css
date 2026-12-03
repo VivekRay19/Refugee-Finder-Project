@@ -183,8 +183,6 @@ small, .small { font-size: var(--fs-13); }
 .no-data { color: var(--muted); font-family: var(--font-sans); font-style: italic; }
 .status { display: inline-flex; align-items: center; gap: 6px; font-size: var(--fs-13); color: var(--muted); }
 .status::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--line-strong); }
-.status--verified::before { background: var(--ok); }
-.status--to_confirm::before { background: var(--warn); }
 .status--unverified { border: 1px solid var(--line-strong); border-radius: var(--r-pill); padding: 0 8px; color: var(--muted); cursor: help; }
 .status--unverified::before { background: var(--line-strong); }
 .status--unverified:focus-visible { outline: 2px solid var(--focus, currentColor); outline-offset: 2px; }
@@ -415,7 +413,6 @@ html { scroll-behavior: smooth; }
 /* ------------------------------------------------------------------ review fixes (step 5) */
 .pill { white-space: nowrap; }
 .home__globe { width: min(520px, 92vw, calc(100vh - 380px)); min-width: min(300px, 92vw); }
-.sit-meta .status { margin-left: var(--s-1); }
 @media (max-width: 860px) {
   .sit__side { align-items: center; }
   .sit__side .mini-globe { max-width: 210px; }
@@ -925,12 +922,6 @@ h1, h2, h3, h4 { font-weight: 600; letter-spacing: -0.01em; }
 .note { background: var(--surface-2); color: var(--muted); }
 .step + .step { border-top: 1px solid var(--line); }
 
-/* ---------------------------------------------------------------- badges: lime only for checked */
-.status--verified { color: var(--ok); border: 1px solid color-mix(in srgb, var(--ok) 45%, transparent); background: var(--ok-soft);
-  border-radius: var(--r-pill); padding: 0 8px 0 7px; font-weight: 500; }
-.status--verified::before { background: var(--ok); }
-:root[data-theme="dark"] .status--verified::before { box-shadow: 0 0 6px var(--ok); }
-.brief-label--checked { background: var(--ok-soft); color: var(--ok); border: 1px solid color-mix(in srgb, var(--ok) 45%, transparent); }
 .badge { background: transparent; border-color: var(--line-strong); }
 .badge:hover { border-color: var(--accent-ui); }
 
