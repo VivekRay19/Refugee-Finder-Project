@@ -37,10 +37,11 @@ document.getElementById("main").innerHTML = `<div class="page page--narrow about
   </section>
 
   <section class="about__section" aria-labelledby="h-contact">
-  <h2 id="h-contact">Contact</h2>
-  <p>Questions, doubts, missing data or a problem with a number? Write to us at
-    <a class="about__mail" href="mailto:vishwasahay19@gmail.com?subject=Refugee%20Finder" aria-label="Email vishwasahay19@gmail.com">vishwasahay19@gmail.com</a>
-    or
-    <a class="about__mail" href="mailto:vivekray2519@gmail.com?subject=Refugee%20Finder" aria-label="Email vivekray2519@gmail.com">vivekray2519@gmail.com</a>.
-  </p>
-</section>
+    <h2 id="h-contact">Contact</h2>
+    <p>Questions, doubts, missing data or a problem with a number? Write to us at
+      <a class="about__mail" href="mailto:vishwasahay19@gmail.com?subject=Refugee%20Finder" aria-label="Email vishwasahay19@gmail.com">vishwasahay19@gmail.com</a>
+      or
+      <a class="about__mail" href="mailto:vivekray2519@gmail.com?subject=Refugee%20Finder" aria-label="Email vivekray2519@gmail.com">vivekray2519@gmail.com</a>.
+    </p>
+  </section>
+</div>`;
