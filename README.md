@@ -45,3 +45,4 @@ Footnotes from UNHCR are in `unhcr_footnotes.csv`, and the clean rows point to t
 - use no IDMC logo and imply no endorsement.
 
 **Not included:** EM-DAT data is deliberately left out, because its terms don't allow redistribution.
+
